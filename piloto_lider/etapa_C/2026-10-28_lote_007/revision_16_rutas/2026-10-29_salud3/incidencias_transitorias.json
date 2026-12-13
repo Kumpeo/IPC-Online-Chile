@@ -1,0 +1,8 @@
+[
+  {
+    "tipo": "control_transitorio_desaparecido_sin_interaccion",
+    "ruta": "Cuidado adulto mayor",
+    "pagina": 3,
+    "nota": "Se detuvo la captura al detectar iframe de control; comprobacion visual y DOM posterior sin control; lectura retomada sin resolverlo automaticamente"
+  }
+]

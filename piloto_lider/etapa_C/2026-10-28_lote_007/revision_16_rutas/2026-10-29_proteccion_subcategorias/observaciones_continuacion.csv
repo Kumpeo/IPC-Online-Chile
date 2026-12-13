@@ -1,0 +1,439 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior,lote,subcategoria_grupo_original,ruta_categoria_completa,vendedor,fuente_atributos,moneda,base_precio_publicado,disponibilidad,fuente_comuna,pertenencia_estado,patrocinado,criterio_vista,fechas_motivo,version_catalogo,numero_pertenencias,subcategoria,fecha_local_captura,alcance_lectura
+C007R16PD1-E0001,00780650096357,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Diario Tela Suave, 40 Un",Ladysoft,40 Un,40.0,Un,,1000,,1000,1990,25,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-Tela-Suave-40-Un/00780650096357,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario Tela Suave, 40 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.990
+$25/EA
+$1.990
+Ahorra $990
+Ladysoft
+Protector Diario Tela Suave, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0002,00770202618090,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Nosotras Diarios Largos, 30 Un",Nosotras,30 Un,30.0,Un,,1000,,1000,1790,34,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Largos-30-Un/00770202618090,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Nosotras Diarios Largos, 30 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.790
+$34/EA
+$1.790
+Ahorra $790
+Nosotras
+Protectores Femeninos Nosotras Diarios Largos, 30 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0003,00779462600741,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Diario Largo Femme, 24 Un",Plenitud,24 Un,24.0,Un,,2000,,2000,3290,83,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-Largo-Femme-24-Un/00779462600741,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario Largo Femme, 24 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $3.290
+$83/EA
+$3.290
+Ahorra $1.290
+Plenitud
+Protector Diario Largo Femme, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0004,00750043521261,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Always Diarios, 80 Un",Always,80 Un,80.0,Un,,3000,,3000,3490,3750,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Always-Diarios-80-Un/00750043521261,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Always Diarios, 80 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.490
+$3.750/100units
+$3.490
+Ahorra $490
+Always
+Protectores Femeninos Always Diarios, 80 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0005,00780650096330,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Diario Tela Suave, 100 Un",Ladysoft,100 Un,100.0,Un,,3000,,3000,4690,3000,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-Tela-Suave-100-Un/00780650096330,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario Tela Suave, 100 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.690
+$3.000/100units
+$4.690
+Ahorra $1.690
+Ladysoft
+Protector Diario Tela Suave, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0006,00770203195450,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Protector Diario Largos 40 Un,Carefree,40 Un,40.0,Un,,2000,,2000,2290,50,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-Largos-40-Un/00770203195450,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario Largos 40 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.290
+$50/EA
+$2.290
+Ahorra $290
+Carefree
+Protector Diario Largos 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0007,00779362000356,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Kotex Cuidado Diario, 100 Un",Kotex,100 Un,100.0,Un,,3000,,3000,3990,3000,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-Cuidado-Diario-100-Un/00779362000356,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex Cuidado Diario, 100 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.990
+$3.000/100units
+$3.990
+Ahorra $990
+Kotex
+Protectores Femeninos Kotex Cuidado Diario, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0008,00780650096284,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Diario Largo Lady, 26 Un",Cotidian,26 Un,26.0,Un,,2000,,2000,3650,1,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-Largo-Lady-26-Un/00780650096284,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario Largo Lady, 26 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $3.650
+$1/un
+$3.650
+Ahorra $1.650
+Cotidian
+Protector Diario Largo Lady, 26 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0009,00770202616077,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Tena Diarios Discreet Flex, 30 Un",TENA,30 Un,30.0,Un,,2000,,2000,3190,66,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Tena-Diarios-Discreet-Flex-30-Un/00770202616077,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Tena Diarios Discreet Flex, 30 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $3.190
+$66/EA
+$3.190
+Ahorra $1.190
+TENA
+Protectores Femeninos Tena Diarios Discreet Flex, 30 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0010,00780650096356,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Toallas Incontinencia Maxi Lady, 28 Un",Cotidian,28 Un,28.0,Un,,8290,,,,296,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Toallas-Incontinencia-Maxi-Lady-28-Un/00780650096356,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Incontinencia Maxi Lady, 28 Un
+Agregar
+$8.290
+precio actual $8.290
+$296/EA
+Cotidian
+Toallas Incontinencia Maxi Lady, 28 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0011,00770202749554,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Nosotras Diarios Corto X, 40 Un",Nosotras,40 Un,40.0,Un,,1350,,1350,1790,34,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Corto-X-40-Un/00770202749554,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Nosotras Diarios Corto X, 40 Un
+Rebaja
+Agregar
+$1.350
+precio actual $1.350, Costaba $1.790
+$34/EA
+$1.790
+Ahorra $440
+Nosotras
+Protectores Femeninos Nosotras Diarios Corto X, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0012,00780960402846,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Kotex Diarios Antibacterial, 40 Un",Kotex,40 Un,40.0,Un,,1390,,1390,1790,35,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-Diarios-Antibacterial-40-Un/00780960402846,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex Diarios Antibacterial, 40 Un
+Rebaja
+Agregar
+$1.390
+precio actual $1.390, Costaba $1.790
+$35/EA
+$1.790
+Ahorra $400
+Kotex
+Protectores Femeninos Kotex Diarios Antibacterial, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0013,00770203150144,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Diario, 100 Un",Carefree,100 Un,100.0,Un,,3290,,3290,4550,3290,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Diario-100-Un/00770203150144,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Diario, 100 Un
+Rebaja
+Agregar
+$3.290
+precio actual $3.290, Costaba $4.550
+$3.290/100units
+$4.550
+Ahorra $1.260
+Carefree
+Protector Diario, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0014,00779462601085,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Protector Femenino Leve Plenitud Femme 28 Un,Plenitud,28 Un,28.0,Un,,2590,,2590,3390,92,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Femenino-Leve-Plenitud-Femme-28-Un/00779462601085,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Femenino Leve Plenitud Femme 28 Un
+Rebaja
+Agregar
+$2.590
+precio actual $2.590, Costaba $3.390
+$92/EA
+$3.390
+Ahorra $800
+Plenitud
+Protector Femenino Leve Plenitud Femme 28 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0015,00775918501170,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Ladysoft Diarios Clásico, 150 Un",Ladysoft,150 Un,150.0,Un,,4990,,,,3327,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Ladysoft-Diarios-Cl-sico-150-Un/00775918501170,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Ladysoft Diarios Clásico, 150 Un
+Agregar
+$4.990
+precio actual $4.990
+$3.327/100units
+Ladysoft
+Protectores Femeninos Ladysoft Diarios Clásico, 150 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0016,00692873811804,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Equate Diarios, 40 Un",Equate,40 Un,40.0,Un,,1000,,,,25,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Equate-Diarios-40-Un/00692873811804,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Equate Diarios, 40 Un
+Agregar
+$1.000
+precio actual $1.000
+$25/EA
+Equate
+Protectores Femeninos Equate Diarios, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0017,00770242540697,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Kotex diarios largos extra protección, 120 Un",Kotex,120 Un,120.0,Un,,4490,,4490,,37,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-diarios-largos-extra-protecci-n-120-Un/00770242540697,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex diarios largos extra protección, 120 Un
+Rebaja
+Agregar
+$4.490
+precio actual $4.490
+$37/100units
+Kotex
+Protectores Femeninos Kotex diarios largos extra protección, 120 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0018,00750043525902,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Mascarilla para el Cabello Pantene Intensiva Reconstrucción Molecular, 300 mL",Pantene,300 mL,300.0,mL,,4990,,,,1663,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Mascarilla-para-el-Cabello-Pantene-Intensiva-Reconstrucci-n-Molecular-300-mL/00750043525902,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Mascarilla para el Cabello Pantene Intensiva Reconstrucción Molecular, 300 mL
+Agregar
+$4.990
+precio actual $4.990
+$1.663/100ml
+Pantene
+Mascarilla para el Cabello Pantene Intensiva Reconstrucción Molecular, 300 mL
+10
+5 de 5 estrellas. 10 reseñas
+Pickup sin costo mañana
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0019,00750955284807,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Acondicionador Elvive Protector Filtro UV Pomo, 370 mL",Elvive,370 mL,370.0,mL,,5290,,,,1323,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Acondicionador-Elvive-Protector-Filtro-UV-Pomo-370-mL/00750955284807,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Acondicionador Elvive Protector Filtro UV Pomo, 370 mL
+Agregar
+$5.290
+precio actual $5.290
+$1.323/100ml
+Elvive
+Acondicionador Elvive Protector Filtro UV Pomo, 370 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0020,00007965611973,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector solar Banana Boat advance protection fps50, 1 Un",Banana Boat,1 Un,1.0,Un,,11990,,,,7053,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-solar-Banana-Boat-advance-protection-fps50-1-Un/00007965611973,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector solar Banana Boat advance protection fps50, 1 Un
+Agregar
+$11.990
+precio actual $11.990
+$7.053/100gr
+Banana Boat
+Protector solar Banana Boat advance protection fps50, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0021,00750043525910,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Spray Capilar Pantene Protector Térmico Protección Molecular, 170 mL",Pantene,170 mL,170.0,mL,,9990,,,,5876,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Spray-Capilar-Pantene-Protector-T-rmico-Protecci-n-Molecular-170-mL/00750043525910,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Spray Capilar Pantene Protector Térmico Protección Molecular, 170 mL
+Agregar
+$9.990
+precio actual $9.990
+$5.876/100ml
+Pantene
+Spray Capilar Pantene Protector Térmico Protección Molecular, 170 mL
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo mañana
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0022,00750043525899,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Acondicionador Pantene Molecular Bond Repair, 250 mL",Pantene,250 mL,250.0,mL,,4000,,4000,4990,1600,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Acondicionador-Pantene-Molecular-Bond-Repair-250-mL/00750043525899,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Acondicionador Pantene Molecular Bond Repair, 250 mL
+Rebaja
+Agregar
+$4.000
+precio actual $4.000, Costaba $4.990
+$1.600/100ml
+$4.990
+Ahorra $990
+Pantene
+Acondicionador Pantene Molecular Bond Repair, 250 mL
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo mañana
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0023,00354962000603,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Jabón Le Petit Olivier liquido de Marsella Rosa, 300 mL",Le Petit Olivier,300 mL,300.0,mL,,6990,,,,2330,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Jab-n-Le-Petit-Olivier-liquido-de-Marsella-Rosa-300-mL/00354962000603,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Jabón Le Petit Olivier liquido de Marsella Rosa, 300 mL
+Agregar
+$6.990
+precio actual $6.990
+$2.330/100ml
+Le Petit Olivier
+Jabón Le Petit Olivier liquido de Marsella Rosa, 300 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0024,00779814025158,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Crema Corporal Piernas Ultranutritiva Varices,Goicoechea,,,,,9590,,,,2398,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Crema-Corporal-Piernas-Ultranutritiva-Varices/00779814025158,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Crema Corporal Piernas Ultranutritiva Varices
+Agregar
+$9.590
+precio actual $9.590
+$2.398/100ml
+Goicoechea
+Crema Corporal Piernas Ultranutritiva Varices
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0025,00750043524267,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Aceite capilar Pantene Óleo Poderoso Pro-V Repara, 95 mL",Pantene,95 mL,95.0,mL,,6890,,6890,7890,7252,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Aceite-capilar-Pantene-leo-Poderoso-Pro-V-Repara-95-mL/00750043524267,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Aceite capilar Pantene Óleo Poderoso Pro-V Repara, 95 mL
+Rebaja
+Agregar
+$6.890
+precio actual $6.890, Costaba $7.890
+$7.252/100ml
+$7.890
+Ahorra $1.000
+Pantene
+Aceite capilar Pantene Óleo Poderoso Pro-V Repara, 95 mL
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0026,00400580868025,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Crema Corporal Regeneración Intensiva,NIVEA,,,,,8590,,,,2148,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Crema-Corporal-Regeneraci-n-Intensiva/00400580868025,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Crema Corporal Regeneración Intensiva
+Agregar
+$8.590
+precio actual $8.590
+$2.148/100ml
+NIVEA
+Crema Corporal Regeneración Intensiva
+71
+5 de 5 estrellas. 71 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0027,00779001061675,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Carefree Todos los días, 100 Un",Carefree,100 Un,100.0,Un,,4390,,,,4390,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Carefree-Todos-los-d-as-100-Un/00779001061675,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Carefree Todos los días, 100 Un
+Agregar
+$4.390
+precio actual $4.390
+$4.390/EA
+Carefree
+Protectores Femeninos Carefree Todos los días, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0028,00400600010459,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector solar facial Nivea Invisible Daily Fluid Fps 50, 40 mL",NIVEA,40 mL,40.0,mL,,11990,,,,300,Mililitro,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-solar-facial-Nivea-Invisible-Daily-Fluid-Fps-50-40-mL/00400600010459,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector solar facial Nivea Invisible Daily Fluid Fps 50, 40 mL
+Agregar
+$11.990
+precio actual $11.990
+$300/Mililitro
+NIVEA
+Protector solar facial Nivea Invisible Daily Fluid Fps 50, 40 mL
+196
+5 de 5 estrellas. 196 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0029,00750955296259,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protector Solar L'oreal Paris Uv Defender Aquafusion, 50 mL",L'oreal Paris,50 mL,50.0,mL,,11590,,11590,14490,23180,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protector-Solar-L-oreal-Paris-Uv-Defender-Aquafusion-50-mL/00750955296259,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protector Solar L'oreal Paris Uv Defender Aquafusion, 50 mL
+Rebaja
+Agregar
+$11.590
+precio actual $11.590, Costaba $14.490
+$23.180/100ml
+$14.490
+Ahorra $2.900
+L'oreal Paris
+Protector Solar L'oreal Paris Uv Defender Aquafusion, 50 mL
+11
+5 de 5 estrellas. 11 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0030,00780494501341,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL",Simond’s,410 mL,410.0,mL,,2000,,2000,2390,488,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Acondicionador-Simond-s-Antioxidante-Keratina-Vitamina-E-410-mL/00780494501341,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.390
+$488/100ml
+$2.390
+Ahorra $390
+Simond’s
+Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0031,00750955289276,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Sérum Facial L'oreal Paris Facial Invisible Protector Solar Uv Defender, 30 mL",L'oreal Paris,30 mL,30.0,mL,,14490,,14490,16990,48300,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/S-rum-Facial-L-oreal-Paris-Facial-Invisible-Protector-Solar-Uv-Defender-30-mL/00750955289276,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Sérum Facial L'oreal Paris Facial Invisible Protector Solar Uv Defender, 30 mL
+Rebaja
+Agregar
+$14.490
+precio actual $14.490, Costaba $16.990
+$48.300/100ml
+$16.990
+Ahorra $2.500
+L'oreal Paris
+Sérum Facial L'oreal Paris Facial Invisible Protector Solar Uv Defender, 30 mL
+7
+5 de 5 estrellas. 7 reseñas
+Pickup sin costo mañana
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0032,00871520081720,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Espuma de afeitar Sensitive, 200 g",NIVEA MEN,200 g,200.0,g,,8990,,,,4495,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Espuma-de-afeitar-Sensitive-200-g/00871520081720,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Espuma de afeitar Sensitive, 200 g
+Agregar
+$8.990
+precio actual $8.990
+$4.495/100ml
+NIVEA MEN
+Espuma de afeitar Sensitive, 200 g
+86
+5 de 5 estrellas. 86 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0033,00750043524934,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 375 mL",Head & Shoulders,375 mL,375.0,mL,,4890,,,,13040,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Shampoo-Head-Shoulders-Anti-Resequedad-Nutrici-n-Diaria-Miel-Y-Aceites-Esenciales-375-mL/00750043524934,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 375 mL
+Agregar
+$4.890
+precio actual $4.890
+$13.040/LT
+Head & Shoulders
+Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 375 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0034,00750143831174,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Gel para El Cabello Gamer Pote, 270 g",Moco de Gorila,270 g,270.0,g,Gel,6390,,,,2367,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Gel-para-El-Cabello-Gamer-Pote-270-g/00750143831174,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Gel para El Cabello Gamer Pote, 270 g
+Agregar
+$6.390
+precio actual $6.390
+$2.367/100gr
+Moco de Gorila
+Gel para El Cabello Gamer Pote, 270 g
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0035,00400580013768,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Crema Multipropósito Nivea Corporal Creme, 250 g",NIVEA,250 g,250.0,g,,7190,,,,2876,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Crema-Multiprop-sito-Nivea-Corporal-Creme-250-g/00400580013768,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Crema Multipropósito Nivea Corporal Creme, 250 g
+Agregar
+$7.190
+precio actual $7.190
+$2.876/100ml
+NIVEA
+Crema Multipropósito Nivea Corporal Creme, 250 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0036,00750955284749,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Shampoo Elvive Protector Color-Vive Botella, 370 mL",Elvive,370 mL,370.0,mL,Botella,5290,,,,1430,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Shampoo-Elvive-Protector-Color-Vive-Botella-370-mL/00750955284749,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Shampoo Elvive Protector Color-Vive Botella, 370 mL
+Agregar
+$5.290
+precio actual $5.290
+$1.430/100ml
+Elvive
+Shampoo Elvive Protector Color-Vive Botella, 370 mL
+2
+4 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0037,00770203153915,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Protectores Femeninos Carefree Diario Protección largos, 80 Un",Carefree,80 Un,80.0,Un,,3990,,,,4988,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Protectores-Femeninos-Carefree-Diario-Protecci-n-largos-80-Un/00770203153915,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Carefree Diario Protección largos, 80 Un
+Agregar
+$3.990
+precio actual $3.990
+$4.988/100units
+Carefree
+Protectores Femeninos Carefree Diario Protección largos, 80 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0038,00750043525894,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,"Shampoo Pantene Molecular Bond Repair, 300 mL",Pantene,300 mL,300.0,mL,,4000,,4000,4990,1333,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/Shampoo-Pantene-Molecular-Bond-Repair-300-mL/00750043525894,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Shampoo Pantene Molecular Bond Repair, 300 mL
+Rebaja
+Agregar
+$4.000
+precio actual $4.000, Costaba $4.990
+$1.333/100ml
+$4.990
+Ahorra $990
+Pantene
+Shampoo Pantene Molecular Bond Repair, 300 mL
+2
+4 de 5 estrellas. 2 reseñas
+Pickup sin costo mañana
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0039,00400590076455,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Bálsamo Labial Nivea Fruity Sandía,NIVEA,,,,,5490,,,,114375,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/B-lsamo-Labial-Nivea-Fruity-Sand-a/00400590076455,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Bálsamo Labial Nivea Fruity Sandía
+$5.490
+precio actual $5.490
+$114.375/100gr
+NIVEA
+Bálsamo Labial Nivea Fruity Sandía
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PD1-E0040,00400600015726,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Protectores diarios,subcategoria_publicada,Bálsamo Labial Rapunzel Wild Cranberry,NIVEA,,,,,4990,,,,103958,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:39:36.897Z,https://www.lider.cl/ip/B-lsamo-Labial-Rapunzel-Wild-Cranberry/00400600015726,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Bálsamo Labial Rapunzel Wild Cranberry
+$4.990
+precio actual $4.990
+$103.958/100gr
+NIVEA
+Bálsamo Labial Rapunzel Wild Cranberry
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PD1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Protectores diarios,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PD1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Protectores diarios,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad

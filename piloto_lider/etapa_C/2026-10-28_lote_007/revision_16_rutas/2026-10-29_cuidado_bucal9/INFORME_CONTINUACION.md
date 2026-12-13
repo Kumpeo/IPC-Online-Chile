@@ -1,0 +1,13 @@
+# Cuidado Bucal pagina 9 y balance operativo, 29-10-2026
+
+Pagina 9 recuperada en pestaña existente tras control manual, sin recargar: filtro Eliminar filtro Lider confirmado, texto No pudimos encontrar ninguna coincidencia y cero enlaces de producto. Se actualiza la incidencia, no se interpreta como ausencia definitiva ni como cobertura completa. No hay control humano visible al terminar esta comprobacion. Sin nuevas observaciones ni codigos; consolidado 9.272.
+
+Balance de las 16 rutas autorizado conservado en balance_16_rutas.json. Los recorridos de paginacion disponibles y revisiones acotadas estan registrados en antecedentes; siguen abiertas las diferencias de contador, migracion y correspondencia de categorias. No se marca ninguna ruta antigua como exhaustiva ni se modifica la cola global 564. La subruta Tampones tiene 21/21, pero no cierra el antecedente combinado Toallas y Tampones. Algunas categorias nuevas incluyen productos de otros tipos: conservar clasificacion web como origen y validar homologacion antes del IPW.
+
+Desodorantes y cuidado corporal antigua redirige a Desodorantes. Jabon liquido antiguo requiere revisar la union deduplicada de corporal y manos; Toallas y Tampones tambien separados. Lentes de descanso solo ofrecio filtro Marketplace en la busqueda observada, sin opcion Lider: incidencia, no descarte definitivo. Los conteos acumulados entre sesiones no son inventario simultaneo ni permiten afirmar cuantos productos faltan hoy con una simple resta. El contador publicado puede incluir variantes, duplicados u otros componentes; causa exacta pendiente, sin atribuirla automaticamente a ninguno.
+
+Para continuar con mayor cobertura hace falta una comprobacion que aporte evidencia nueva: contrastar variantes publicadas y conteos de la interfaz, y resolver el mapeo de universos antiguos/nuevos. Repetir las mismas paginas sin cambios ya no acredita mayor exhaustividad. No se inicia un nuevo lote ni se programan capturas.
+
+Peñalolén/despacho referencia declarada; discrepancia La Reina previa y modalidad no revalidada conservadas. Sin cambiar direccion ni guardar datos precisos. Precios finales con IVA segun criterio del proyecto; promociones independientemente del origen, fechas solo publicadas, PUM literal y campos no acreditados nulos. Sin asignacion de precio indice ni confirmacion SKU/GTIN.
+
+Consolidado y pertenencias copiados sin cambios desde ultimo avance; historicos intactos, once huellas verificadas y cola previa preservada. Sin capturas diarias. Fuentes de esta comprobacion: revision_pagina9.json; antecedentes completos en la carpeta hermana 2026-10-29_toallas2 y sus informes enlazados en README.

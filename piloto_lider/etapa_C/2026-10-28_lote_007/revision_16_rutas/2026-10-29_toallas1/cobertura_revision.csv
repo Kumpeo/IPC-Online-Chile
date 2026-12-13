@@ -1,0 +1,15 @@
+﻿ruta_actual_id,etiqueta,subcategoria,indice_ruta_antecedente,codigos_observados_acumulados,totales_anunciados_observados,ultimo_total,estado,paginas_con_tarjetas,nota
+8527299_65867441,Cuidado bucal,,4,271,[353],353,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5, 6, 7, 8]",
+8527299_65867441_3882884,Pasta dental,Pasta dental,0,122,"[145, 142]",142,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4]",
+8527299_65867441_1746899,Cepillo dental,Cepillo dental,1,110,[140],140,parcial,"[1, 2, 3, 4]",
+8527299_65867441_4526384,Enjuague bucal,Enjuague bucal,2,52,[56],56,parcial; correspondencia_taxonomica_pendiente,"[1, 2]",
+8527299_4754746,Desodorantes,,5,296,[367],367,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5, 6, 7, 8, 9]","acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+8527299_49167692,Jabones y accesorios baño,,12,188,"[232, 233]",233,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5, 6]","acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+8527299_49167692_3941378,Jabon liquido corporal,Jabon liquido corporal,8,69,[75],75,parcial_o_comparabilidad_pendiente,"[1, 2]","acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+8527299_19561025,Protección femenina,,18,263,[311],311,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5, 6, 7, 8]","acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+8527299_87737502,Vitaminas y suplementos,,19,117,[128],128,parcial_o_comparabilidad_pendiente,"[1, 2, 3]",Acumulado no inventario simultaneo; mapeo taxonomia y exhaustividad pendientes
+8527299_2519590,Salud y bienestar,,22,166,"[187, 188]",187,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5]",Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes
+8527299_4512281,Cuidado adulto mayor,,27,119,"[130, 131]",131,parcial_o_comparabilidad_pendiente,"[1, 2, 3]",Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes
+8527299_19561025_2706136,Protectores diarios,Protectores diarios,14,153,[165],165,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4]",Tampones solo parte del antecedente combinado Toallas y Tampones; no cierra ruta antigua
+8527299_19561025_5286645,Tampones,Tampones,15,21,[21],21,conteo_coincidente_subruta; homologacion_antecedente_pendiente,[1],Tampones solo parte del antecedente combinado Toallas y Tampones; no cierra ruta antigua
+8527299_19561025_1278038,Toalla higiénicas,Toalla higiénicas,15,40,[113],113,parcial; control_pagina2,[1],

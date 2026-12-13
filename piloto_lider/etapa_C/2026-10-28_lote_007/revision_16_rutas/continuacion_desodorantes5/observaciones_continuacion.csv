@@ -1,0 +1,681 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior,lote,subcategoria_grupo_original,ruta_categoria_completa,vendedor,fuente_atributos,moneda,base_precio_publicado,disponibilidad,fuente_comuna,pertenencia_estado,patrocinado,criterio_vista,fechas_motivo,version_catalogo,numero_pertenencias,subcategoria
+C007R16CD5-E0001,00750043518471,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Pack Spray Old Spice 3 Desodorantes Hombre Wolfthorn Hombre, 1 Un",Old Spice,1 Un,1.0,Un,Pack,8990,,,,1998,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Pack-Spray-Old-Spice-3-Desodorantes-Hombre-Wolfthorn-Hombre-1-Un/00750043518471,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Pack Spray Old Spice 3 Desodorantes Hombre Wolfthorn Hombre, 1 Un
+Agregar
+$8.990
+precio actual $8.990
+$1.998/100ml
+Old Spice
+Pack Spray Old Spice 3 Desodorantes Hombre Wolfthorn Hombre, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0002,00780490063245,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Cremas y Gel Etiquet Crema Women Clásico Mujer, 60 g",Etiquet,60 g,60.0,g,Gel,4990,,,,8317,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Cremas-y-Gel-Etiquet-Crema-Women-Cl-sico-Mujer-60-g/00780490063245,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Cremas y Gel Etiquet Crema Women Clásico Mujer, 60 g
+Agregar
+$4.990
+precio actual $4.990
+$8.317/100gr
+Etiquet
+Desodorante Cremas y Gel Etiquet Crema Women Clásico Mujer, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0003,00780500032385,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Stick Dove Cuidado Total Hombre, 100 g",Dove,100 g,100.0,g,,6490,,,,6490,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Stick-Dove-Cuidado-Total-Hombre-100-g/00780500032385,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Stick Dove Cuidado Total Hombre, 100 g
+Agregar
+$6.490
+precio actual $6.490
+$6.490/100gr
+Dove
+Desodorante Stick Dove Cuidado Total Hombre, 100 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0004,00780500031433,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Dove Invisible Dry Mujer, 2Un",Dove,2Un,2.0,Un,,5890,,,,3309,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Dove-Invisible-Dry-Mujer-2Un/00780500031433,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Dove Invisible Dry Mujer, 2Un
+Agregar
+$5.890
+precio actual $5.890
+$3.309/100gr
+Dove
+Desodorante Aerosol Dove Invisible Dry Mujer, 2Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0005,00000007892452,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Dove On Invisible Dry Mujer, 50 mL",Dove,50 mL,50.0,mL,,3390,,,,6780,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-On-Invisible-Dry-Mujer-50-mL/00000007892452,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Roll On Dove On Invisible Dry Mujer, 50 mL
+Agregar
+$3.390
+precio actual $3.390
+$6.780/100ml
+Dove
+Desodorante Roll On Dove On Invisible Dry Mujer, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0006,00750954668820,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Speed Stick Carbon Absorbente Hombre, 91 g",Speed Stick,91 g,91.0,g,,4490,,,,4934,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Speed-Stick-Carbon-Absorbente-Hombre-91-g/00750954668820,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Speed Stick Carbon Absorbente Hombre, 91 g
+Agregar
+$4.490
+precio actual $4.490
+$4.934/100gr
+Speed Stick
+Desodorante Spray Speed Stick Carbon Absorbente Hombre, 91 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0007,00780500031005,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Pack Desodorante Aerosol Axe Freestyle + Antitranspirante Hombre, 152 mL",Axe,152 mL,152.0,mL,Pack,5790,,,,3113,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Pack-Desodorante-Aerosol-Axe-Freestyle-Antitranspirante-Hombre-152-mL/00780500031005,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Pack Desodorante Aerosol Axe Freestyle + Antitranspirante Hombre, 152 mL
+Agregar
+$5.790
+precio actual $5.790
+$3.113/100gr
+Axe
+Pack Desodorante Aerosol Axe Freestyle + Antitranspirante Hombre, 152 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0008,00000007892725,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Dove Men On Comfort Protection Hombre, 50 g",Dove Men+Care,50 g,50.0,g,,3390,,,,6780,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-Men-On-Comfort-Protection-Hombre-50-g/00000007892725,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Roll On Dove Men On Comfort Protection Hombre, 50 g
+Agregar
+$3.390
+precio actual $3.390
+$6.780/100gr
+Dove Men+Care
+Desodorante Roll On Dove Men On Comfort Protection Hombre, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0009,00007940030054,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Rexona Men Clinical sport strengh Hombre, 48 g",Rexona Men Clinical,48 g,48.0,g,,6890,,,,14354,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Crema-Rexona-Men-Clinical-sport-strengh-Hombre-48-g/00007940030054,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Crema Rexona Men Clinical sport strengh Hombre, 48 g
+Agregar
+$6.890
+precio actual $6.890
+$14.354/100gr
+Rexona Men Clinical
+Desodorante Crema Rexona Men Clinical sport strengh Hombre, 48 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0010,00000007507632,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Rexona en Barra men barra invisible Hombre, 45 g",Rexona,45 g,45.0,g,Barra,3790,,,,8422,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Rexona-en-Barra-men-barra-invisible-Hombre-45-g/00000007507632,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Antitranspirante Rexona en Barra men barra invisible Hombre, 45 g
+Agregar
+$3.790
+precio actual $3.790
+$8.422/100gr
+Rexona
+Desodorante Antitranspirante Rexona en Barra men barra invisible Hombre, 45 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0011,00750043525697,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Old Spice Para Hombre Elegance Hombre, 50 g",Old Spice,50 g,50.0,g,Barra,3000,,3000,4190,60000,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Barra-Old-Spice-Para-Hombre-Elegance-Hombre-50-g/00750043525697,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Barra Old Spice Para Hombre Elegance Hombre, 50 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.190
+$60.000/KG
+$4.190
+Ahorra $1.190
+Old Spice
+Desodorante Barra Old Spice Para Hombre Elegance Hombre, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0012,00750954665037,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Speed Stick Xtreme Intense, Xtreme Infinite Hombre, 3 Un 150 mL c/u",Speed Stick,3 Un,3.0,Un,,8990,,,,1998,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Speed-Stick-Xtreme-Intense-Xtreme-Infinite-Hombre-3-Un-150-mL-c-u/00750954665037,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Speed Stick Xtreme Intense, Xtreme Infinite Hombre, 3 Un 150 mL c/u
+Agregar
+$8.990
+precio actual $8.990
+$1.998/100ml
+Speed Stick
+Desodorante Aerosol Speed Stick Xtreme Intense, Xtreme Infinite Hombre, 3 Un 150 mL c/u
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0013,00750043512936,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Gel Antitranspirante Secret Ph Balanced Lavender Mujer, 45 g",Secret,45 g,45.0,g,Gel,3000,,3000,3990,6667,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Gel-Antitranspirante-Secret-Ph-Balanced-Lavender-Mujer-45-g/00750043512936,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Gel Antitranspirante Secret Ph Balanced Lavender Mujer, 45 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.990
+$6.667/100gr
+$3.990
+Ahorra $990
+Secret
+Desodorante Gel Antitranspirante Secret Ph Balanced Lavender Mujer, 45 g
+4
+5 de 5 estrellas. 4 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0014,00000007508163,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Dove Clinical Tono Uniforme Mujer, 50 mL",Dove,50 mL,50.0,mL,,5990,,,,11980,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-Clinical-Tono-Uniforme-Mujer-50-mL/00000007508163,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Roll On Dove Clinical Tono Uniforme Mujer, 50 mL
+Agregar
+$5.990
+precio actual $5.990
+$11.980/100ml
+Dove
+Desodorante Roll On Dove Clinical Tono Uniforme Mujer, 50 mL
+1
+1 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0015,00779129302281,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Dove Men Invisible Dry Hombre, 150 mL",Dove Men+Care,150 mL,150.0,mL,,4190,,,,4708,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Dove-Men-Invisible-Dry-Hombre-150-mL/00779129302281,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Dove Men Invisible Dry Hombre, 150 mL
+Agregar
+$4.190
+precio actual $4.190
+$4.708/100gr
+Dove Men+Care
+Desodorante Aerosol Dove Men Invisible Dry Hombre, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0016,00750954606571,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Lady Speed Stick Power Fresh Mujer, 100 mL",Lady Speed Stick,100 mL,100.0,mL,,4190,,,,41900,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Roll-On-Lady-Speed-Stick-Power-Fresh-Mujer-100-mL/00750954606571,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Roll-On Lady Speed Stick Power Fresh Mujer, 100 mL
+Agregar
+$4.190
+precio actual $4.190
+$41.900/LT
+Lady Speed Stick
+Desodorante Roll-On Lady Speed Stick Power Fresh Mujer, 100 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0017,00770200300768,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Fresh Hombre, 1 Un",NIVEA,1 Un,1.0,Un,,6990,,,,2330,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Fresh-Hombre-1-Un/00770200300768,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Nivea Fresh Hombre, 1 Un
+Agregar
+$6.990
+precio actual $6.990
+$2.330/100ml
+NIVEA
+Desodorante Aerosol Nivea Fresh Hombre, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0018,00780490063239,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Etiquet Clasico Mujer, 100 g",Etiquet,100 g,100.0,g,,7190,,,,7190,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Crema-Etiquet-Clasico-Mujer-100-g/00780490063239,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Crema Etiquet Clasico Mujer, 100 g
+Agregar
+$7.190
+precio actual $7.190
+$7.190/100gr
+Etiquet
+Desodorante Crema Etiquet Clasico Mujer, 100 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0019,00780500032343,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Rexona Men Clinical Pack 2X Hombre, 300 mL",Rexona,300 mL,300.0,mL,Pack,8790,,,,2930,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Rexona-Men-Clinical-Pack-2X-Hombre-300-mL/00780500032343,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Rexona Men Clinical Pack 2X Hombre, 300 mL
+Agregar
+$8.790
+precio actual $8.790
+$2.930/100ml
+Rexona
+Desodorante Spray Rexona Men Clinical Pack 2X Hombre, 300 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0020,00780500031276,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona Power Dry Active Emotion Mujer, 2un",Rexona,2un,2.0,un,,6390,,,,2130,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Power-Dry-Active-Emotion-Mujer-2un/00780500031276,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Rexona Power Dry Active Emotion Mujer, 2un
+Agregar
+$6.390
+precio actual $6.390
+$2.130/100ml
+Rexona
+Desodorante Aerosol Rexona Power Dry Active Emotion Mujer, 2un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0021,00779129305060,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Aerosol Axe Musk Hombre,Axe,,,,,3000,,,,1304,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Musk-Hombre/00779129305060,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Axe Musk Hombre
+Agregar
+$3.000
+precio actual $3.000
+$1.304/100ml
+Axe
+Desodorante Aerosol Axe Musk Hombre
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0022,00779129304964,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Aerosol Rexona Men Xtracool Hombre,Rexona,,,,,3000,,,,1200,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Men-Xtracool-Hombre/00779129304964,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Rexona Men Xtracool Hombre
+Agregar
+$3.000
+precio actual $3.000
+$1.200/100ml
+Rexona
+Desodorante Aerosol Rexona Men Xtracool Hombre
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0023,00780500032454,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Dove Sérum 3% Niacinamida + 10x Omega 6, 45 mL",Dove,45 mL,45.0,mL,,3000,,,,6667,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-S-rum-3-Niacinamida-10x-Omega-6-45-mL/00780500032454,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Roll On Dove Sérum 3% Niacinamida + 10x Omega 6, 45 mL
+Agregar
+$3.000
+precio actual $3.000
+$6.667/100ml
+Dove
+Desodorante Roll On Dove Sérum 3% Niacinamida + 10x Omega 6, 45 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0024,00000007507631,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Rexona en Barra men barra xtra cool Hombre, 45 g",Rexona,45 g,45.0,g,Barra,3790,,,,8422,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Rexona-en-Barra-men-barra-xtra-cool-Hombre-45-g/00000007507631,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Antitranspirante Rexona en Barra men barra xtra cool Hombre, 45 g
+Agregar
+$3.790
+precio actual $3.790
+$8.422/100gr
+Rexona
+Desodorante Antitranspirante Rexona en Barra men barra xtra cool Hombre, 45 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0025,00750043525345,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Antitranspirante Secret Invisible Cherry Blossom Mujer, 45 g",Secret,45 g,45.0,g,Barra,4190,,,,93111,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Antitranspirante-Secret-Invisible-Cherry-Blossom-Mujer-45-g/00750043525345,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Antitranspirante Secret Invisible Cherry Blossom Mujer, 45 g
+Agregar
+$4.190
+precio actual $4.190
+$93.111/KG
+Secret
+Desodorante Barra Antitranspirante Secret Invisible Cherry Blossom Mujer, 45 g
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0026,00000007506289,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Antitranspirante Rexona Bamboo & Aloe Vera Mujer, 45 g",Rexona,45 g,45.0,g,Barra,3790,,,,8422,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Barra-Antitranspirante-Rexona-Bamboo-Aloe-Vera-Mujer-45-g/00000007506289,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Barra Antitranspirante Rexona Bamboo & Aloe Vera Mujer, 45 g
+Agregar
+$3.790
+precio actual $3.790
+$8.422/100gr
+Rexona
+Desodorante Barra Antitranspirante Rexona Bamboo & Aloe Vera Mujer, 45 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0027,00750954666522,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Lady Speed Stick Clinical Powder Mujer, 70 g",Lady Speed Stick,70 g,70.0,g,,3000,,3000,4990,42857,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Crema-Lady-Speed-Stick-Clinical-Powder-Mujer-70-g/00750954666522,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Crema Lady Speed Stick Clinical Powder Mujer, 70 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.990
+$42.857/KG
+$4.990
+Ahorra $1.990
+Lady Speed Stick
+Desodorante Crema Lady Speed Stick Clinical Powder Mujer, 70 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0028,00780492554264,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Speed Stick Fresh Hombre, 1 L",Speed Stick,1 L,1.0,L,Barra,5990,,,,5990,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Barra-Speed-Stick-Fresh-Hombre-1-L/00780492554264,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Barra Speed Stick Fresh Hombre, 1 L
+Agregar
+$5.990
+precio actual $5.990
+$5.990/100gr
+Speed Stick
+Desodorante Barra Speed Stick Fresh Hombre, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0029,00779129399575,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL",Axe,150 mL,150.0,mL,,3490,,,,2181,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Para-Hombre-Dark-Temptation-Hombre-150-mL/00779129399575,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+$3.490
+precio actual $3.490
+$2.181/100ml
+Axe
+Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0030,00779129303826,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Aerosol Rexona Clinical Clean Hombre,Rexona,,,,,1000,,,,2941,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Clinical-Clean-Hombre/00779129303826,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Rexona Clinical Clean Hombre
+$1.000
+precio actual $1.000
+$2.941/100gr
+Rexona
+Desodorante Aerosol Rexona Clinical Clean Hombre
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0031,00779129304102,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL",Axe,152 mL,152.0,mL,,3490,,,,3966,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Apollo-En-Aerosol-152-mL/00779129304102,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+$3.490
+precio actual $3.490
+$3.966/100gr
+Axe
+Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0032,00750043520285,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Antitranspirante Spray Extreme Protect,Old Spice,,,,,3290,,,,3656,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Antitranspirante-Spray-Extreme-Protect/00750043520285,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Antitranspirante Spray Extreme Protect
+$3.290
+precio actual $3.290
+$3.656/100gr
+Old Spice
+Antitranspirante Spray Extreme Protect
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0033,00750043525763,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Old Spice Para Hombre Elegance Hombre, 150 mL",Old Spice,150 mL,150.0,mL,,3990,,,,41563,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Para-Hombre-Elegance-Hombre-150-mL/00750043525763,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Old Spice Para Hombre Elegance Hombre, 150 mL
+$3.990
+precio actual $3.990
+$41.563/KG
+Old Spice
+Desodorante Spray Old Spice Para Hombre Elegance Hombre, 150 mL
+1
+5 de 5 estrellas. 1 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0034,00779129304373,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL",Axe,152 mL,152.0,mL,,,,,,,,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Apollo-En-Aerosol-152-mL/00779129304373,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+Axe
+Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0035,00779129302029,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL",AXE,152 mL,152.0,mL,,,,,,,,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Apollo-En-Aerosol-152-mL/00779129302029,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+AXE
+Desodorante Antitranspirante Apollo En Aerosol, 152 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0036,00750043513804,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Old Spice Leña Hombre, 150 mL",Old Spice,150 mL,150.0,mL,,6190,,,,66559,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Le-a-Hombre-150-mL/00750043513804,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Old Spice Leña Hombre, 150 mL
+$6.190
+precio actual $6.190
+$66.559/KG
+Old Spice
+Desodorante Spray Old Spice Leña Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0037,00750043523233,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Spray Old Spice Ocean Legend Hombre,Old Spice,,,,,3290,,,,3427,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Ocean-Legend-Hombre/00750043523233,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Old Spice Ocean Legend Hombre
+$3.290
+precio actual $3.290
+$3.427/100gr
+Old Spice
+Desodorante Spray Old Spice Ocean Legend Hombre
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0038,00750633934914,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Old Spice Hombre Wolfthorn Lata Hombre, 150 mL",Old Spice,150 mL,150.0,mL,,3290,,,,2164,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Hombre-Wolfthorn-Lata-Hombre-150-mL/00750633934914,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Spray Old Spice Hombre Wolfthorn Lata Hombre, 150 mL
+$3.290
+precio actual $3.290
+$2.164/100ml
+Old Spice
+Desodorante Spray Old Spice Hombre Wolfthorn Lata Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0039,00000007503868,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Barra Rexona Men xtra cool Hombre,Rexona,,,,Barra,3790,,,,7580,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Barra-Rexona-Men-xtra-cool-Hombre/00000007503868,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Barra Rexona Men xtra cool Hombre
+$3.790
+precio actual $3.790
+$7.580/100gr
+Rexona
+Desodorante Barra Rexona Men xtra cool Hombre
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0040,00779129304107,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL",AXE,150 mL,150.0,mL,,3490,,,,3966,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:52:40.251Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Para-Hombre-Dark-Temptation-Hombre-150-mL/00779129304107,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,12,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+$3.490
+precio actual $3.490
+$3.966/100gr
+AXE
+Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0041,00780500031711,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Pack Desodorante Aerosol Dove Men, 4 un de 150ml, 1 Un",Dove Men+Care,4 un,4.0,un,Pack,10190,,,,3397,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Pack-Desodorante-Aerosol-Dove-Men-4-un-de-150ml-1-Un/00780500031711,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Pack Desodorante Aerosol Dove Men, 4 un de 150ml, 1 Un
+Agregar
+$10.190
+precio actual $10.190
+$3.397/100ml
+Dove Men+Care
+Pack Desodorante Aerosol Dove Men, 4 un de 150ml, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0042,00400580034499,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Hidrofugal Doble Protección Unisex, 50 mL",Hidrofugal,50 mL,50.0,mL,Barra,11990,,,,29975,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Hidrofugal-Doble-Protecci-n-Unisex-50-mL/00400580034499,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Hidrofugal Doble Protección Unisex, 50 mL
+Agregar
+$11.990
+precio actual $11.990
+$29.975/100gr
+Hidrofugal
+Desodorante Barra Hidrofugal Doble Protección Unisex, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0043,00750043522226,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Secret Coco Pack Mujer, 90 g",Secret,90 g,90.0,g,Pack,6690,,,,7433,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Secret-Coco-Pack-Mujer-90-g/00750043522226,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Secret Coco Pack Mujer, 90 g
+Agregar
+$6.690
+precio actual $6.690
+$7.433/100gr
+Secret
+Desodorante Barra Secret Coco Pack Mujer, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0044,00000004244992,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Antitranspirante Hidrofugal Doble Protección Unisex, 50 mL",Hidrofugal,50 mL,50.0,mL,,11990,,,,23980,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Roll-On-Antitranspirante-Hidrofugal-Doble-Protecci-n-Unisex-50-mL/00000004244992,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Roll On Antitranspirante Hidrofugal Doble Protección Unisex, 50 mL
+Agregar
+$11.990
+precio actual $11.990
+$23.980/100ml
+Hidrofugal
+Desodorante Roll On Antitranspirante Hidrofugal Doble Protección Unisex, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0045,00779129303326,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Dove Granada Mujer, 150 mL",Dove,150 mL,150.0,mL,,4190,,,,4703,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Dove-Granada-Mujer-150-mL/00779129303326,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Dove Granada Mujer, 150 mL
+Agregar
+$4.190
+precio actual $4.190
+$4.703/100gr
+Dove
+Desodorante Aerosol Dove Granada Mujer, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0046,00770211303803,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Para Pies Spray Clinical,Deo Pies,,,,,7490,,,,28808,lt,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Para-Pies-Spray-Clinical/00770211303803,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Para Pies Spray Clinical
+Agregar
+$7.490
+precio actual $7.490
+$28.808/lt
+Deo Pies
+Desodorante Para Pies Spray Clinical
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0047,00780500032346,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Dove Men Clinical Pack 2X Hombre, 300 mL",Dove,300 mL,300.0,mL,Pack,8790,,,,2930,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Dove-Men-Clinical-Pack-2X-Hombre-300-mL/00780500032346,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Dove Men Clinical Pack 2X Hombre, 300 mL
+Agregar
+$8.790
+precio actual $8.790
+$2.930/100ml
+Dove
+Desodorante Spray Dove Men Clinical Pack 2X Hombre, 300 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0048,00000007506285,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Dove Tono Uniforme Coco Mujer, 45 g",Dove,45 g,45.0,g,Barra,3790,,,,8422,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Dove-Tono-Uniforme-Coco-Mujer-45-g/00000007506285,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Dove Tono Uniforme Coco Mujer, 45 g
+Agregar
+$3.790
+precio actual $3.790
+$8.422/100gr
+Dove
+Desodorante Barra Dove Tono Uniforme Coco Mujer, 45 g
+4
+5 de 5 estrellas. 4 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0049,00000007892446,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Dove On Original Mujer, 50 mL",Dove,50 mL,50.0,mL,,3390,,,,6780,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-On-Original-Mujer-50-mL/00000007892446,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Roll On Dove On Original Mujer, 50 mL
+Agregar
+$3.390
+precio actual $3.390
+$6.780/100ml
+Dove
+Desodorante Roll On Dove On Original Mujer, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0050,00779129305158,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona All Body Active Fresh Unisex, 150 mL",Rexona,150 mL,150.0,mL,,4990,,,,33267,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-All-Body-Active-Fresh-Unisex-150-mL/00779129305158,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Rexona All Body Active Fresh Unisex, 150 mL
+Agregar
+$4.990
+precio actual $4.990
+$33.267/LT
+Rexona
+Desodorante Aerosol Rexona All Body Active Fresh Unisex, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0051,00780490201375,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante para Pies Spray Frasco,Brooks,,,,,5790,,,,57900,lt,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-para-Pies-Spray-Frasco/00780490201375,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante para Pies Spray Frasco
+Agregar
+$5.790
+precio actual $5.790
+$57.900/lt
+Brooks
+Desodorante para Pies Spray Frasco
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0052,00750043523359,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Old Spice Para Hombre Leña Hombre, 85 g",Old Spice,85 g,85.0,g,Barra,5590,,,,65765,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Old-Spice-Para-Hombre-Le-a-Hombre-85-g/00750043523359,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Old Spice Para Hombre Leña Hombre, 85 g
+Agregar
+$5.590
+precio actual $5.590
+$65.765/KG
+Old Spice
+Desodorante Barra Old Spice Para Hombre Leña Hombre, 85 g
+1
+4 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0053,00400580872977,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Nivea Black&White Clear Femenino XL Mujer, 200 mL",NIVEA,200 mL,200.0,mL,,3000,,,,1500,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Nivea-Black-White-Clear-Femenino-XL-Mujer-200-mL/00400580872977,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Nivea Black&White Clear Femenino XL Mujer, 200 mL
+Agregar
+$3.000
+precio actual $3.000
+$1.500/100ml
+NIVEA
+Desodorante Spray Nivea Black&White Clear Femenino XL Mujer, 200 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0054,00780490203964,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante para pies Carbon Active,Brooks,,,,,5990,,,,59900,kg,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-para-pies-Carbon-Active/00780490203964,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante para pies Carbon Active
+Agregar
+$5.990
+precio actual $5.990
+$59.900/kg
+Brooks
+Desodorante para pies Carbon Active
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0055,00780490000070,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Etiquet Floral Mujer, 1 Un",Etiquet,1 Un,1.0,Un,,5990,,,,5990,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Roll-On-Etiquet-Floral-Mujer-1-Un/00780490000070,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Roll-On Etiquet Floral Mujer, 1 Un
+Agregar
+$5.990
+precio actual $5.990
+$5.990/100ml
+Etiquet
+Desodorante Roll-On Etiquet Floral Mujer, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0056,00780500032298,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Stick Rexona Ap Powder Mujer, 50 g",Rexona,50 g,50.0,g,,6390,,,,6390,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Stick-Rexona-Ap-Powder-Mujer-50-g/00780500032298,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Stick Rexona Ap Powder Mujer, 50 g
+Agregar
+$6.390
+precio actual $6.390
+$6.390/100gr
+Rexona
+Desodorante Stick Rexona Ap Powder Mujer, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0057,00789115009474,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Dove Reparación Diaria Mujer, 50 g",Dove,50 g,50.0,g,,3000,,3000,4990,6000,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Crema-Dove-Reparaci-n-Diaria-Mujer-50-g/00789115009474,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Crema Dove Reparación Diaria Mujer, 50 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.990
+$6.000/100gr
+$4.990
+Ahorra $1.990
+Dove
+Desodorante Crema Dove Reparación Diaria Mujer, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0058,00750954606674,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Lady Speed Stick floral Mujer, 45 g 2 Un",Lady Speed Stick,45 g,45.0,g,Barra,5990,,,,6656,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Lady-Speed-Stick-floral-Mujer-45-g-2-Un/00750954606674,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Lady Speed Stick floral Mujer, 45 g 2 Un
+Agregar
+$5.990
+precio actual $5.990
+$6.656/100gr
+Lady Speed Stick
+Desodorante Barra Lady Speed Stick floral Mujer, 45 g 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0059,00750100116400,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Old Spice Para Hombre Pure Sport Hombre, 50 g",Old Spice,50 g,50.0,g,Barra,3490,,,,6980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Old-Spice-Para-Hombre-Pure-Sport-Hombre-50-g/00750100116400,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Old Spice Para Hombre Pure Sport Hombre, 50 g
+Agregar
+$3.490
+precio actual $3.490
+$6.980/100gr
+Old Spice
+Desodorante Barra Old Spice Para Hombre Pure Sport Hombre, 50 g
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0060,00750043525706,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Old spice leña Hombre, 50 g",Old Spice,50 g,50.0,g,Barra,3000,,3000,4090,6000,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Old-spice-le-a-Hombre-50-g/00750043525706,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Old spice leña Hombre, 50 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.090
+$6.000/100gr
+$4.090
+Ahorra $1.090
+Old Spice
+Desodorante Barra Old spice leña Hombre, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0061,00750954669313,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Speed Stick Mss Energy Hombre, 91 g",Speed Stick,91 g,91.0,g,,4490,,,,4934,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Speed-Stick-Mss-Energy-Hombre-91-g/00750954669313,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Speed Stick Mss Energy Hombre, 91 g
+Agregar
+$4.490
+precio actual $4.490
+$4.934/100gr
+Speed Stick
+Desodorante Spray Speed Stick Mss Energy Hombre, 91 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0062,00750043525068,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Secret Cherry Blossom Mujer, 93 g",Secret,93 g,93.0,g,,4090,,,,43978,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Secret-Cherry-Blossom-Mujer-93-g/00750043525068,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Secret Cherry Blossom Mujer, 93 g
+Agregar
+$4.090
+precio actual $4.090
+$43.978/KG
+Secret
+Desodorante Spray Secret Cherry Blossom Mujer, 93 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0063,00770201047047,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Crema Speed Stick Clinical Complete Dry Unisex,Speed Stick,,,,,1000,,,,3333,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Crema-Speed-Stick-Clinical-Complete-Dry-Unisex/00770201047047,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Crema Speed Stick Clinical Complete Dry Unisex
+Agregar
+$1.000
+precio actual $1.000
+$3.333/100gr
+Speed Stick
+Desodorante Crema Speed Stick Clinical Complete Dry Unisex
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0064,00780490204861,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante para Pies Mujer 42K Lata,Brooks,,,,,5990,,,,59900,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-para-Pies-Mujer-42K-Lata/00780490204861,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante para Pies Mujer 42K Lata
+Agregar
+$5.990
+precio actual $5.990
+$59.900/LT
+Brooks
+Desodorante para Pies Mujer 42K Lata
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0065,00000007893335,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Dove Men On Invisible Dry Hombre, 50 mL",Dove Men+Care,50 mL,50.0,mL,,3390,,,,6780,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Roll-On-Dove-Men-On-Invisible-Dry-Hombre-50-mL/00000007893335,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Roll-On Dove Men On Invisible Dry Hombre, 50 mL
+Agregar
+$3.390
+precio actual $3.390
+$6.780/100ml
+Dove Men+Care
+Desodorante Roll-On Dove Men On Invisible Dry Hombre, 50 mL
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0066,00779129303246,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona antitranspirante aerosol women cotton dry Mujer, 150 mL",Rexona,150 mL,150.0,mL,,3790,,,,2527,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-antitranspirante-aerosol-women-cotton-dry-Mujer-150-mL/00779129303246,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Rexona antitranspirante aerosol women cotton dry Mujer, 150 mL
+Agregar
+$3.790
+precio actual $3.790
+$2.527/100ml
+Rexona
+Desodorante Aerosol Rexona antitranspirante aerosol women cotton dry Mujer, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0067,00750043516137,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Old Spice Antitranspirante Sudor Defence Hombre, 1 Un",Old Spice,1 Un,1.0,Un,,6190,,,,2063,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Antitranspirante-Sudor-Defence-Hombre-1-Un/00750043516137,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Old Spice Antitranspirante Sudor Defence Hombre, 1 Un
+$6.190
+precio actual $6.190
+$2.063/100ml
+Old Spice
+Desodorante Spray Old Spice Antitranspirante Sudor Defence Hombre, 1 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0068,00780492554452,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Speed Stick Fresh Hombre, 1 Un",Speed Stick,1 Un,1.0,Un,Barra,8990,,,,3746,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Barra-Speed-Stick-Fresh-Hombre-1-Un/00780492554452,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Barra Speed Stick Fresh Hombre, 1 Un
+$8.990
+precio actual $8.990
+$3.746/100gr
+Speed Stick
+Desodorante Barra Speed Stick Fresh Hombre, 1 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0069,00750955287629,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Garnier Dermo-Eficacia Niacinamida Mujer, 150 mL",Garnier,150 mL,150.0,mL,,4190,,,,3434,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Garnier-Dermo-Eficacia-Niacinamida-Mujer-150-mL/00750955287629,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Garnier Dermo-Eficacia Niacinamida Mujer, 150 mL
+$4.190
+precio actual $4.190
+$3.434/100gr
+Garnier
+Desodorante Aerosol Garnier Dermo-Eficacia Niacinamida Mujer, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0070,00789115006430,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Aerosol Rexona Clinical Extra Dry Mujer,Rexona,,,,,5790,,,,6363,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Clinical-Extra-Dry-Mujer/00789115006430,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Rexona Clinical Extra Dry Mujer
+$5.790
+precio actual $5.790
+$6.363/100gr
+Rexona
+Desodorante Aerosol Rexona Clinical Extra Dry Mujer
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0071,00770201899210,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Old Spice Hombre VIP Lata Hombre, 150 mL",Old Spice,150 mL,150.0,mL,,3290,,,,2164,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-Hombre-VIP-Lata-Hombre-150-mL/00770201899210,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Old Spice Hombre VIP Lata Hombre, 150 mL
+$3.290
+precio actual $3.290
+$2.164/100ml
+Old Spice
+Desodorante Spray Old Spice Hombre VIP Lata Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0072,00779129304271,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL",Axe,150 mL,150.0,mL,,,,,,,,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Para-Hombre-Dark-Temptation-Hombre-150-mL/00779129304271,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+Axe
+Desodorante Aerosol Axe Para Hombre Dark Temptation Hombre, 150 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0073,00750043520283,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Antitranspirante Old Spice Barra Extreme Protect Hombre,Old Spice,,,,Barra,3490,,,,6980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Old-Spice-Barra-Extreme-Protect-Hombre/00750043520283,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Antitranspirante Old Spice Barra Extreme Protect Hombre
+$3.490
+precio actual $3.490
+$6.980/100gr
+Old Spice
+Desodorante Antitranspirante Old Spice Barra Extreme Protect Hombre
+1
+5 de 5 estrellas. 1 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0074,00750043512931,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Desodorante Spray Antitranspirante pH Balanced Lavander,Secret,,,,,3890,,,,4183,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Desodorante-Spray-Antitranspirante-pH-Balanced-Lavander/00750043512931,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Desodorante Spray Antitranspirante pH Balanced Lavander
+$3.890
+precio actual $3.890
+$4.183/100gr
+Secret
+Desodorante Spray Antitranspirante pH Balanced Lavander
+1
+5 de 5 estrellas. 1 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0075,00780500032300,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Pack Desodorante Roll On Dove Original Mujer, 2 Un de 50ml",Dove,2 Un,2.0,Un,Pack,5690,,,,5269,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Pack-Desodorante-Roll-On-Dove-Original-Mujer-2-Un-de-50ml/00780500032300,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Pack Desodorante Roll On Dove Original Mujer, 2 Un de 50ml
+$5.690
+precio actual $5.690
+$5.269/100gr
+Dove
+Pack Desodorante Roll On Dove Original Mujer, 2 Un de 50ml
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0076,00780490000003,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Pack Roll-On Etiquet 2 Desodorante Men Hombre,Etiquet,,,,Pack,5890,,,,4908,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Pack-Roll-On-Etiquet-2-Desodorante-Men-Hombre/00780490000003,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Pack Roll-On Etiquet 2 Desodorante Men Hombre
+$5.890
+precio actual $5.890
+$4.908/100gr
+Etiquet
+Pack Roll-On Etiquet 2 Desodorante Men Hombre
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0077,00750043523235,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Antitranspirante Hombre Barra Ocean Legend,Old Spice,,,,Barra,3490,,,,6980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Antitranspirante-Hombre-Barra-Ocean-Legend/00750043523235,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Antitranspirante Hombre Barra Ocean Legend
+$3.490
+precio actual $3.490
+$6.980/100gr
+Old Spice
+Antitranspirante Hombre Barra Ocean Legend
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CD5-E0078,00750043515688,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,Spray Antitranspirante Old Spice Sudor Defense Seco,Old Spice,,,,,3290,,,,2193,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:53:03.187Z,https://www.lider.cl/ip/Spray-Antitranspirante-Old-Spice-Sudor-Defense-Seco/00750043515688,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,25,"Spray Antitranspirante Old Spice Sudor Defense Seco
+$3.290
+precio actual $3.290
+$2.193/100ml
+Old Spice
+Spray Antitranspirante Old Spice Sudor Defense Seco
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CD5,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CD5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,

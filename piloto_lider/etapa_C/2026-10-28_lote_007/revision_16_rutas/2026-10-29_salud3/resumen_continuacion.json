@@ -1,0 +1,64 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_reconocimiento_subrutas_proteccion",
+  "codigos_nuevos": 97,
+  "observaciones_continuacion": 207,
+  "codigos_distintos_observados": 188,
+  "consolidado_anterior": 9149,
+  "consolidado_vigente": 9246,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T18:37:05.281Z",
+    "estado": "control_humano_reconocimiento_subrutas_proteccion",
+    "pagina": 1,
+    "ruta": "Protección femenina; reconocimiento de Protectores y Toallas",
+    "tab_id": "2",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025",
+    "filtro_Lider_pendiente_de_reaplicar": true
+  },
+  "capturas_diarias_programadas": false,
+  "rutas_visitadas": [
+    {
+      "ruta_actual_id": "8527299_2519590",
+      "etiqueta": "Salud y bienestar",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 22,
+      "codigos_observados_acumulados": 166,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "totales_anunciados_observados": [
+        187,
+        188
+      ],
+      "ultimo_total": 187,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes"
+    },
+    {
+      "ruta_actual_id": "8527299_4512281",
+      "etiqueta": "Cuidado adulto mayor",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 27,
+      "codigos_observados_acumulados": 119,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3
+      ],
+      "totales_anunciados_observados": [
+        130,
+        131
+      ],
+      "ultimo_total": 131,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes"
+    }
+  ]
+}

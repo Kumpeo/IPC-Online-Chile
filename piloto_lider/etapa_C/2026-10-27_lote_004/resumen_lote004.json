@@ -1,0 +1,18 @@
+{
+  "estado": "parcial_interrupcion_conexion_navegador",
+  "lecturas": 175,
+  "apariciones_validas": 2053,
+  "codigos_unicos_lote": 676,
+  "codigos_nuevos": 611,
+  "productos_consolidados": 3259,
+  "rutas_con_lectura": 33,
+  "rutas_preparadas": 107,
+  "rutas_igualan_total": 22,
+  "rutas_parciales": 11,
+  "rutas_sin_iniciar": 74,
+  "cola_pendiente_global": 723,
+  "lecturas_cuarentena": 0,
+  "referencia": "Peñalolén/despacho",
+  "programacion_diaria": false,
+  "fichas_abiertas": 0
+}

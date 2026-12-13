@@ -1,0 +1,12 @@
+{
+  "productos_unicos_consolidados": 1550,
+  "duplicados_en_vista": 0,
+  "lecturas_discordantes_cuarentena": 1,
+  "cuarentena_excluida_de_datos": true,
+  "precios_positivos_o_nulos": true,
+  "huellas_historicas_intactas": true,
+  "antecedentes_verificados": 11,
+  "programacion": false,
+  "fichas_abiertas": 0,
+  "precio_indice_asignado": false
+}

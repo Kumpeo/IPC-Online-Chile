@@ -1,0 +1,26 @@
+[
+  {
+    "breadcrumb": [
+      {
+        "texto": "Vitaminas y suplementos",
+        "url": "https://www.lider.cl/content/vitaminas-y-suplementos/87737502"
+      },
+      {
+        "texto": "Omega",
+        "url": "https://www.lider.cl/browse/vitaminas-y-suplementos/omega/87737502_92658541"
+      }
+    ],
+    "opciones": [
+      {
+        "id": "flavor-cápsulasblandas",
+        "seleccionado": "true",
+        "texto": "Cápsulas blandas, $25.990\nCápsulas blandas\n$25.990\n$10.565/100gr"
+      }
+    ],
+    "texto_publico": "Vitaminas y suplementos/Omega\nWinkler nutrition\nSuplemento Alimentario Omega 3\nEl precio actual es\n$25.990\n$10.565/100gr\nAgregar al carro\n",
+    "titulo": "Suplemento Alimentario Omega 3",
+    "url": "https://www.lider.cl/ip/Suplemento-Alimentario-Omega-3/00780466627059?_rdr=1",
+    "codigo_objetivo": "00780466627059",
+    "timestamp_utc": "2026-10-30T16:48:38.636Z"
+  }
+]

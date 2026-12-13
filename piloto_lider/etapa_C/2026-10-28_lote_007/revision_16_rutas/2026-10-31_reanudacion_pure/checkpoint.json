@@ -1,0 +1,14 @@
+{
+  "fecha_local": "2026-10-31",
+  "timestamp_utc": "2026-10-31T15:23:51.326Z",
+  "estado": "control_humano_visible_al_reconectar",
+  "codigo_pendiente": "00780466627155",
+  "producto": "Puré de Papas Instantáneo Vegano con Proteína, 250 g",
+  "referencia_comuna": "Peñalolén",
+  "referencia_modalidad": "despacho",
+  "nuevas_lecturas": 0,
+  "consolidado_preservado": 9272,
+  "rutas_pendientes": 16,
+  "incidencias_previas_conservadas": true,
+  "capturas_diarias_programadas": false
+}

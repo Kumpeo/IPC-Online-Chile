@@ -1,0 +1,322 @@
+[
+  {
+    "indice_ruta": 0,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Pasta Dental",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Pasta dental",
+        "codigos_acumulados": 125,
+        "ultimo_total_anunciado": 142,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 1,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Cepillo Dental",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Cepillo dental",
+        "codigos_acumulados": 112,
+        "ultimo_total_anunciado": 140,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 2,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Enjuague Bucal",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Enjuague bucal",
+        "codigos_acumulados": 53,
+        "ultimo_total_anunciado": 56,
+        "paginas_con_lecturas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 4,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "pagina9_sin_coincidencias_verificada; cobertura_no_exhaustiva",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Cuidado bucal",
+        "codigos_acumulados": 271,
+        "ultimo_total_anunciado": 353,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 5,
+    "grupo_antecedente": "Desodorantes y cuidado corporal",
+    "subcategoria_antecedente": "Desodorantes",
+    "estado_operativo": "parcial_nueva_taxonomia",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Desodorantes",
+        "codigos_acumulados": 296,
+        "ultimo_total_anunciado": 367,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 7,
+    "grupo_antecedente": "Desodorantes y cuidado corporal",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "redirige_a_Desodorantes; equivalencia_universo_pendiente",
+    "coberturas_vigentes": [],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 8,
+    "grupo_antecedente": "Jabones",
+    "subcategoria_antecedente": "Jabón liquido",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Jabon liquido corporal",
+        "codigos_acumulados": 69,
+        "ultimo_total_anunciado": 75,
+        "paginas_con_lecturas": [
+          1,
+          2
+        ]
+      },
+      {
+        "etiqueta": "Jabon liquido de mano",
+        "codigos_acumulados": 73,
+        "ultimo_total_anunciado": 88,
+        "paginas_con_lecturas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 12,
+    "grupo_antecedente": "Jabones",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Jabones y accesorios baño",
+        "codigos_acumulados": 189,
+        "ultimo_total_anunciado": 233,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 14,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Protectores diarios",
+    "estado_operativo": "parcial_ultima_pagina_leida; diferencias_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Protectores diarios",
+        "codigos_acumulados": 153,
+        "ultimo_total_anunciado": 165,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 15,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Toallas higienicas y tampones",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Tampones",
+        "codigos_acumulados": 21,
+        "ultimo_total_anunciado": 21,
+        "paginas_con_lecturas": [
+          1
+        ]
+      },
+      {
+        "etiqueta": "Toalla higiénicas",
+        "codigos_acumulados": 100,
+        "ultimo_total_anunciado": 113,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 18,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "parcial_ultima_pagina_leida; diferencias_y_taxonomia_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Protección femenina",
+        "codigos_acumulados": 263,
+        "ultimo_total_anunciado": 311,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 19,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Vitaminas y suplementos",
+    "estado_operativo": "parcial_ultima_pagina_leida; diferencias_y_taxonomia_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Vitaminas y suplementos",
+        "codigos_acumulados": 117,
+        "ultimo_total_anunciado": 128,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 20,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Primeros auxilios",
+    "estado_operativo": "parcial_nueva_taxonomia; diferencias_de_conteo_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Primeros auxilios",
+        "codigos_acumulados": 73,
+        "ultimo_total_anunciado": 78,
+        "paginas_con_lecturas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 22,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "parcial_ultima_pagina_leida; diferencias_y_taxonomia_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Salud y bienestar",
+        "codigos_acumulados": 166,
+        "ultimo_total_anunciado": 187,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 23,
+    "grupo_antecedente": "Cuidado adulto mayor",
+    "subcategoria_antecedente": "Lentes de descanso",
+    "estado_operativo": "busqueda_exacta_solo_filtro_Marketplace; sin_opcion_Lider; no_descartado_definitivamente",
+    "coberturas_vigentes": [],
+    "aceptacion_exhaustividad": false
+  },
+  {
+    "indice_ruta": 27,
+    "grupo_antecedente": "Cuidado adulto mayor",
+    "subcategoria_antecedente": "Revisar Todo",
+    "estado_operativo": "parcial_ultima_pagina_leida; diferencias_y_taxonomia_pendientes",
+    "coberturas_vigentes": [
+      {
+        "etiqueta": "Cuidado adulto mayor",
+        "codigos_acumulados": 119,
+        "ultimo_total_anunciado": 131,
+        "paginas_con_lecturas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "aceptacion_exhaustividad": false
+  }
+]

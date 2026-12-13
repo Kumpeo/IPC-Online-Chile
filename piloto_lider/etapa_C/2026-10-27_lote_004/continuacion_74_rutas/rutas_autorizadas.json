@@ -1,0 +1,520 @@
+[
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Flan",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/flan/45669105_15349134_31961073",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Jalea",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/jalea/45669105_15349134_45976369",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Leche Asada y Arroz con leche",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/leche-asada-y-arroz-con-leche/45669105_15349134_75960253",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Sémola",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/semola/45669105_15349134_41710927",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Compotas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/compotas/45669105_15349134_40696280",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Postres Cremosos",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/postres-cremosos/45669105_15349134_39105273",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Postres Tipo Mousse",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/postres-tipo-mousse/45669105_15349134_84090179",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Dulces mermeladas y manjar",
+    "subcategoria": "Leche condensada y evaporada",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/leche-condensada-y-evaporada/45669105_21333127_69217375",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Dulces mermeladas y manjar",
+    "subcategoria": "Manjar y dulces de leche",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/manjar_y_dulces_de_leche/45669105_21333127_86772668",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Dulces mermeladas y manjar",
+    "subcategoria": "Mermeladas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/mermeladas/45669105_21333127_73460512",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Dulces mermeladas y manjar",
+    "subcategoria": "Miel y dulces",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/miel_y_dulces/45669105_21333127_09156956",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Chanco y Mantecoso",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/chanco-y-mantecoso/45669105_72564080_89974098",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Gauda",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/gauda/45669105_72564080_21161375",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Untable y Fundido",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/untable-y-fundido/45669105_72564080_80746235",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Queso Fresco",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/queso-fresco/45669105_72564080_66028932",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Granulados y Rallados",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/granulados-y-rallados/45669105_72564080_73251959",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Especialidades y Tablas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/especialidades-y-tablas/45669105_72564080_76845273",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Snack",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/snack/45669105_72564080_66637065",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Cabra y Oveja",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/cabra-y-oveja/45669105_72564080_31680545",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Veganos",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/veganos/45669105_72564080_93322279",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Cheddar",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/cheddar/45669105_72564080_52422189",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Mantequillas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/mantequillas/45669105_15064481_07799555",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Margarinas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/margarinas/45669105_15064481_90195359",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Mantecas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/mantecas/45669105_15064481_83830629",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Levaduras",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/levaduras/45669105_15064481_78611651",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/45669105_15064481",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Cremas",
+    "subcategoria": "Cremas Light",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/cremas/cremas-light/45669105_27824002_97669671",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Cremas",
+    "subcategoria": "Crema Sin Lactosa",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/cremas/crema-sin-lactosa/45669105_27824002_28300135",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Cremas",
+    "subcategoria": "Crema Tradicional",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/cremas/crema-tradicional/45669105_27824002_53554811",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Cremas",
+    "subcategoria": "Cremas Refrigeradas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/cremas/cremas-refrigeradas/45669105_27824002_12967063",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Cremas",
+    "subcategoria": "Crema Chantilly",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/cremas/crema-chantilly/45669105_27824002_27008959",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Huevos de campo y gallina libre",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-de-campo-y-gallina-libre/45669105_43398659_48802880",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Huevos tradicionales",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-tradicionales/45669105_43398659_42673615",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Huevos de codorniz",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-de-codorniz/45669105_43398659_52629740",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Otros",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/otros/45669105_43398659_63187578",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/45669105_43398659",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan de Molde Blanco",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-de-molde-blanco/73535247_22477361_83966286",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan de Molde Integral",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-de-molde-integral/73535247_22477361_84415371",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Especial",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-especial/73535247_22477361_93414754",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Pita",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-pita/73535247_22477361_29378700",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Hot Dog y Hamburguesa",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/hot-dog-y-hamburguesa/73535247_22477361_90821749",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan para Hornear en Casa",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-para-hornear-en-casa/73535247_22477361_98730837",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Tortillas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/tortillas/73535247_22477361_17270661",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Masas pizzas y empanadas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/masas-pizzas-y-empanadas/73535247_22477361_55255262",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Funcional y Sin Gluten",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-funcional-y-sin-gluten/73535247_22477361_62947705",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Rallado",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-rallado/73535247_22477361_17916289",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Cocktelería",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/cockteleria/73535247_22477361_69746250",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Tradicional",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/tradicional/73535247_87066079_10579506",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Baguette",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/baguette/73535247_87066079_75533995",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Ciabatta",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/ciabatta/73535247_87066079_76033537",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan Cocktail",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-cocktail/73535247_87066079_15359640",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Especial",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/especial/73535247_87066079_52254435",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Hot Dog y Hamburguesa",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/hot-dog-y-hamburguesa/73535247_87066079_90180394",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan de Campo y Alemán",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-de-campo-y-aleman/73535247_87066079_55828653",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan Pita",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-pita/73535247_87066079_18746396",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan dulce",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-dulce/73535247_87066079_42419035",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Tortas y Pasteles",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/tortas-y-pasteles/73535247_90671850_29178081",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Tartas y Kuchen",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/tartas-y-kuchen/73535247_90671850_23047733",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Queques y Brazos de Reina",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/queques-y-brazos-de-reina/73535247_90671850_30058345",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Magdalenas y Bizcochos",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/magdalenas-y-bizcochos/73535247_90671850_21460083",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Alfajores",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/alfajores/73535247_90671850_54272476",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Masas Dulces y Hojaldrados",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/masas-dulces-y-hojaldrados/73535247_90671850_34676385",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Dulces Artesanales",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/dulces-artesanales/73535247_90671850_37916949",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Pan de Pascua y Pan Dulce",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/pan-de-pascua-y-pan-dulce/73535247_90671850_31388464",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Bases para Tortas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/bases-para-tortas/73535247_90671850_20471163",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Leche Condensada y Evaporada",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/leche-condensada-y-evaporada/73535247_58054857_72888453",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Coberturas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/coberturas/73535247_58054857_58622238",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Cremas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/cremas/73535247_58054857_96912309",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Decoración",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/decoracion/73535247_58054857_60545993",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Esencias",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/esencias/73535247_58054857_40023146",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Féculas y Polvos",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/feculas-y-polvos/73535247_58054857_15688045",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Mezclas y Premezclas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/mezclas-y-premezclas/73535247_58054857_73821449",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Azúcar",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/azucar/73535247_58054857_71112270",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Endulzantes",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/endulzantes/73535247_58054857_28368901",
+    "estado": "pendiente_otro_lote"
+  }
+]

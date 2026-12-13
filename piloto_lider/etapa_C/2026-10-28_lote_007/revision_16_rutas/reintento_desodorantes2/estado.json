@@ -1,0 +1,17 @@
+{
+  "fecha_local": "2026-10-28",
+  "timestamp_utc": "2026-10-29T01:46:46.092Z",
+  "estado": "control_humano_visible_al_retomar",
+  "pagina": 2,
+  "categoria": "Desodorantes",
+  "filtro_referencia": "Vendido por Lider; no verificado de nuevo por bloqueo",
+  "comuna_referencia": "Peñalolén",
+  "modalidad_referencia": "despacho",
+  "lecturas_nuevas": 0,
+  "codigos_nuevos": 0,
+  "consolidado_vigente": 8736,
+  "base_vigente": "../continuacion_enjuague2/productos_consolidados.csv",
+  "incidencias": "previas conservadas sin cambio",
+  "capturas_diarias_programadas": false,
+  "tab_id": "2"
+}

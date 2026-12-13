@@ -1,0 +1,314 @@
+{
+  "fecha_anotacion": "2026-10-27",
+  "motivo": "Usuario aclara que dirección guardada en Lider apunta a Peñalolén; no se confirma retrospectivamente cada sesión.",
+  "referencia_actual": {
+    "comuna": "Peñalolén",
+    "modalidad": "despacho",
+    "fuente": "declaracion_usuario",
+    "alcance": "referencia actual; no geolocalización retrospectiva"
+  },
+  "precios_historicos_modificados": false,
+  "registros_referenciados": [
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_reanudacion/observaciones_parciales.json",
+      "fila_indice": 0,
+      "id_piloto": "RP001",
+      "codigo_fuente": "00780261500655",
+      "timestamp_original": "2026-10-22T16:42:50.841Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_reanudacion/observaciones_parciales.json",
+      "fila_indice": 1,
+      "id_piloto": "RP002",
+      "codigo_fuente": "00780142022013",
+      "timestamp_original": "2026-10-22T16:43:07.536Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_reanudacion/observaciones_parciales.json",
+      "fila_indice": 2,
+      "id_piloto": "RP003",
+      "codigo_fuente": "00780261500657",
+      "timestamp_original": "2026-10-22T16:43:10.517Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 0,
+      "id_piloto": "RP001",
+      "codigo_fuente": "00780261500655",
+      "timestamp_original": "2026-10-22T16:42:50.841Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 1,
+      "id_piloto": "RP002",
+      "codigo_fuente": "00780142022013",
+      "timestamp_original": "2026-10-22T16:43:07.536Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 2,
+      "id_piloto": "RP003",
+      "codigo_fuente": "00780261500657",
+      "timestamp_original": "2026-10-22T16:43:10.517Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 3,
+      "id_piloto": "RP004",
+      "codigo_fuente": "00780261500656",
+      "timestamp_original": "2026-10-22T16:54:23.039Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 4,
+      "id_piloto": "RP008",
+      "codigo_fuente": "00780465140020",
+      "timestamp_original": "2026-10-22T16:54:26.210Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/consolidado_seis_2026-10-22.json",
+      "fila_indice": 5,
+      "id_piloto": "RP010",
+      "codigo_fuente": "00780142000224",
+      "timestamp_original": "2026-10-22T16:54:30.653Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/observaciones_RP004_RP008_RP010.json",
+      "fila_indice": 0,
+      "id_piloto": "RP004",
+      "codigo_fuente": "00780261500656",
+      "timestamp_original": "2026-10-22T16:54:23.039Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/observaciones_RP004_RP008_RP010.json",
+      "fila_indice": 1,
+      "id_piloto": "RP008",
+      "codigo_fuente": "00780465140020",
+      "timestamp_original": "2026-10-22T16:54:26.210Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_OP01_tres_pendientes/observaciones_RP004_RP008_RP010.json",
+      "fila_indice": 2,
+      "id_piloto": "RP010",
+      "codigo_fuente": "00780142000224",
+      "timestamp_original": "2026-10-22T16:54:30.653Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 0,
+      "id_piloto": "RP001",
+      "codigo_fuente": "00780261500655",
+      "timestamp_original": "2026-10-22T16:42:50.841Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 1,
+      "id_piloto": "RP002",
+      "codigo_fuente": "00780142022013",
+      "timestamp_original": "2026-10-22T16:43:07.536Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 2,
+      "id_piloto": "RP003",
+      "codigo_fuente": "00780261500657",
+      "timestamp_original": "2026-10-22T16:43:10.517Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 3,
+      "id_piloto": "RP004",
+      "codigo_fuente": "00780261500656",
+      "timestamp_original": "2026-10-22T16:54:23.039Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 4,
+      "id_piloto": "RP008",
+      "codigo_fuente": "00780465140020",
+      "timestamp_original": "2026-10-22T16:54:26.210Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_precio_disponibilidad/consolidado_seis_suplementado.json",
+      "fila_indice": 5,
+      "id_piloto": "RP010",
+      "codigo_fuente": "00780142000224",
+      "timestamp_original": "2026-10-22T16:54:30.653Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 0,
+      "id_piloto": "RP001",
+      "codigo_fuente": "00780261500655",
+      "timestamp_original": "2026-10-22T16:42:50.841Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 1,
+      "id_piloto": "RP002",
+      "codigo_fuente": "00780142022013",
+      "timestamp_original": "2026-10-22T16:43:07.536Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 2,
+      "id_piloto": "RP003",
+      "codigo_fuente": "00780261500657",
+      "timestamp_original": "2026-10-22T16:43:10.517Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 3,
+      "id_piloto": "RP004",
+      "codigo_fuente": "00780261500656",
+      "timestamp_original": "2026-10-22T16:54:23.039Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 4,
+      "id_piloto": "RP008",
+      "codigo_fuente": "00780465140020",
+      "timestamp_original": "2026-10-22T16:54:26.210Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-22_terminos_leidos/estado_seis_revision_documental.json",
+      "fila_indice": 5,
+      "id_piloto": "RP010",
+      "codigo_fuente": "00780142000224",
+      "timestamp_original": "2026-10-22T16:54:30.653Z",
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 0,
+      "id_piloto": "RP001",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 1,
+      "id_piloto": "RP002",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 2,
+      "id_piloto": "RP003",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 3,
+      "id_piloto": "RP004",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 4,
+      "id_piloto": "RP008",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    },
+    {
+      "archivo": "piloto_lider/comprobaciones/2026-10-27_revision_local_universalidad/tabla_universalidad.json",
+      "fila_indice": 5,
+      "id_piloto": "RP010",
+      "codigo_fuente": null,
+      "timestamp_original": null,
+      "comuna_original": "La Reina",
+      "estado": "revision_geografica_pendiente",
+      "comuna_retrospectiva_confirmada": null
+    }
+  ],
+  "limite": "Son referencias a filas en archivos y vistas, no recuento de observaciones únicas. También aplica a tablas CSV derivadas equivalentes."
+}

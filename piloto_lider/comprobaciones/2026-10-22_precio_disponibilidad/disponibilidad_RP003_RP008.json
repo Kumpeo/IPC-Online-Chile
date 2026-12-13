@@ -1,0 +1,24 @@
+[
+  {
+    "id_piloto": "RP003",
+    "codigo_fuente": "00780261500657",
+    "timestamp_utc": "2026-10-22T16:58:29.405Z",
+    "url": "https://super.lider.cl/ip/arroz-y-legumbres/00780261500657",
+    "boton_agregar_visible": true,
+    "boton_agregar_habilitado": true,
+    "vendedor_lider_observado": true,
+    "metodo": "solo lectura de señal UI; sin agregar al carro",
+    "contexto": "La Reina/despacho confirmados por usuario para esta verificación; no dirección guardada"
+  },
+  {
+    "id_piloto": "RP008",
+    "codigo_fuente": "00780465140020",
+    "timestamp_utc": "2026-10-22T16:58:39.422Z",
+    "url": "https://super.lider.cl/ip/arroz-y-legumbres/00780465140020",
+    "boton_agregar_visible": true,
+    "boton_agregar_habilitado": true,
+    "vendedor_lider_observado": true,
+    "metodo": "solo lectura de señal UI; sin agregar al carro",
+    "contexto": "La Reina/despacho confirmados por usuario para esta verificación; no dirección guardada"
+  }
+]

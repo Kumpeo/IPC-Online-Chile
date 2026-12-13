@@ -1,0 +1,86 @@
+[
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Alimento Humedo",
+    "url": "https://super.lider.cl/browse/mascotas/perro/alimento-humedo/07089592_29432822_02175062",
+    "antes_codigos_organicos": 25,
+    "codigos_acumulados": 46,
+    "total_anunciado_ultima_lectura": 46,
+    "paginas_revision": 2,
+    "lecturas_revision": 16,
+    "estado": "igual_total_anunciado"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Snack y Premios",
+    "url": "https://super.lider.cl/browse/mascotas/perro/snack-y-premios/07089592_29432822_49543527",
+    "antes_codigos_organicos": 35,
+    "codigos_acumulados": 84,
+    "total_anunciado_ultima_lectura": 84,
+    "paginas_revision": 2,
+    "lecturas_revision": 19,
+    "estado": "igual_total_anunciado"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Accesorios y Juguetes",
+    "url": "https://super.lider.cl/browse/mascotas/perro/accesorios-y-juguetes/07089592_29432822_42226397",
+    "antes_codigos_organicos": 80,
+    "codigos_acumulados": 113,
+    "total_anunciado_ultima_lectura": 113,
+    "paginas_revision": 3,
+    "lecturas_revision": 21,
+    "estado": "igual_total_anunciado"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Alimento Seco",
+    "url": "https://super.lider.cl/browse/mascotas/gato/alimento-seco/07089592_85723699_38537300",
+    "antes_codigos_organicos": 34,
+    "codigos_acumulados": 51,
+    "total_anunciado_ultima_lectura": 51,
+    "paginas_revision": 2,
+    "lecturas_revision": 15,
+    "estado": "igual_total_anunciado"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Snack y Premios",
+    "url": "https://super.lider.cl/browse/mascotas/gato/snack-y-premios/07089592_85723699_83034796",
+    "antes_codigos_organicos": 31,
+    "codigos_acumulados": 52,
+    "total_anunciado_ultima_lectura": 52,
+    "paginas_revision": 2,
+    "lecturas_revision": 15,
+    "estado": "igual_total_anunciado"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Familiar",
+    "subcategoria": "Quiches y Tortillas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/quiches-y-tortillas/17061702_45518396_74728975",
+    "antes_codigos_organicos": 0,
+    "codigos_acumulados": 0,
+    "total_anunciado_ultima_lectura": null,
+    "paginas_revision": 1,
+    "lecturas_revision": 4,
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Postres",
+    "subcategoria": "Ir a la Categoría",
+    "url": "https://super.lider.cl/content/platos-preparados/17061702",
+    "antes_codigos_organicos": 38,
+    "codigos_acumulados": 38,
+    "total_anunciado_ultima_lectura": null,
+    "paginas_revision": 1,
+    "lecturas_revision": 4,
+    "estado": "entrada_general_revisada_sin_denominador"
+  }
+]

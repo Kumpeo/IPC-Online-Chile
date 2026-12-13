@@ -1,0 +1,3662 @@
+[
+  {
+    "observacion_id": "C003-L0001-P001",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P002",
+    "codigo_fuente": "00209514000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P003",
+    "codigo_fuente": "00218103000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P004",
+    "codigo_fuente": "00213197000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P005",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P006",
+    "codigo_fuente": "00210647000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P007",
+    "codigo_fuente": "00213382000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P008",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P009",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P011",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0001-P012",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P001",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P002",
+    "codigo_fuente": "00209514000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P003",
+    "codigo_fuente": "00218103000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P004",
+    "codigo_fuente": "00213197000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P005",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P006",
+    "codigo_fuente": "00210647000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P007",
+    "codigo_fuente": "00213382000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P008",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P009",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P011",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0002-P012",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P001",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P002",
+    "codigo_fuente": "00209514000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P003",
+    "codigo_fuente": "00218103000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P004",
+    "codigo_fuente": "00213197000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P005",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P006",
+    "codigo_fuente": "00210647000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P007",
+    "codigo_fuente": "00213382000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P008",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P009",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P011",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P012",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P013",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P014",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P015",
+    "codigo_fuente": "00212012000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P020",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0003-P022",
+    "codigo_fuente": "00213922000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P001",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P002",
+    "codigo_fuente": "00209514000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P003",
+    "codigo_fuente": "00218103000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P004",
+    "codigo_fuente": "00213197000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P005",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P006",
+    "codigo_fuente": "00210647000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P007",
+    "codigo_fuente": "00213382000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P008",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P009",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P011",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P012",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P013",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P014",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P015",
+    "codigo_fuente": "00212012000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P020",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0004-P022",
+    "codigo_fuente": "00213922000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P001",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P002",
+    "codigo_fuente": "00209514000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P003",
+    "codigo_fuente": "00218103000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P004",
+    "codigo_fuente": "00213197000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P005",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P006",
+    "codigo_fuente": "00210647000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P007",
+    "codigo_fuente": "00213382000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P008",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P009",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P011",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P012",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P013",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P014",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P015",
+    "codigo_fuente": "00212012000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P020",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P022",
+    "codigo_fuente": "00213922000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P024",
+    "codigo_fuente": "00210326000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P026",
+    "codigo_fuente": "00218333000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P027",
+    "codigo_fuente": "00211658000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P029",
+    "codigo_fuente": "00210061000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P030",
+    "codigo_fuente": "00218267000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0005-P031",
+    "codigo_fuente": "00209047000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P002",
+    "codigo_fuente": "00209388000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P003",
+    "codigo_fuente": "00218265000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P004",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P005",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P006",
+    "codigo_fuente": "00218178000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P008",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P009",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P010",
+    "codigo_fuente": "00218201000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P011",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0006-P012",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P002",
+    "codigo_fuente": "00209388000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P003",
+    "codigo_fuente": "00218265000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P004",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P005",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P006",
+    "codigo_fuente": "00218178000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P008",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P009",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P010",
+    "codigo_fuente": "00218201000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P011",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0007-P012",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P002",
+    "codigo_fuente": "00209388000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P003",
+    "codigo_fuente": "00218265000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P004",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P005",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P006",
+    "codigo_fuente": "00218178000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P008",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P009",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P010",
+    "codigo_fuente": "00218201000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P011",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P012",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P013",
+    "codigo_fuente": "00218166000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P014",
+    "codigo_fuente": "00209186000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P015",
+    "codigo_fuente": "00218167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P016",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P017",
+    "codigo_fuente": "00209256000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P018",
+    "codigo_fuente": "00218274000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P019",
+    "codigo_fuente": "00209209000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P020",
+    "codigo_fuente": "00210154000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P021",
+    "codigo_fuente": "00209182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P022",
+    "codigo_fuente": "00209498000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0008-P023",
+    "codigo_fuente": "00209424000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P002",
+    "codigo_fuente": "00209388000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P003",
+    "codigo_fuente": "00218265000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P004",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P005",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P006",
+    "codigo_fuente": "00218178000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P008",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P009",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P010",
+    "codigo_fuente": "00218201000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P011",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P012",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P013",
+    "codigo_fuente": "00218166000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P014",
+    "codigo_fuente": "00209186000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P015",
+    "codigo_fuente": "00218167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P016",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P017",
+    "codigo_fuente": "00209256000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P018",
+    "codigo_fuente": "00218274000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P019",
+    "codigo_fuente": "00209209000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P020",
+    "codigo_fuente": "00210154000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P021",
+    "codigo_fuente": "00209182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P022",
+    "codigo_fuente": "00209498000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0009-P023",
+    "codigo_fuente": "00209424000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P002",
+    "codigo_fuente": "00209388000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P003",
+    "codigo_fuente": "00218265000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P004",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P005",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P006",
+    "codigo_fuente": "00218178000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P008",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P009",
+    "codigo_fuente": "00212572000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P010",
+    "codigo_fuente": "00218201000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P011",
+    "codigo_fuente": "00211182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P012",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P013",
+    "codigo_fuente": "00218166000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P014",
+    "codigo_fuente": "00209186000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P015",
+    "codigo_fuente": "00218167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P016",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P017",
+    "codigo_fuente": "00209256000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P018",
+    "codigo_fuente": "00218274000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P019",
+    "codigo_fuente": "00209209000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P020",
+    "codigo_fuente": "00210154000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P021",
+    "codigo_fuente": "00209182000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P022",
+    "codigo_fuente": "00209498000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P023",
+    "codigo_fuente": "00209424000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P024",
+    "codigo_fuente": "00209212000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P025",
+    "codigo_fuente": "00218266000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P026",
+    "codigo_fuente": "00209213000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P027",
+    "codigo_fuente": "00209189000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0010-P028",
+    "codigo_fuente": "00218267000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P001",
+    "codigo_fuente": "00209411000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P002",
+    "codigo_fuente": "00209392000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P003",
+    "codigo_fuente": "00209401000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P004",
+    "codigo_fuente": "00209386000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P005",
+    "codigo_fuente": "00218409000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P006",
+    "codigo_fuente": "00212012000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P007",
+    "codigo_fuente": "00212791000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P009",
+    "codigo_fuente": "00210061000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0011-P010",
+    "codigo_fuente": "00209047000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P006",
+    "codigo_fuente": "00212262000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P007",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P008",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P009",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P011",
+    "codigo_fuente": "00212263000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0012-P012",
+    "codigo_fuente": "00209680000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P006",
+    "codigo_fuente": "00212262000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P007",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P008",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P009",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P011",
+    "codigo_fuente": "00212263000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0013-P012",
+    "codigo_fuente": "00209680000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P006",
+    "codigo_fuente": "00212262000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P007",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P008",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P009",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P011",
+    "codigo_fuente": "00212263000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P012",
+    "codigo_fuente": "00209680000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P013",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P014",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P017",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P018",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P021",
+    "codigo_fuente": "00212791000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0014-P022",
+    "codigo_fuente": "00211824000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P006",
+    "codigo_fuente": "00212262000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P007",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P008",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P009",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P011",
+    "codigo_fuente": "00212263000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P012",
+    "codigo_fuente": "00209680000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P013",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P014",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P017",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P018",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P021",
+    "codigo_fuente": "00212791000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0015-P022",
+    "codigo_fuente": "00211824000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P006",
+    "codigo_fuente": "00212262000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P007",
+    "codigo_fuente": "00218138000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P008",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P009",
+    "codigo_fuente": "00218168000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P011",
+    "codigo_fuente": "00212263000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P012",
+    "codigo_fuente": "00209680000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P013",
+    "codigo_fuente": "00212810000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P014",
+    "codigo_fuente": "00210360000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P017",
+    "codigo_fuente": "00212590000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P018",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P021",
+    "codigo_fuente": "00212791000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P022",
+    "codigo_fuente": "00211824000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0016-P025",
+    "codigo_fuente": "00218333000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0017-P003",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0017-P004",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0017-P006",
+    "codigo_fuente": "00218333000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0017-P010",
+    "codigo_fuente": "00210326000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0018-P003",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0018-P004",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0018-P008",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0018-P011",
+    "codigo_fuente": "00210326000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P003",
+    "codigo_fuente": "00209319000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P004",
+    "codigo_fuente": "00210916000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P008",
+    "codigo_fuente": "00218332000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P011",
+    "codigo_fuente": "00210326000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P014",
+    "codigo_fuente": "00218333000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0019-P016",
+    "codigo_fuente": "00211658000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0020-P010",
+    "codigo_fuente": "00211824000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0021-P002",
+    "codigo_fuente": "00209047000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0021-P003",
+    "codigo_fuente": "00218167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0021-P004",
+    "codigo_fuente": "00211658000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0022-P006",
+    "codigo_fuente": "00209406000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0023-P006",
+    "codigo_fuente": "00209406000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0024-P006",
+    "codigo_fuente": "00209406000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0027-P019",
+    "codigo_fuente": "00079919209833",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0027-P020",
+    "codigo_fuente": "00218078000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P001",
+    "codigo_fuente": "00209152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P002",
+    "codigo_fuente": "00209148000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P003",
+    "codigo_fuente": "00209165000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P004",
+    "codigo_fuente": "00209167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P005",
+    "codigo_fuente": "00209175000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P006",
+    "codigo_fuente": "00209097000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P008",
+    "codigo_fuente": "00218398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P011",
+    "codigo_fuente": "00218399000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0028-P012",
+    "codigo_fuente": "00209115000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P001",
+    "codigo_fuente": "00209152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P002",
+    "codigo_fuente": "00209148000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P003",
+    "codigo_fuente": "00209165000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P004",
+    "codigo_fuente": "00209167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P005",
+    "codigo_fuente": "00209175000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P006",
+    "codigo_fuente": "00209097000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P008",
+    "codigo_fuente": "00218398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P011",
+    "codigo_fuente": "00218399000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P012",
+    "codigo_fuente": "00209115000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P013",
+    "codigo_fuente": "00209013000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P014",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P015",
+    "codigo_fuente": "00209127000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P016",
+    "codigo_fuente": "00209100000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P017",
+    "codigo_fuente": "00215005000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P018",
+    "codigo_fuente": "00215030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P019",
+    "codigo_fuente": "00215051000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P020",
+    "codigo_fuente": "00217030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P021",
+    "codigo_fuente": "00215032000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0029-P022",
+    "codigo_fuente": "00209014000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P001",
+    "codigo_fuente": "00209152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P002",
+    "codigo_fuente": "00209148000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P003",
+    "codigo_fuente": "00209165000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P004",
+    "codigo_fuente": "00209167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P005",
+    "codigo_fuente": "00209175000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P006",
+    "codigo_fuente": "00209097000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P008",
+    "codigo_fuente": "00218398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P011",
+    "codigo_fuente": "00218399000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P012",
+    "codigo_fuente": "00209115000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P013",
+    "codigo_fuente": "00209013000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P014",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P015",
+    "codigo_fuente": "00209127000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P016",
+    "codigo_fuente": "00209100000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P017",
+    "codigo_fuente": "00215005000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P018",
+    "codigo_fuente": "00215030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P019",
+    "codigo_fuente": "00215051000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P020",
+    "codigo_fuente": "00217030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P021",
+    "codigo_fuente": "00215032000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0030-P022",
+    "codigo_fuente": "00209014000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P001",
+    "codigo_fuente": "00209152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P002",
+    "codigo_fuente": "00209148000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P003",
+    "codigo_fuente": "00209165000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P004",
+    "codigo_fuente": "00209167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P005",
+    "codigo_fuente": "00209175000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P006",
+    "codigo_fuente": "00209097000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P008",
+    "codigo_fuente": "00218398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P011",
+    "codigo_fuente": "00218399000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P012",
+    "codigo_fuente": "00209115000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P013",
+    "codigo_fuente": "00209013000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P014",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P015",
+    "codigo_fuente": "00209127000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P016",
+    "codigo_fuente": "00209100000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P017",
+    "codigo_fuente": "00215005000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P018",
+    "codigo_fuente": "00215030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P019",
+    "codigo_fuente": "00215051000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P020",
+    "codigo_fuente": "00217030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P021",
+    "codigo_fuente": "00215032000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0031-P022",
+    "codigo_fuente": "00209014000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P001",
+    "codigo_fuente": "00209152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P002",
+    "codigo_fuente": "00209148000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P003",
+    "codigo_fuente": "00209165000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P004",
+    "codigo_fuente": "00209167000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P005",
+    "codigo_fuente": "00209175000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P006",
+    "codigo_fuente": "00209097000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P008",
+    "codigo_fuente": "00218398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P011",
+    "codigo_fuente": "00218399000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P012",
+    "codigo_fuente": "00209115000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P013",
+    "codigo_fuente": "00209013000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P014",
+    "codigo_fuente": "00209098000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P015",
+    "codigo_fuente": "00209127000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P016",
+    "codigo_fuente": "00209100000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P017",
+    "codigo_fuente": "00215005000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P018",
+    "codigo_fuente": "00215030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P019",
+    "codigo_fuente": "00215051000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P020",
+    "codigo_fuente": "00217030000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P021",
+    "codigo_fuente": "00215032000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0032-P022",
+    "codigo_fuente": "00209014000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0033-P003",
+    "codigo_fuente": "00218054000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0033-P004",
+    "codigo_fuente": "00209391000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0033-P005",
+    "codigo_fuente": "00209385000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0034-P003",
+    "codigo_fuente": "00218054000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0034-P004",
+    "codigo_fuente": "00209391000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0034-P005",
+    "codigo_fuente": "00209385000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0034-P016",
+    "codigo_fuente": "00209400000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0040-P016",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0042-P025",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0042-P028",
+    "codigo_fuente": "00216034000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0042-P033",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0043-P025",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0043-P028",
+    "codigo_fuente": "00216034000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0043-P033",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0044-P025",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0044-P028",
+    "codigo_fuente": "00216034000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0044-P033",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0045-P025",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0045-P028",
+    "codigo_fuente": "00216034000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0045-P033",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0046-P025",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0046-P028",
+    "codigo_fuente": "00216034000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0046-P033",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0047-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0048-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0049-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0050-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0051-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0052-P007",
+    "codigo_fuente": "00218111000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0052-P010",
+    "codigo_fuente": "00216613000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0053-P007",
+    "codigo_fuente": "00218111000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0053-P010",
+    "codigo_fuente": "00216613000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0053-P014",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0053-P018",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0054-P007",
+    "codigo_fuente": "00218111000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0054-P010",
+    "codigo_fuente": "00216613000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0054-P014",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0054-P018",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0055-P007",
+    "codigo_fuente": "00218111000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0055-P010",
+    "codigo_fuente": "00216613000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0055-P014",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0055-P018",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0057-P004",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0057-P011",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0058-P004",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0058-P011",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0059-P004",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0059-P011",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0060-P004",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0060-P011",
+    "codigo_fuente": "00216347000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0061-P010",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0062-P010",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0062-P015",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0063-P010",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0063-P015",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0064-P006",
+    "codigo_fuente": "00218024000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0064-P012",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0064-P017",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0065-P006",
+    "codigo_fuente": "00218024000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0065-P012",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0065-P017",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0066-P006",
+    "codigo_fuente": "00218024000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0066-P012",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0066-P017",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0067-P006",
+    "codigo_fuente": "00218024000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0067-P012",
+    "codigo_fuente": "00216612000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0067-P017",
+    "codigo_fuente": "00209163000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0068-P006",
+    "codigo_fuente": "00218152000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0068-P008",
+    "codigo_fuente": "00216473000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0069-P001",
+    "codigo_fuente": "00216473000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0069-P005",
+    "codigo_fuente": "00216492000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0069-P010",
+    "codigo_fuente": "00209398000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0070-P007",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0070-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0071-P007",
+    "codigo_fuente": "00216930000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0071-P011",
+    "codigo_fuente": "00216365000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0075-P004",
+    "codigo_fuente": "00218335000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0100-P003",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0101-P003",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0106-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0107-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0108-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0109-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0110-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0111-P029",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0114-P006",
+    "codigo_fuente": "00780190701030",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0115-P006",
+    "codigo_fuente": "00780469005000",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0125-P028",
+    "codigo_fuente": "00208502000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0138-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0138-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0138-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0139-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0139-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0139-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0140-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0140-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0140-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0141-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0141-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0141-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0142-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0142-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0142-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0143-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0143-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0143-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0144-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0144-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0144-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0144-P039",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0144-P041",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0145-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0145-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0145-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0145-P039",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0145-P041",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0146-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0146-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0146-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0146-P039",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0146-P041",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0147-P001",
+    "codigo_fuente": "00780122000610",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0147-P002",
+    "codigo_fuente": "00780122000609",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0147-P003",
+    "codigo_fuente": "00780122000607",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0147-P039",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0147-P041",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0148-P007",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0149-P007",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0150-P028",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0151-P028",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0152-P028",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0153-P028",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0154-P028",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0156-P018",
+    "codigo_fuente": "00008569660805",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0159-P005",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0160-P005",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0160-P016",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0160-P023",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0161-P010",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0161-P021",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0161-P029",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0163-P014",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0163-P023",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0164-P014",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0164-P023",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0164-P026",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0165-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0165-P009",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0165-P011",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0166-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0166-P009",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0166-P011",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0167-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0167-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0168-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0168-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0168-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0168-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0168-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0168-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0169-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0169-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0169-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0169-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0169-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0169-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0170-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0170-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0170-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0170-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0170-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0170-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0171-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0171-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0171-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0171-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0171-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0171-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0172-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0172-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0172-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0172-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0172-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0172-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0173-P009",
+    "codigo_fuente": "00780191603861",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0173-P010",
+    "codigo_fuente": "00780193001713",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0173-P016",
+    "codigo_fuente": "00780961170052",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0173-P017",
+    "codigo_fuente": "00780190700716",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0173-P018",
+    "codigo_fuente": "00780961170113",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0173-P021",
+    "codigo_fuente": "00779036002788",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0175-P021",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0176-P021",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0177-P021",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0177-P025",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0177-P029",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0178-P006",
+    "codigo_fuente": "00780961170973",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0178-P009",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0178-P011",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0179-P006",
+    "codigo_fuente": "00780961170973",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0179-P009",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0179-P011",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0179-P013",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0181-P013",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0181-P014",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0182-P007",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0182-P022",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0182-P029",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0182-P034",
+    "codigo_fuente": "00232700000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0183-P007",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0183-P022",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0183-P029",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0183-P034",
+    "codigo_fuente": "00232700000000",
+    "incidencias": "contenido_no_normalizado_desde_titulo; precio_por_peso_o_medida; no total de una pieza"
+  },
+  {
+    "observacion_id": "C003-L0185-P015",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0185-P023",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0186-P014",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0186-P021",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0186-P022",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0188-P015",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0190-P015",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0190-P027",
+    "codigo_fuente": "00040005049351",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0190-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0190-P035",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0191-P015",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0191-P027",
+    "codigo_fuente": "00040005049351",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0191-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0191-P035",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0192-P008",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0192-P012",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0193-P008",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0193-P012",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0193-P017",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0194-P008",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0194-P022",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0194-P025",
+    "codigo_fuente": "00040005075234",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0194-P027",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0195-P005",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0195-P010",
+    "codigo_fuente": "00040000457981",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0195-P011",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0196-P005",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0196-P010",
+    "codigo_fuente": "00040000457981",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0196-P011",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0196-P014",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0200-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0201-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0202-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0202-P036",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0203-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0203-P036",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0204-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0204-P036",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0205-P033",
+    "codigo_fuente": "00780273001040",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0205-P036",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0206-P010",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0206-P011",
+    "codigo_fuente": "00007457002400",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0207-P010",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0207-P011",
+    "codigo_fuente": "00007457002400",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0207-P017",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0208-P010",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0208-P011",
+    "codigo_fuente": "00007457002400",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0208-P017",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0218-P021",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0222-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0223-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0223-P018",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0224-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0224-P018",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0225-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0225-P018",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0226-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0226-P018",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0227-P004",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0227-P018",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0228-P002",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0228-P005",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0228-P011",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P002",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P005",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P011",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P016",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P017",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P021",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P022",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0229-P023",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0230-P003",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P004",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P005",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P012",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P013",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P020",
+    "codigo_fuente": "00761303576056",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P021",
+    "codigo_fuente": "00780155200783",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P023",
+    "codigo_fuente": "00761303129914",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P024",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0230-P027",
+    "codigo_fuente": "00780390800084",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0230-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0230-P030",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0230-P035",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P003",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P004",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P005",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P012",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P013",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P020",
+    "codigo_fuente": "00761303576056",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P021",
+    "codigo_fuente": "00780155200783",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P023",
+    "codigo_fuente": "00761303129914",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P024",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P027",
+    "codigo_fuente": "00780390800084",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0231-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0231-P030",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0231-P035",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P038",
+    "codigo_fuente": "00780390800132",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0231-P039",
+    "codigo_fuente": "00780390800313",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P041",
+    "codigo_fuente": "00761303425111",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0231-P043",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0231-P044",
+    "codigo_fuente": "00844529130751",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P003",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P004",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P005",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P012",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P013",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P020",
+    "codigo_fuente": "00761303576056",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P021",
+    "codigo_fuente": "00780155200783",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P023",
+    "codigo_fuente": "00761303129914",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P024",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P027",
+    "codigo_fuente": "00780390800084",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0232-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0232-P030",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0232-P035",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P038",
+    "codigo_fuente": "00780390800132",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0232-P039",
+    "codigo_fuente": "00780390800313",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P041",
+    "codigo_fuente": "00761303425111",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0232-P043",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0232-P044",
+    "codigo_fuente": "00844529130751",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P003",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P004",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P005",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P012",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P013",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P020",
+    "codigo_fuente": "00761303576056",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P021",
+    "codigo_fuente": "00780155200783",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P023",
+    "codigo_fuente": "00761303129914",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P024",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P027",
+    "codigo_fuente": "00780390800084",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0233-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0233-P030",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0233-P035",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P038",
+    "codigo_fuente": "00780390800132",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0233-P039",
+    "codigo_fuente": "00780390800313",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P041",
+    "codigo_fuente": "00761303425111",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0233-P043",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0233-P044",
+    "codigo_fuente": "00844529130751",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P003",
+    "codigo_fuente": "00780155200796",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P004",
+    "codigo_fuente": "00844529200220",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P005",
+    "codigo_fuente": "00780155200812",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P012",
+    "codigo_fuente": "00780257540208",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P013",
+    "codigo_fuente": "00780155200847",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P018",
+    "codigo_fuente": "00780270540238",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P019",
+    "codigo_fuente": "00780155200851",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P020",
+    "codigo_fuente": "00761303576056",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P021",
+    "codigo_fuente": "00780155200783",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P023",
+    "codigo_fuente": "00761303129914",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P024",
+    "codigo_fuente": "00761303576030",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P027",
+    "codigo_fuente": "00780390800084",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0234-P028",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0234-P030",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0234-P035",
+    "codigo_fuente": "00780155200777",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P038",
+    "codigo_fuente": "00780390800132",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0234-P039",
+    "codigo_fuente": "00780390800313",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P041",
+    "codigo_fuente": "00761303425111",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0234-P043",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0234-P044",
+    "codigo_fuente": "00844529130751",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0235-P001",
+    "codigo_fuente": "00761303425111",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0235-P004",
+    "codigo_fuente": "00761303576059",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0235-P007",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0235-P008",
+    "codigo_fuente": "00761328786145",
+    "incidencias": "contenido_no_normalizado_desde_titulo; pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0235-P010",
+    "codigo_fuente": "00844529130751",
+    "incidencias": "pack_o_peso_variable_revisar"
+  },
+  {
+    "observacion_id": "C003-L0235-P012",
+    "codigo_fuente": "00040000660500",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0236-P002",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0236-P003",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0236-P004",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0237-P007",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0237-P009",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0237-P010",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0238-P007",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0238-P009",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0238-P010",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0239-P007",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0240-P007",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0240-P015",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0240-P021",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0241-P007",
+    "codigo_fuente": "00040005024742",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0241-P015",
+    "codigo_fuente": "00780465603284",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  },
+  {
+    "observacion_id": "C003-L0241-P021",
+    "codigo_fuente": "00040005024743",
+    "incidencias": "contenido_no_normalizado_desde_titulo"
+  }
+]

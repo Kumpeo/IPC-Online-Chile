@@ -1,0 +1,11 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "pagina9_sin_coincidencias_verificada; balance_operativo_guardado",
+  "codigos_nuevos": 0,
+  "consolidado_vigente": 9272,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "control_humano_visible": false,
+  "capturas_diarias_programadas": false,
+  "proximo_trabajo": "resolver_diferencias_de_cobertura_y_comparabilidad_sin_repetir_capturas_sin_evidencia_nueva"
+}

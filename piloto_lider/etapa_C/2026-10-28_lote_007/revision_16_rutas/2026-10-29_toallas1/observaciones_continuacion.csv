@@ -1,0 +1,439 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior,lote,subcategoria_grupo_original,ruta_categoria_completa,vendedor,fuente_atributos,moneda,base_precio_publicado,disponibilidad,fuente_comuna,pertenencia_estado,patrocinado,criterio_vista,fechas_motivo,version_catalogo,numero_pertenencias,subcategoria,fecha_local_captura,alcance_lectura
+C007R16T1-E0001,00780650096282,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Normal Tela Suave Nocturna, 7 Un",Ladysoft,7 Un,7.0,Un,,1000,,1000,1590,143,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Normal-Tela-Suave-Nocturna-7-Un/00780650096282,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Normal Tela Suave Nocturna, 7 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.590
+$143/EA
+$1.590
+Ahorra $590
+Ladysoft
+Toallas Higiénicas Normal Tela Suave Nocturna, 7 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0002,00780650096072,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Sport Ultradelgada con Alas Tela Suave, 8 Un",Ladysoft,8 Un,8.0,Un,,1000,,1000,1850,125,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Sport-Ultradelgada-con-Alas-Tela-Suave-8-Un/00780650096072,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Sport Ultradelgada con Alas Tela Suave, 8 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.850
+$125/un
+$1.850
+Ahorra $850
+Ladysoft
+Toallas Higiénicas Sport Ultradelgada con Alas Tela Suave, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0003,00770202616191,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Nosotras Buenas Noches Esencial, 8 Un",Nosotras,8 Un,8.0,Un,,1000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nosotras-Buenas-Noches-Esencial-8-Un/00770202616191,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Nosotras Buenas Noches Esencial, 8 Un
+Agregar
+$1.000
+precio actual $1.000
+$125/EA
+Nosotras
+Toallas Higiénicas Nosotras Buenas Noches Esencial, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0004,00770202618090,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Nosotras Diarios Largos, 30 Un",Nosotras,30 Un,30.0,Un,,1000,,1000,1790,34,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Largos-30-Un/00770202618090,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Nosotras Diarios Largos, 30 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.790
+$34/EA
+$1.790
+Ahorra $790
+Nosotras
+Protectores Femeninos Nosotras Diarios Largos, 30 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0005,00770202617362,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas con Alas Normal Tela Suave Algodón, 10 Un",Nosotras,10 Un,10.0,Un,,1000,,1000,1090,100,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Normal-Tela-Suave-Algod-n-10-Un/00770202617362,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas con Alas Normal Tela Suave Algodón, 10 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.090
+$100/EA
+$1.090
+Ahorra $90
+Nosotras
+Toallas Higiénicas con Alas Normal Tela Suave Algodón, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0006,00750043513791,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Con Alas Infinity Nocturna, 16 Un",Always,16 Un,16.0,Un,,3000,,3000,4490,188,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Con-Alas-Infinity-Nocturna-16-Un/00750043513791,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Con Alas Infinity Nocturna, 16 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.490
+$188/EA
+$4.490
+Ahorra $1.490
+Always
+Toallas Higiénicas Con Alas Infinity Nocturna, 16 Un
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0007,00750043521261,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Always Diarios, 80 Un",Always,80 Un,80.0,Un,,3000,,3000,3490,3750,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Always-Diarios-80-Un/00750043521261,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Always Diarios, 80 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.490
+$3.750/100units
+$3.490
+Ahorra $490
+Always
+Protectores Femeninos Always Diarios, 80 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0008,00780960403163,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Nocturna Extra Protección, 6 Un",Kotex,6 Un,6.0,Un,,1000,,,,167,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturna-Extra-Protecci-n-6-Un/00780960403163,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Nocturna Extra Protección, 6 Un
+Agregar
+$1.000
+precio actual $1.000
+$167/EA
+Kotex
+Toallas Higiénicas Nocturna Extra Protección, 6 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0009,00750043513790,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Always con Alas Infinity Día, 18 Un",Always,18 Un,18.0,Un,,3000,,3000,4490,166,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Always-con-Alas-Infinity-D-a-18-Un/00750043513790,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Always con Alas Infinity Día, 18 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.490
+$166/EA
+$4.490
+Ahorra $1.490
+Always
+Toallas Higiénicas Always con Alas Infinity Día, 18 Un
+4
+3 de 5 estrellas. 4 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0010,00779362000356,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Kotex Cuidado Diario, 100 Un",Kotex,100 Un,100.0,Un,,3000,,3000,3990,3000,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-Cuidado-Diario-100-Un/00779362000356,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex Cuidado Diario, 100 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.990
+$3.000/100units
+$3.990
+Ahorra $990
+Kotex
+Protectores Femeninos Kotex Cuidado Diario, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0011,00780960401225,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla Higiénica Ultradiscreta Nocturna, 15 Un",Kotex,15 Un,15.0,Un,,2000,,2000,2490,133,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-Higi-nica-Ultradiscreta-Nocturna-15-Un/00780960401225,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla Higiénica Ultradiscreta Nocturna, 15 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.490
+$133/EA
+$2.490
+Ahorra $490
+Kotex
+Toalla Higiénica Ultradiscreta Nocturna, 15 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0012,00779025009612,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Diurna Ultradelgadas Tela Ultraseca, 16 Un",Ladysoft,16 Un,16.0,Un,,2000,,2000,3290,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Diurna-Ultradelgadas-Tela-Ultraseca-16-Un/00779025009612,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Diurna Ultradelgadas Tela Ultraseca, 16 Un
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $3.290
+$125/EA
+$3.290
+Ahorra $1.290
+Ladysoft
+Toallas Higiénicas Diurna Ultradelgadas Tela Ultraseca, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0013,00770242580128,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Ultrafina Discreta, 10 Un",Kotex,10 Un,10.0,Un,,1000,,1000,1190,100,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Ultrafina-Discreta-10-Un/00770242580128,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Ultrafina Discreta, 10 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.190
+$100/EA
+$1.190
+Ahorra $190
+Kotex
+Toallas Higiénicas Ultrafina Discreta, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0014,00780650000124,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Femeninas Cotidian Lady Incontinencia Nocturna, 8 Un",Cotidian Lady,8 Un,8.0,Un,,3000,,3000,4490,375,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Femeninas-Cotidian-Lady-Incontinencia-Nocturna-8-Un/00780650000124,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Femeninas Cotidian Lady Incontinencia Nocturna, 8 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.490
+$375/EA
+$4.490
+Ahorra $1.490
+Cotidian Lady
+Toallas Femeninas Cotidian Lady Incontinencia Nocturna, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0015,00779462601081,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Femeninas Kotex Extra Protección, 8 Un",Kotex,8 Un,8.0,Un,,1000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Femeninas-Kotex-Extra-Protecci-n-8-Un/00779462601081,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Femeninas Kotex Extra Protección, 8 Un
+Agregar
+$1.000
+precio actual $1.000
+$125/EA
+Kotex
+Toallas Femeninas Kotex Extra Protección, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0016,00780460354326,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Nocturna Suave Extra Protección, 9 Un",Emulady,9 Un,9.0,Un,,1000,,1000,,11111,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-Nocturna-Suave-Extra-Protecci-n-9-Un/00780460354326,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Nocturna Suave Extra Protección, 9 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$11.111/EA
+Emulady
+Toalla higiénica Nocturna Suave Extra Protección, 9 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0017,00780460354324,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Nocturna Ultraseca, 10 Un",Emulady,10 Un,10.0,Un,,1000,,1000,,10000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-Nocturna-Ultraseca-10-Un/00780460354324,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Nocturna Ultraseca, 10 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$10.000/EA
+Emulady
+Toalla higiénica Nocturna Ultraseca, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0018,00780460354319,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Día Active Flex Suave, 10 Un",Emulady,10 Un,10.0,Un,,1000,,1000,,100,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-D-a-Active-Flex-Suave-10-Un/00780460354319,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Día Active Flex Suave, 10 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$100/EA
+Emulady
+Toalla higiénica Día Active Flex Suave, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0019,00780460354322,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Nocturna Suave, 10 Un",Emulady,10 Un,10.0,Un,,1000,,1000,,100,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-Nocturna-Suave-10-Un/00780460354322,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Nocturna Suave, 10 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$100/EA
+Emulady
+Toalla higiénica Nocturna Suave, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0020,00780460354320,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Día Normal Ultraseca, 12 Un",Emulady,12 Un,12.0,Un,,1000,,1000,,8333,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-D-a-Normal-Ultraseca-12-Un/00780460354320,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Día Normal Ultraseca, 12 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$8.333/EA
+Emulady
+Toalla higiénica Día Normal Ultraseca, 12 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0021,00780460354317,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica Día Normal Suave, 11 Un",Emulady,11 Un,11.0,Un,,1000,,1000,,91,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-D-a-Normal-Suave-11-Un/00780460354317,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica Día Normal Suave, 11 Un
+Rebaja
+Agregar
+$1.000
+precio actual $1.000
+$91/EA
+Emulady
+Toalla higiénica Día Normal Suave, 11 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0022,00770202615362,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Larga Extra Suave, 24 Un",Nosotras,24 Un,24.0,Un,,3000,,3000,3390,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Larga-Extra-Suave-24-Un/00770202615362,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Larga Extra Suave, 24 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.390
+$125/EA
+$3.390
+Ahorra $390
+Nosotras
+Toallas Higiénicas Larga Extra Suave, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0023,00770202615361,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toalla higiénica larga de día ultra delgada extra suave flujo abundante, 8 Un",Nosotras,8 Un,8.0,Un,,1000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toalla-higi-nica-larga-de-d-a-ultra-delgada-extra-suave-flujo-abundante-8-Un/00770202615361,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toalla higiénica larga de día ultra delgada extra suave flujo abundante, 8 Un
+Agregar
+$1.000
+precio actual $1.000
+$125/EA
+Nosotras
+Toalla higiénica larga de día ultra delgada extra suave flujo abundante, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0024,00770202749554,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Nosotras Diarios Corto X, 40 Un",Nosotras,40 Un,40.0,Un,,1350,,1350,1790,34,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Corto-X-40-Un/00770202749554,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Nosotras Diarios Corto X, 40 Un
+Rebaja
+Agregar
+$1.350
+precio actual $1.350, Costaba $1.790
+$34/EA
+$1.790
+Ahorra $440
+Nosotras
+Protectores Femeninos Nosotras Diarios Corto X, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0025,00780650096279,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave, 14 Un",Ladysoft,14 Un,14.0,Un,,2150,,,,134,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Ladysoft-Nocturna-Ultradelgada-Tela-Suave-14-Un/00780650096279,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave, 14 Un
+Agregar
+$2.150
+precio actual $2.150
+$134/EA
+Ladysoft
+Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave, 14 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0026,00780960402846,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Kotex Diarios Antibacterial, 40 Un",Kotex,40 Un,40.0,Un,,1390,,1390,1790,35,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-Diarios-Antibacterial-40-Un/00780960402846,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex Diarios Antibacterial, 40 Un
+Rebaja
+Agregar
+$1.390
+precio actual $1.390, Costaba $1.790
+$35/EA
+$1.790
+Ahorra $400
+Kotex
+Protectores Femeninos Kotex Diarios Antibacterial, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0027,00779025009613,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Normal Tela Suave, 16 Un",Ladysoft,16 Un,16.0,Un,,2490,,2490,3290,156,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Normal-Tela-Suave-16-Un/00779025009613,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Normal Tela Suave, 16 Un
+Rebaja
+Agregar
+$2.490
+precio actual $2.490, Costaba $3.290
+$156/EA
+$3.290
+Ahorra $800
+Ladysoft
+Toallas Higiénicas Normal Tela Suave, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0028,00744100815460,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Tampones Kotex Tamaño Medio con Aplicador, 8 Un",Kotex,8 Un,8.0,Un,,2090,,2090,2750,261,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Tampones-Kotex-Tama-o-Medio-con-Aplicador-8-Un/00744100815460,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Tampones Kotex Tamaño Medio con Aplicador, 8 Un
+Rebaja
+Agregar
+$2.090
+precio actual $2.090, Costaba $2.750
+$261/EA
+$2.750
+Ahorra $660
+Kotex
+Tampones Kotex Tamaño Medio con Aplicador, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0029,00750043523300,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Ultrafina Suave, Extra Largas, 14 Un",Always,14 Un,14.0,Un,,3090,,3090,3790,221,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Ultrafina-Suave-Extra-Largas-14-Un/00750043523300,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Ultrafina Suave, Extra Largas, 14 Un
+Rebaja
+Agregar
+$3.090
+precio actual $3.090, Costaba $3.790
+$221/EA
+$3.790
+Ahorra $700
+Always
+Toallas Higiénicas Ultrafina Suave, Extra Largas, 14 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0030,00770202615154,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Buenas Noches Ultra Delgada Tela Extra Suave, 14 Un",Nosotras,14 Un,14.0,Un,,2090,,,,149,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Buenas-Noches-Ultra-Delgada-Tela-Extra-Suave-14-Un/00770202615154,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Buenas Noches Ultra Delgada Tela Extra Suave, 14 Un
+Agregar
+$2.090
+precio actual $2.090
+$149/EA
+Nosotras
+Toallas Higiénicas Buenas Noches Ultra Delgada Tela Extra Suave, 14 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0031,00770202618033,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas con Alas Ultra Invisible Tela Suave, 16 Un",Nosotras,16 Un,16.0,Un,,2150,,2150,2890,135,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Ultra-Invisible-Tela-Suave-16-Un/00770202618033,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas con Alas Ultra Invisible Tela Suave, 16 Un
+Rebaja
+Agregar
+$2.150
+precio actual $2.150, Costaba $2.890
+$135/EA
+$2.890
+Ahorra $740
+Nosotras
+Toallas Higiénicas con Alas Ultra Invisible Tela Suave, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0032,00692873811254,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas con Alas Ultradelgadas Tela Suave, 16 Un",Equate,16 Un,16.0,Un,,2000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Ultradelgadas-Tela-Suave-16-Un/00692873811254,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas con Alas Ultradelgadas Tela Suave, 16 Un
+Agregar
+$2.000
+precio actual $2.000
+$125/EA
+Equate
+Toallas Higiénicas con Alas Ultradelgadas Tela Suave, 16 Un
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0033,00775918501170,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Ladysoft Diarios Clásico, 150 Un",Ladysoft,150 Un,150.0,Un,,4990,,,,3327,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Ladysoft-Diarios-Cl-sico-150-Un/00775918501170,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Ladysoft Diarios Clásico, 150 Un
+Agregar
+$4.990
+precio actual $4.990
+$3.327/100units
+Ladysoft
+Protectores Femeninos Ladysoft Diarios Clásico, 150 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0034,00692873811253,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas con Alas Ultradelgadas Tela Ultraseca, 16 Un",Equate,16 Un,16.0,Un,,2000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Ultradelgadas-Tela-Ultraseca-16-Un/00692873811253,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas con Alas Ultradelgadas Tela Ultraseca, 16 Un
+Agregar
+$2.000
+precio actual $2.000
+$125/EA
+Equate
+Toallas Higiénicas con Alas Ultradelgadas Tela Ultraseca, 16 Un
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0035,00770202614700,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas con Alas Ultra Invisible Tela Malla, 16 Un",Nosotras,16 Un,16.0,Un,,2150,,2150,2890,135,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Ultra-Invisible-Tela-Malla-16-Un/00770202614700,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas con Alas Ultra Invisible Tela Malla, 16 Un
+Rebaja
+Agregar
+$2.150
+precio actual $2.150, Costaba $2.890
+$135/EA
+$2.890
+Ahorra $740
+Nosotras
+Toallas Higiénicas con Alas Ultra Invisible Tela Malla, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0036,00770202749847,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Buenas Noches Ultra Invisibles, 16 Un",Nosotras,16 Un,16.0,Un,,2550,,2550,3490,159,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Buenas-Noches-Ultra-Invisibles-16-Un/00770202749847,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Buenas Noches Ultra Invisibles, 16 Un
+Rebaja
+Agregar
+$2.550
+precio actual $2.550, Costaba $3.490
+$159/EA
+$3.490
+Ahorra $940
+Nosotras
+Toallas Higiénicas Buenas Noches Ultra Invisibles, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0037,00770242540697,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Protectores Femeninos Kotex diarios largos extra protección, 120 Un",Kotex,120 Un,120.0,Un,,4490,,4490,,37,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-diarios-largos-extra-protecci-n-120-Un/00770242540697,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex diarios largos extra protección, 120 Un
+Rebaja
+Agregar
+$4.490
+precio actual $4.490
+$37/100units
+Kotex
+Protectores Femeninos Kotex diarios largos extra protección, 120 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0038,00780650096268,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Malla con Alas Ultradelgadas, 24 Un",Ladysoft,24 Un,24.0,Un,,4150,,,,173,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Malla-con-Alas-Ultradelgadas-24-Un/00780650096268,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Malla con Alas Ultradelgadas, 24 Un
+Agregar
+$4.150
+precio actual $4.150
+$173/EA
+Ladysoft
+Toallas Higiénicas Malla con Alas Ultradelgadas, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0039,00770202615819,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Nosotras Buenas Noches Ultraseca, 20 Un",Nosotras,20 Un,20.0,Un,,3000,,3000,4390,150,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nosotras-Buenas-Noches-Ultraseca-20-Un/00770202615819,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Nosotras Buenas Noches Ultraseca, 20 Un
+Rebaja
+$3.000
+precio actual $3.000, Costaba $4.390
+$150/EA
+$4.390
+Nosotras
+Toallas Higiénicas Nosotras Buenas Noches Ultraseca, 20 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16T1-E0040,00770242596177,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,Toalla higiénicas,subcategoria_publicada,"Toallas Higiénicas Nocturna Ultraprotect, 8 Un",Kotex,8 Un,8.0,Un,,1000,,1000,1490,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T18:46:28.365Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturna-Ultraprotect-8-Un/00770242596177,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493,lecturas_tarjetas.json,0,"Toallas Higiénicas Nocturna Ultraprotect, 8 Un
+Rebaja
+$1.000
+precio actual $1.000, Costaba $1.490
+$125/EA
+$1.490
+Kotex
+Toallas Higiénicas Nocturna Ultraprotect, 8 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16T1-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina > Toalla higiénicas,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_T1; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Toalla higiénicas,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad

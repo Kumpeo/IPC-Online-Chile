@@ -1,0 +1,14 @@
+{
+  "rutas_visitadas": 62,
+  "lecturas": 751,
+  "apariciones_validas": 15241,
+  "codigos_lote": 2366,
+  "codigos_nuevos": 2114,
+  "productos_consolidados": 6688,
+  "rutas_igualan_total": 39,
+  "rutas_parciales": 23,
+  "rutas_sin_resultados_verificables": 0,
+  "cola_global_pendiente": 620,
+  "cuarentenas": 0,
+  "promociones_cantidad_apariciones": 1643
+}

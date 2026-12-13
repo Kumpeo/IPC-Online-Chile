@@ -1,0 +1,34 @@
+[
+  {
+    "categoria_madre_id": "8527299_65867441",
+    "observados_directamente": 271,
+    "observados_subcategorias_fuera_de_lectura_madre": 55,
+    "union_directa_y_subcategorias": 326,
+    "ultimo_contador_madre_en_evidencia": 353,
+    "no_es_inventario_simultaneo": true
+  },
+  {
+    "categoria_madre_id": "8527299_49167692",
+    "observados_directamente": 189,
+    "observados_subcategorias_fuera_de_lectura_madre": 12,
+    "union_directa_y_subcategorias": 201,
+    "ultimo_contador_madre_en_evidencia": 233,
+    "no_es_inventario_simultaneo": true
+  },
+  {
+    "categoria_madre_id": "8527299_19561025",
+    "observados_directamente": 263,
+    "observados_subcategorias_fuera_de_lectura_madre": 29,
+    "union_directa_y_subcategorias": 292,
+    "ultimo_contador_madre_en_evidencia": 311,
+    "no_es_inventario_simultaneo": true
+  },
+  {
+    "categoria_madre_id": "8527299_2519590",
+    "observados_directamente": 166,
+    "observados_subcategorias_fuera_de_lectura_madre": 5,
+    "union_directa_y_subcategorias": 171,
+    "ultimo_contador_madre_en_evidencia": 187,
+    "no_es_inventario_simultaneo": true
+  }
+]

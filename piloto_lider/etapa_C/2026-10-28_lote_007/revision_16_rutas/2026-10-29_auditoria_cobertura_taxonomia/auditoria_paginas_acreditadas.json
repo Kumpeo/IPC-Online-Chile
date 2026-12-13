@@ -1,0 +1,794 @@
+[
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:19:11.371Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 11
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:19:22.337Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:19:28.132Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 13
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:19:35.790Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 14
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 5,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:24:46.013Z",
+      "archivo": "2026-10-29_proteccion5\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 6,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:25:25.377Z",
+      "archivo": "2026-10-29_proteccion5\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 7,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:25:35.935Z",
+      "archivo": "2026-10-29_proteccion5\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025",
+    "pagina": 8,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:25:44.091Z",
+      "archivo": "2026-10-29_proteccion5\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 3,
+    "codigos_acumulados_en_lecturas_acreditadas": 3,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_1278038",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:46:28.365Z",
+      "archivo": "2026-10-29_toallas1\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_1278038",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:47:54.812Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_1278038",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:48:03.558Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 25,
+    "codigos_acumulados_en_lecturas_acreditadas": 25,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_2706136",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:39:36.897Z",
+      "archivo": "2026-10-29_proteccion_subcategorias\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_2706136",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:42:33.931Z",
+      "archivo": "2026-10-29_protectores2\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_2706136",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:42:44.236Z",
+      "archivo": "2026-10-29_protectores2\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_2706136",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:42:52.983Z",
+      "archivo": "2026-10-29_protectores2\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 33,
+    "codigos_acumulados_en_lecturas_acreditadas": 33,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_19561025_5286645",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:43:32.340Z",
+      "archivo": "2026-10-29_protectores2\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 21,
+    "codigos_acumulados_en_lecturas_acreditadas": 21,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:33:10.760Z",
+      "archivo": "2026-10-29_vitaminas1\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:33:26.093Z",
+      "archivo": "2026-10-29_vitaminas1\\lecturas_tarjetas.json",
+      "indice_lectura": 4
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:35:11.803Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:35:21.612Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "pagina": 5,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:35:28.893Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 10,
+    "codigos_acumulados_en_lecturas_acreditadas": 10,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590_3548870",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:50:00.761Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 4
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_2519590_3548870",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:50:13.789Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 5
+    },
+    "codigos_unicos_ultima_lectura": 34,
+    "codigos_acumulados_en_lecturas_acreditadas": 34,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4512281",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:35:45.484Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 39,
+    "codigos_acumulados_en_lecturas_acreditadas": 39,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4512281",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:36:00.484Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 4
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4512281",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:36:42.386Z",
+      "archivo": "2026-10-29_salud3\\lecturas_tarjetas.json",
+      "indice_lectura": 5
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:44:05.173Z",
+      "archivo": "continuacion_enjuague2\\lecturas_tarjetas.json",
+      "indice_lectura": 18
+    },
+    "codigos_unicos_ultima_lectura": 32,
+    "codigos_acumulados_en_lecturas_acreditadas": 32,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:49:03.238Z",
+      "archivo": "continuacion_desodorantes2\\lecturas_tarjetas.json",
+      "indice_lectura": 10
+    },
+    "codigos_unicos_ultima_lectura": 28,
+    "codigos_acumulados_en_lecturas_acreditadas": 28,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:49:22.437Z",
+      "archivo": "continuacion_desodorantes2\\lecturas_tarjetas.json",
+      "indice_lectura": 23
+    },
+    "codigos_unicos_ultima_lectura": 38,
+    "codigos_acumulados_en_lecturas_acreditadas": 38,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:49:38.189Z",
+      "archivo": "continuacion_desodorantes2\\lecturas_tarjetas.json",
+      "indice_lectura": 36
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 5,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:52:40.251Z",
+      "archivo": "continuacion_desodorantes5\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 6,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:53:03.187Z",
+      "archivo": "continuacion_desodorantes5\\lecturas_tarjetas.json",
+      "indice_lectura": 25
+    },
+    "codigos_unicos_ultima_lectura": 39,
+    "codigos_acumulados_en_lecturas_acreditadas": 39,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 7,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:17:05.723Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 8,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:17:15.801Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "pagina": 9,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:17:24.416Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 15,
+    "codigos_acumulados_en_lecturas_acreditadas": 15,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:17:51.211Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:05.346Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 4
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:51:34.531Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 18
+    },
+    "codigos_unicos_ultima_lectura": 31,
+    "codigos_acumulados_en_lecturas_acreditadas": 34,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:21.116Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 6
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 5,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:25.940Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 7
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692",
+    "pagina": 6,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:30.497Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 8
+    },
+    "codigos_unicos_ultima_lectura": 13,
+    "codigos_acumulados_en_lecturas_acreditadas": 13,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692_3941378",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:41.461Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 9
+    },
+    "codigos_unicos_ultima_lectura": 39,
+    "codigos_acumulados_en_lecturas_acreditadas": 39,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692_3941378",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T12:18:50.920Z",
+      "archivo": "2026-10-29_desodorantes7_retomada\\lecturas_tarjetas.json",
+      "indice_lectura": 10
+    },
+    "codigos_unicos_ultima_lectura": 30,
+    "codigos_acumulados_en_lecturas_acreditadas": 30,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692_9425433",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:48:47.315Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_49167692_9425433",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:49:06.621Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 3
+    },
+    "codigos_unicos_ultima_lectura": 33,
+    "codigos_acumulados_en_lecturas_acreditadas": 33,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:09:39.979Z",
+      "archivo": "lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 35,
+    "codigos_acumulados_en_lecturas_acreditadas": 35,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:09:54.343Z",
+      "archivo": "lecturas_tarjetas.json",
+      "indice_lectura": 25
+    },
+    "codigos_unicos_ultima_lectura": 38,
+    "codigos_acumulados_en_lecturas_acreditadas": 38,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:19:45.190Z",
+      "archivo": "continuacion_pagina3\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:19:59.225Z",
+      "archivo": "continuacion_pagina3\\lecturas_tarjetas.json",
+      "indice_lectura": 25
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 5,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:22:34.942Z",
+      "archivo": "continuacion_pagina5\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 6,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:22:49.850Z",
+      "archivo": "continuacion_pagina5\\lecturas_tarjetas.json",
+      "indice_lectura": 25
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 7,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:23:01.357Z",
+      "archivo": "continuacion_pagina5\\lecturas_tarjetas.json",
+      "indice_lectura": 38
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441",
+    "pagina": 8,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:25:12.296Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_1746899",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:37:21.062Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 77
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_1746899",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:37:43.352Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 90
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_1746899",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:40:34.222Z",
+      "archivo": "continuacion_cepillo3\\lecturas_tarjetas.json",
+      "indice_lectura": 12
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_1746899",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:52:42.147Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 20
+    },
+    "codigos_unicos_ultima_lectura": 7,
+    "codigos_acumulados_en_lecturas_acreditadas": 10,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_65867441_3882884",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:26:56.633Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 30
+    },
+    "codigos_unicos_ultima_lectura": 32,
+    "codigos_acumulados_en_lecturas_acreditadas": 32,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_3882884",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:27:33.154Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 43
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_3882884",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-28T19:28:22.755Z",
+      "archivo": "continuacion_pagina8\\lecturas_tarjetas.json",
+      "indice_lectura": 57
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_3882884",
+    "pagina": 4,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:52:24.016Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 19
+    },
+    "codigos_unicos_ultima_lectura": 10,
+    "codigos_acumulados_en_lecturas_acreditadas": 17,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_65867441_4526384",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T01:41:03.412Z",
+      "archivo": "continuacion_cepillo3\\lecturas_tarjetas.json",
+      "indice_lectura": 24
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_65867441_4526384",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:53:03.406Z",
+      "archivo": "2026-10-29_toallas2\\lecturas_tarjetas.json",
+      "indice_lectura": 21
+    },
+    "codigos_unicos_ultima_lectura": 12,
+    "codigos_acumulados_en_lecturas_acreditadas": 15,
+    "lecturas_referenciadas": 2
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "pagina": 1,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:32:33.224Z",
+      "archivo": "2026-10-29_vitaminas1\\lecturas_tarjetas.json",
+      "indice_lectura": 0
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "pagina": 2,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:32:44.459Z",
+      "archivo": "2026-10-29_vitaminas1\\lecturas_tarjetas.json",
+      "indice_lectura": 1
+    },
+    "codigos_unicos_ultima_lectura": 40,
+    "codigos_acumulados_en_lecturas_acreditadas": 40,
+    "lecturas_referenciadas": 1
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "pagina": 3,
+    "ultima_lectura_acreditada": {
+      "timestamp_utc": "2026-10-29T18:32:52.715Z",
+      "archivo": "2026-10-29_vitaminas1\\lecturas_tarjetas.json",
+      "indice_lectura": 2
+    },
+    "codigos_unicos_ultima_lectura": 39,
+    "codigos_acumulados_en_lecturas_acreditadas": 39,
+    "lecturas_referenciadas": 1
+  }
+]

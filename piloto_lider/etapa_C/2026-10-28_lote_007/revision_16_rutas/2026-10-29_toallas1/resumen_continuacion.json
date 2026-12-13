@@ -1,0 +1,20 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_toallas_pagina2",
+  "codigos_nuevos": 0,
+  "observaciones_continuacion": 40,
+  "consolidado_anterior": 9261,
+  "consolidado_vigente": 9261,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T18:46:33.902Z",
+    "estado": "control_humano_toallas_pagina2",
+    "pagina": 2,
+    "ruta": "Toalla higiénicas",
+    "tab_id": "2",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider&page=2&affinityOverride=default"
+  },
+  "capturas_diarias_programadas": false
+}

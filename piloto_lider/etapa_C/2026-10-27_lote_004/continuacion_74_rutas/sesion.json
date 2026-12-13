@@ -1,0 +1,13 @@
+{
+  "fin_navegacion_utc": "2026-10-28T00:12:48.567Z",
+  "rutas_previstas": 74,
+  "rutas_registradas": 74,
+  "control_humano": false,
+  "comuna_referencia": "Peñalolén",
+  "fuente_comuna": "declaracion_usuario",
+  "modalidad_referencia": "despacho",
+  "modalidad_ui_observada": true,
+  "programacion_diaria": false,
+  "fichas_abiertas": 0,
+  "interrupcion_tiempo_recuperada": true
+}

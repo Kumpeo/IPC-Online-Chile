@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-10-20T23:01:25+00:00",
+  "timestamp_precision": "minuto_aproximado; inicio de captura DOM",
+  "source_url": "https://super.lider.cl/search?q=arroz&facet=fulfillment_method%3ADelivery",
+  "comuna": "La Reina",
+  "modalidad": "despacho",
+  "location_verified": true,
+  "location_evidence": "Confirmación explícita del usuario en este chat: Sí, La Reina y despacho; modalidad Delivery observada en UI/URL. Comuna no inspeccionada por el agente.",
+  "location_verification_method": "user_confirmation_plus_ui_delivery",
+  "capture_method": "cua_repl_read_only_dom",
+  "sample": "primeras 10 tarjetas cuyo título comienza con Arroz, excluyendo Arroz Preparado; una página de búsqueda; sin paginación",
+  "private_data_retained": false
+}

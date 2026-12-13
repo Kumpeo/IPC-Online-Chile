@@ -1,0 +1,9 @@
+{
+  "fecha": "2026-10-30",
+  "producto": "00780507000820",
+  "accion_prevista": "Seleccionar control radio Azul bebé",
+  "resultado_inesperado": "Cambio de elección con unidad añadida al carro",
+  "correccion": "Reducir una unidad; confirmado carro 0 productos y $0",
+  "compra_realizada": false,
+  "no_usar_resultado_como_variante_acreditada": true
+}

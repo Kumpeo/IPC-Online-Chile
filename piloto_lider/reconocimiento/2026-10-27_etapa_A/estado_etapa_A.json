@@ -1,0 +1,21 @@
+{
+  "fecha_local": "2026-10-27",
+  "portada_y_menu_accesibles": true,
+  "control_humano_observado": false,
+  "ramas_menu": 30,
+  "ramas_con_submenu": 27,
+  "grupos_menu": 160,
+  "enlaces_menu": 1008,
+  "destinos_de_categoria_abiertos": 0,
+  "fichas_abiertas": 0,
+  "sku_descargados": 0,
+  "contexto_objetivo": {
+    "comuna": "La Reina",
+    "modalidad": "despacho"
+  },
+  "modalidad_ui_observada": "Despacho a Domicilio",
+  "la_reina_confirmada_sesion_actual": false,
+  "estado": "reconocimiento_menu_realizado_contexto_pendiente",
+  "etapa_B_ejecutada": false,
+  "capturas_programadas": false
+}

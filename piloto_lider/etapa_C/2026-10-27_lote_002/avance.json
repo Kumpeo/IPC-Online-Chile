@@ -1,0 +1,1098 @@
+[
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Pastas y Salsas",
+      "etiqueta": "Pastas Cortas",
+      "url": "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906"
+    },
+    "codigos_observados": 50,
+    "total_anunciado": 58,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906",
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 2,
+    "lectura_hasta": 14
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Pastas y Salsas",
+      "etiqueta": "Salsa para pastas",
+      "url": "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611"
+    },
+    "codigos_observados": 46,
+    "total_anunciado": 73,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611",
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 15,
+    "lectura_hasta": 24
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Arroz y Legumbres",
+      "etiqueta": "Legumbres",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804"
+    },
+    "codigos_observados": 45,
+    "total_anunciado": 66,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 25,
+    "lectura_hasta": 35
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Pastas y Salsas",
+      "etiqueta": "Pastas Cortas",
+      "url": "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906"
+    },
+    "codigos_observados": 36,
+    "total_anunciado": 58,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906",
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/pastas-cortas/46589040_59615139_15312906?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 36,
+    "lectura_hasta": 45
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Pastas y Salsas",
+      "etiqueta": "Salsa para pastas",
+      "url": "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611"
+    },
+    "codigos_observados": 67,
+    "total_anunciado": 73,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611",
+      "https://super.lider.cl/browse/despensa/pastas-y-salsas/salsa-para-pastas/46589040_59615139_33207611?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 46,
+    "lectura_hasta": 62
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Arroz y Legumbres",
+      "etiqueta": "Legumbres",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804"
+    },
+    "codigos_observados": 46,
+    "total_anunciado": 66,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 63,
+    "lectura_hasta": 74
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Arroz y Legumbres",
+      "etiqueta": "Semillas y Cereales",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672"
+    },
+    "codigos_observados": 28,
+    "total_anunciado": 50,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 75,
+    "lectura_hasta": 83
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Salsas",
+      "etiqueta": "Otras Salsas",
+      "url": "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943"
+    },
+    "codigos_observados": 61,
+    "total_anunciado": 104,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943",
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?page=2",
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?page=3"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 84,
+    "lectura_hasta": 98
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Aceites de Oliva",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961"
+    },
+    "codigos_observados": 38,
+    "total_anunciado": 47,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 99,
+    "lectura_hasta": 109
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Sal",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/sal/46589040_87511978_65414892"
+    },
+    "codigos_observados": 43,
+    "total_anunciado": 43,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/sal/46589040_87511978_65414892"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 110,
+    "lectura_hasta": 115
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Vinagres y Sucedáneos",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/vinagres-y-sucedaneos/46589040_87511978_23197156"
+    },
+    "codigos_observados": 43,
+    "total_anunciado": 43,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/vinagres-y-sucedaneos/46589040_87511978_23197156"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 116,
+    "lectura_hasta": 121
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Condimentos",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338"
+    },
+    "codigos_observados": 119,
+    "total_anunciado": 169,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=2",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=3",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=4"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 122,
+    "lectura_hasta": 148
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Conservas",
+      "etiqueta": "Pescados en Conserva",
+      "url": "https://super.lider.cl/browse/despensa/conservas/pescados-en-conserva/46589040_33283038_76234655"
+    },
+    "codigos_observados": 35,
+    "total_anunciado": 39,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/conservas/pescados-en-conserva/46589040_33283038_76234655"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 149,
+    "lectura_hasta": 155
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Conservas",
+      "etiqueta": "Verduras en Conserva",
+      "url": "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479"
+    },
+    "codigos_observados": 46,
+    "total_anunciado": 55,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479",
+      "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 156,
+    "lectura_hasta": 166
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Rincón del Mundo",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/rincon-del-mundo/46589040_52225904_23958702"
+    },
+    "codigos_observados": 36,
+    "total_anunciado": 45,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/rincon-del-mundo/46589040_52225904_23958702",
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/rincon-del-mundo/46589040_52225904_23958702?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 167,
+    "lectura_hasta": 177
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Sopas y Cremas",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142"
+    },
+    "codigos_observados": 47,
+    "total_anunciado": 65,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142",
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 178,
+    "lectura_hasta": 189
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Bases y Caldos",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/bases-y-caldos/46589040_52225904_15412572"
+    },
+    "codigos_observados": 40,
+    "total_anunciado": 64,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/bases-y-caldos/46589040_52225904_15412572",
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/bases-y-caldos/46589040_52225904_15412572?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 190,
+    "lectura_hasta": 199
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Cocina Internacional",
+      "etiqueta": "Cocina India",
+      "url": "https://super.lider.cl/browse/despensa/cocina-internacional/cocina-india/46589040_15612080_16260289"
+    },
+    "codigos_observados": 0,
+    "total_anunciado": null,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/cocina-internacional/cocina-india/46589040_15612080_16260289"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "sin_mas_progreso",
+    "lectura_desde": 200,
+    "lectura_hasta": 202
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Conservas",
+      "etiqueta": "Pescados en Conserva",
+      "url": "https://super.lider.cl/browse/despensa/conservas/pescados-en-conserva/46589040_33283038_76234655?sort=price_low",
+      "url_categoria_raiz": "https://super.lider.cl/browse/despensa/conservas/pescados-en-conserva/46589040_33283038_76234655"
+    },
+    "codigos_observados": 39,
+    "total_anunciado": 39,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/conservas/pescados-en-conserva/46589040_33283038_76234655?sort=price_low"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 203,
+    "lectura_hasta": 208
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Arroz y Legumbres",
+      "etiqueta": "Legumbres",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?sort=price_low",
+      "url_categoria_raiz": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804"
+    },
+    "codigos_observados": 66,
+    "total_anunciado": 66,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?sort=price_low",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?page=2",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804?sort=price_low&page=2"
+    ],
+    "pendientes_paginacion": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/legumbres/46589040_29552324_61354804"
+    ],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 209,
+    "lectura_hasta": 227
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Arroz y Legumbres",
+      "etiqueta": "Semillas y Cereales",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672?sort=price_low",
+      "url_categoria_raiz": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672"
+    },
+    "codigos_observados": 50,
+    "total_anunciado": 50,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672?sort=price_low",
+      "https://super.lider.cl/browse/despensa/arroz-y-legumbres/semillas-y-cereales/46589040_29552324_54544672?sort=price_low&page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 228,
+    "lectura_hasta": 236
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Salsas",
+      "etiqueta": "Otras Salsas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 103,
+    "total_anunciado": 104,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?sort=price_low",
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?sort=price_low&page=2",
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?sort=price_low&page=3"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Aceites de Oliva",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 48,
+    "total_anunciado": 47,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Condimentos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 162,
+    "total_anunciado": 169,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=2",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=3",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=4"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Conservas",
+      "etiqueta": "Verduras en Conserva",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 55,
+    "total_anunciado": 55,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479?sort=price_low",
+      "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479?page=2",
+      "https://super.lider.cl/browse/despensa/conservas/verduras-en-conserva/46589040_33283038_87516479?sort=price_low&page=2"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Rincón del Mundo",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/rincon-del-mundo/46589040_52225904_23958702",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 45,
+    "total_anunciado": 45,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/rincon-del-mundo/46589040_52225904_23958702?sort=price_low"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Sopas y Cremas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 65,
+    "total_anunciado": 65,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142?sort=price_low",
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/sopas-y-cremas/46589040_52225904_18233142?sort=price_low&page=2"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Alimentos Instantáneos",
+      "etiqueta": "Bases y Caldos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/alimentos-instantaneos/bases-y-caldos/46589040_52225904_15412572",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 64,
+    "total_anunciado": 64,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/alimentos-instantaneos/bases-y-caldos/46589040_52225904_15412572?sort=price_low"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Salsas",
+      "etiqueta": "Otras Salsas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?sort=price_high",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false,
+      "url_categoria_raiz": "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943"
+    },
+    "codigos_acumulados": 104,
+    "total_anunciado": 104,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/salsas/otras-salsas/46589040_47278253_59885943?sort=price_high"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Condimentos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false,
+      "url_categoria_raiz": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338"
+    },
+    "codigos_acumulados": 165,
+    "total_anunciado": 169,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=2",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=3",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?page=4"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Condimentos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?sort=price_high",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 168,
+    "total_anunciado": 169,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?sort=price_high",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?sort=price_high&page=2",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?sort=price_high&page=3",
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338?sort=price_high&page=4"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Paltas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 5,
+    "total_anunciado": 5,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Plátanos y Tropicales",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/platanos-y-tropicales/22884697_93034836_25986881",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 6,
+    "total_anunciado": 6,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/platanos-y-tropicales/22884697_93034836_25986881"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Limón Naranja Kiwi y Cítricos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/limon-naranja-kiwi-y-citricos/22884697_93034836_42570076",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 17,
+    "total_anunciado": 17,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/limon-naranja-kiwi-y-citricos/22884697_93034836_42570076"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Manzanas y Peras",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/manzanas-y-peras/22884697_93034836_29741665",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 14,
+    "total_anunciado": 14,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/manzanas-y-peras/22884697_93034836_29741665"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Uvas y Berries",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/uvas-y-berries/22884697_93034836_71576040",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 7,
+    "total_anunciado": 7,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/uvas-y-berries/22884697_93034836_71576040"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Fruta Picada",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/fruta-Picada/22884697_93034836_41753395",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 0,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/fruta-Picada/22884697_93034836_41753395"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Duraznos, Damascos y Ciruelas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/duraznos-damascos-y-ciruelas/22884697_93034836_76362024",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 0,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/duraznos-damascos-y-ciruelas/22884697_93034836_76362024"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Frutas Imperfectas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/frutas-imperfectas/22884697_93034836_53143974",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 3,
+    "total_anunciado": 3,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/frutas-imperfectas/22884697_93034836_53143974"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Frutas Orgánicas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/frutas-organicas/22884697_93034836_14808579",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 0,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/frutas-organicas/22884697_93034836_14808579"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutas",
+      "etiqueta": "Otras Frutas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/otras-frutas/22884697_93034836_18835024",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 2,
+    "total_anunciado": 2,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutas/otras-frutas/22884697_93034836_18835024"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Tomates",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/tomates/22884697_56981658_49906391",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 11,
+    "total_anunciado": 11,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/tomates/22884697_56981658_49906391"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Champiñones",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/champinones/22884697_56981658_75779080",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 9,
+    "total_anunciado": 9,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/champinones/22884697_56981658_75779080"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Lechugas y Apios",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/lechugas-y-apios/22884697_56981658_36245199",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 27,
+    "total_anunciado": 27,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/lechugas-y-apios/22884697_56981658_36245199"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Acelga, Espinaca y Hojas Verdes",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/acelga-espinaca-y-hojas-verdes/22884697_56981658_81959808",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 10,
+    "total_anunciado": 10,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/acelga-espinaca-y-hojas-verdes/22884697_56981658_81959808"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Repollo Brocoli y Coliflor",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/repollo-brocoli-y-coliflor/22884697_56981658_85528760",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 9,
+    "total_anunciado": 9,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/repollo-brocoli-y-coliflor/22884697_56981658_85528760"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Pimientos Pepinos y Ajies",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/pimientos-pepinos-y-ajies/22884697_56981658_74398474",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 9,
+    "total_anunciado": 9,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/pimientos-pepinos-y-ajies/22884697_56981658_74398474"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Papas, Cebollas y Ajos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/papas-cebollas-y-ajos/22884697_56981658_15636328",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 18,
+    "total_anunciado": 18,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/papas-cebollas-y-ajos/22884697_56981658_15636328"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Zapallos, Zanahorias y Berenjena",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/zapallos-zanahorias-y-berenjena/22884697_56981658_21660014",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 8,
+    "total_anunciado": 8,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/zapallos-zanahorias-y-berenjena/22884697_56981658_21660014"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Hierbas y Brotes",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/hierbas-y-brotes/22884697_56981658_44610240",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 17,
+    "total_anunciado": 17,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/hierbas-y-brotes/22884697_56981658_44610240"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Aderezos y Complementos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/aderezos-y-complementos/22884697_56981658_90407235",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 10,
+    "total_anunciado": 10,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/aderezos-y-complementos/22884697_56981658_90407235"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Ensaladas listas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/ensaladas-listas/22884697_56981658_19199185",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 10,
+    "total_anunciado": 10,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/ensaladas-listas/22884697_56981658_19199185"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Verduras Imperfectas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/verduras-imperfectas/22884697_56981658_10661603",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 3,
+    "total_anunciado": 3,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/verduras-imperfectas/22884697_56981658_10661603"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Verduras Orgánicas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/verduras-organicas/22884697_56981658_12392721",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 0,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/verduras-organicas/22884697_56981658_12392721"
+    ],
+    "estado": "parcial"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Verduras",
+      "etiqueta": "Otras Verduras",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/otras-verduras/22884697_56981658_76797476",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 17,
+    "total_anunciado": 17,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/verduras/otras-verduras/22884697_56981658_76797476"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutos Secos",
+      "etiqueta": "Almendras y mani",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/almendras-y-mani/22884697_77940868_68638881",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 1,
+    "total_anunciado": 1,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/almendras-y-mani/22884697_77940868_68638881"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutos Secos",
+      "etiqueta": "Mix",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/mix/22884697_77940868_83793236",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 8,
+    "total_anunciado": 8,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/mix/22884697_77940868_83793236"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutos Secos",
+      "etiqueta": "Semillas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/semillas/22884697_77940868_34051965",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 4,
+    "total_anunciado": 4,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/semillas/22884697_77940868_34051965"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Frutas y Verduras",
+      "grupo_submenu": "Frutos Secos",
+      "etiqueta": "Otros Frutos secos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/otros-frutos-secos/22884697_77940868_48510277",
+      "timestamp_utc": "2026-10-27T15:49:09.950Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 21,
+    "total_anunciado": 21,
+    "paginas": [
+      "https://super.lider.cl/browse/frutas-y-verduras/frutos-secos/otros-frutos-secos/22884697_77940868_48510277"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Despensa",
+      "grupo_submenu": "Aceites y Aderezos",
+      "etiqueta": "Aceites de Oliva",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961?sort=price_high",
+      "timestamp_utc": "2026-10-27T15:48:57.653Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_acumulados": 47,
+    "total_anunciado": 47,
+    "paginas": [
+      "https://super.lider.cl/browse/despensa/aceites-y-aderezos/aceites-de-oliva/46589040_87511978_77422961?sort=price_high"
+    ],
+    "estado": "total_anunciado_observado_acumulado"
+  }
+]

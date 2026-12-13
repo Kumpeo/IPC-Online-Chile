@@ -1,0 +1,206 @@
+[
+  {
+    "ruta_id": "8527299_19561025",
+    "codigo_fuente": "00770202618026",
+    "descripcion": "Toallas Higiénicas con Alas Buenas Noches Tela Suave Algodón, 20 Un",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_desodorantes7_retomada\\observaciones_continuacion.json",
+    "indice_lectura": 13,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada",
+    "etiqueta_capturada_antecedente": "Opciones",
+    "fuente_descripcion": "vista_consolidada_mas_reciente; evidencia_antecedente_sin_modificar"
+  },
+  {
+    "ruta_id": "8527299_19561025_1278038",
+    "codigo_fuente": "00770202618026",
+    "descripcion": "Toallas Higiénicas con Alas Buenas Noches Tela Suave Algodón, 20 Un",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_toallas2\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_2519590_3548870",
+    "codigo_fuente": "00780507000820",
+    "descripcion": "Limpia Heridas",
+    "opciones_adicionales_anunciadas": 4,
+    "evidencia_evento": "2026-10-29_toallas2\\observaciones_continuacion.json",
+    "indice_lectura": 4,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627169",
+    "descripcion": "Suplemento de Proteína Iso win sabor vainilla",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627374",
+    "descripcion": "Suplemento Alimentario Omega 3",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627059",
+    "descripcion": "Suplemento Alimentario Omega 3",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627061",
+    "descripcion": "Suplemento Zma nightime",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627184",
+    "descripcion": "Suplemento Alimentario Vitta b complex",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627085",
+    "descripcion": "Suplemento Alimentario Colageno hidrolizado frutos rojos",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 0,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627243",
+    "descripcion": "Suplemento Alimentario Gel voltage sabor naranja",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627241",
+    "descripcion": "Suplemento Alimentario Gel voltage sabor limón cafeína",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627095",
+    "descripcion": "WINKLER VITA D 500 UI + CA ENV 60 CAPS..",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627155",
+    "descripcion": "Puré de Papas Instantáneo Vegano con Proteína, 250 g",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627109",
+    "descripcion": "Suplemento Alimentario Vitta c",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 1,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627353",
+    "descripcion": "Suplemento Alimentario Cooking protein whey revitta sachet",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 2,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627142",
+    "descripcion": "Suplemento Alimentario Vitta e",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 2,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_87737502",
+    "codigo_fuente": "00780466627126",
+    "descripcion": "Antioxidante Astaxantina",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 2,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "codigo_fuente": "00780507000820",
+    "descripcion": "Limpia Heridas",
+    "opciones_adicionales_anunciadas": 4,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 4,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_2519590",
+    "codigo_fuente": "00040000672426",
+    "descripcion": "Pack Petalos",
+    "opciones_adicionales_anunciadas": 2,
+    "evidencia_evento": "2026-10-29_vitaminas1\\observaciones_continuacion.json",
+    "indice_lectura": 4,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada"
+  },
+  {
+    "ruta_id": "8527299_4754746",
+    "codigo_fuente": "00750043514318",
+    "descripcion": "Opciones",
+    "opciones_adicionales_anunciadas": 1,
+    "evidencia_evento": "continuacion_desodorantes2\\observaciones_continuacion.json",
+    "indice_lectura": 23,
+    "verificado_como_SKU_adicional": false,
+    "nota": "No sumar opciones a SKU: pueden compartir codigo o disponibilidad; requiere verificar opcion publicada",
+    "etiqueta_capturada_antecedente": "Opciones",
+    "fuente_descripcion": "vista_consolidada_mas_reciente; evidencia_antecedente_sin_modificar"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "fecha_local": "2026-10-30",
+  "timestamp_utc": "2026-10-30T16:44:52.721Z",
+  "estado": "control_humano_visible_al_reconectar_pestana_existente",
+  "objetivo_codigo_fuente": "00770202618026",
+  "tab_id": "2",
+  "nuevas_observaciones": 0,
+  "nuevos_codigos": 0,
+  "consolidado_preservado": 9272,
+  "referencia_comuna": "Peñalolén",
+  "referencia_modalidad": "despacho",
+  "incidencias_previas_conservadas": true,
+  "capturas_diarias_programadas": false
+}

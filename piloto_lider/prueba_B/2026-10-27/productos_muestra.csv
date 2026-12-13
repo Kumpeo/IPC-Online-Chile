@@ -1,0 +1,566 @@
+﻿codigo_fuente,subcategoria_listado,categoria,grupo_listado,descripcion,marca,item_publicado,sku_publicado,gtin_confirmado,contenido_neto_publicado,presentacion_publicada,tipo_envase_publicado,formato_publicado,precio_normal_publicado_clp,precio_actual_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,base_precio,precio_por_medida_publicado_clp,denominador_publicado,promocion_combinada_texto,inicio_promocion,termino_promocion,motivo_fechas_nulas,vendedor,disponibilidad,comuna_referencia,fuente_comuna,modalidad,timestamp_utc,url,iva,incidencias,apto_indice,contenido_en_titulo_publicado,contenido_neto_valor_normalizado,unidad_medida_normalizada,fuente_contenido_normalizado,fechas_promocion_verificadas,precio_indice,breadcrumb_ficha_publicado,oferta_combinada_total_clp,oferta_combinada_unidades
+00780963720030,Arroz,Despensa,Arroz y Legumbres,"Arroz Grado 1 Grano Largo y Delgado Bolsa, 1 kg",Lider,561799,,,1 kg,Bolsa,,,,1150,,,presentacion_no_confirmada,1150,kg,,,,no publicadas en fragmentos leídos,,agotado_publicado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:06:57.373Z,https://super.lider.cl/ip/arroz-y-legumbres/00780963720030,incluido_por_criterio_proyecto,,False,1 kg,1.0,kg,especificaciones,False,,":
+    - list:
+      - link:
+        - /url: /content/despensa/46589040
+        - text: Despensa
+      - text: /
+      - link:
+        - /url: /browse/despensa/arroz-y-legumbres/46589040_29552324
+        - text: Arroz y Legumbres
+      - text: /
+      - link:
+        - /url: /browse/despensa/arroz-y-legumbres/arroz/46589040_29552324_51088530
+        - text: Arroz
+  - link:
+    - /url: /search?q=lider
+    - text: Lider
+  - heading [level=1]: Arroz Grado 1 Grano Largo y Delgado Bolsa, 1 kg
+  - generic: El precio actual es
+  - generic: $1.150
+  - generic: $1.150 x kg
+  - generic: Agotado
+  - button: Mostrar alternativas
+  - separator
+  - link:
+    - /url: https://tarjetadigital.liderbciserviciosfinancieros.cl/ingreso-de-datos?utm_source=Lidercl_sod_pdp&utm_medium=lidercl
+    - generic: 6% devolución en Pesos Mi Club
+    - generic: Solicita aquí
+  - generic: Derecho a retracto
+  - button: Detalles
+  - generic: 
+  - generic: Retiro Pickup
+  - generic: 
+  - generic: Despacho desde local a
+  - text: Peñalolén
+  - generic: 
+  - button:
+  - button:
+  - button:
+  - generic: 
+  - button:
+    - generic: 
+  - heading [level=2]: Información del producto
+  - separator
+  - separator
+  - heading [level=3]: Ficha nutricional
+  - button [expanded]:
+    - generic: 
+  - paragraph: Consulta la etiqueta del producto para obtener la información nutricional completa, que puede estar disponible como una imagen alternativa del producto.
+  - paragraph: ""Porción: 1/4 Taza (50 g)""
+  - paragraph: ""Porciones por envase: 20""
+  - table:
+    - caption: Datos de Nutrientes y Valor Diario
+    - rowgroup:
+      - row:
+        - columnheader:
+          - generic: Nutriente
+        - columnheader: 100g
+        - columnheader: 1 Porción
+    - rowgroup:
+      - row:
+        - cell: Energía (kCal)
+        - cell: ""355.0""
+        - cell: 177,50
+      - row:
+        - cell: Proteínas (g)
+        - cell: ""7.0""
+        - cell: 3,55
+      - row:
+        - cell: Grasas Totales (g)
+        - cell: ""0.0""
+        - cell: 0,35
+      - row:
+        - cell: H. de C. disponibles (g)
+        - cell: ""80.0""
+        - cell: ""40""
+      - row:
+        - cell: Azúcares totales (g)
+        - cell: ""0.0""
+        - cell: 0,05
+      - row:
+        - cell: Sodio (mg)
+        - cell: ""5.0""
+        - cell: 2,50
+  - separator
+  - separator
+  - heading [level=3]: Detalles del producto
+  - button [expanded]:
+    - generic: 
+  - list:
+    - listitem: Arroz Grado 1 Grano Largo y Delgado Bolsa
+  - heading [level=5]: Arroz Grado 1 Grano Largo y Delgado
+  - paragraph:
+    - strong: ""Referencia :""
+    - text: ""6355388""
+    - strong: ""Marca :""
+    - text: Lider
+    - strong: ""Envase :""
+    - text: Bolsa 1 Kg
+    - strong: ""País de origen :""
+    - text: Chile
+    - strong: ""Producto :""
+    - text: Arroz
+    - strong: ""Variedad :""
+    - text: Grado 1
+    - strong: ""Tipo de Grano :""
+    - text: Largo y Delgado
+    - strong: ""Almacenamiento :""
+    - text: Mantener en lugar limpio y seco.
+    - strong: Servicio de atención al cliente
+    - text: 600 600 91 91
+  - separator
+  - separator
+  - heading [level=2]: Especificaciones
+  - button [expanded]:
+    - generic: 
+  - heading [level=3]: Condición alimentaria
+  - generic: Libre de lácteos Libre de lactosa Libre de huevo Libre de pescado Libre de mariscos y crustáceos Libre de frutos secos Libre de maní Libre de nueces Libre de sulfitos Vegana Vegetariana
+  - heading [level=3]: Ingredientes
+  - generic: arroz
+  - heading [level=3]: Trazas
+  - generic: gluten (trigo), gluten (avena), soya
+  - heading [level=3]: Descripción
+  - generic: Arroz Grado 1 Grano Largo y Delgado Bolsa
+  - heading [level=3]: Marca
+  - generic: Lider
+  - heading [level=3]: Tipo de producto
+  - generic: Arroz
+  - heading [level=3]: País de origen
+  - generic: CL
+  - heading [level=3]: Vegano
+  - generic: Sí
+  - heading [level=3]: Item
+  - generic: ""561799""
+  - heading [level=3]: Tamaño del grano
+  - generic: Grano Largo
+  - heading [level=3]: Variedad
+  - generic: Grado 1 Largo Delgado
+  - heading [level=3]: Porción sugerida
+  - generic: 50 g
+  - heading [level=3]: Presentación
+  - generic: Bolsa
+  - heading [level=3]: Contenido neto
+  - generic: 1 kg
+  - heading [level=3]: Grado del arroz
+  - generic: Grado 1
+  - heading [level=3]: Porciones por envase
+  - generic: ""20""
+  - heading [level=3]: Porción referencial
+  - generic: 1/4 de taza
+  - separator
+",,
+00780261500655,Arroz,Despensa,Arroz y Legumbres,"Arroz Grado 1 Grano Largo Bolsa., 1 Kg",Miraflores,286711,,,1 Kg,Bolsa,,,,2000,2000,2550,presentacion_no_confirmada,2000,kg,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:01.697Z,https://super.lider.cl/ip/arroz-y-legumbres/00780261500655,incluido_por_criterio_proyecto,,False,1 Kg,1.0,kg,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Despensa"":
+        - /url: /content/despensa/46589040
+      - text: /
+      - link ""Arroz y Legumbres"":
+        - /url: /browse/despensa/arroz-y-legumbres/46589040_29552324
+      - text: /
+      - link ""Arroz"":
+        - /url: /browse/despensa/arroz-y-legumbres/arroz/46589040_29552324_51088530
+  - generic: 
+  - text: Rebaja
+",,
+00780465140020,Arroz,Despensa,Arroz y Legumbres,"Arroz Grado 1 Grano Largo Bolsa, 800 g",La Romana,5079626,,,800 g,Bolsa,desechable,,,1000,,,presentacion_no_confirmada,1250,kg,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:06.375Z,https://super.lider.cl/ip/arroz-y-legumbres/00780465140020,incluido_por_criterio_proyecto,,False,800 g,800.0,g,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Despensa"":
+        - /url: /content/despensa/46589040
+      - text: /
+      - link ""Arroz y Legumbres"":
+        - /url: /browse/despensa/arroz-y-legumbres/46589040_29552324
+      - text: /
+      - link ""Arroz"":
+        - /url: /browse/despensa/arroz-y-legumbres/arroz/46589040_29552324_51088530
+",,
+00750043516054,Detergente Líquido,Limpieza y Aseo,Detergentes,"Detergente Líquido Ariel Limpieza Profunda 1.8L Jabón 3 en 1, 1.8 L",Ariel,773184,,,"1,8 L",Botella,Desechable,Líquido,,14390,,,presentacion_no_confirmada,7994,lt,Combina 2 x $16.850,,,no publicadas en fragmentos leídos,Lider,no_acreditada_en_fragmento,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:10.156Z,https://super.lider.cl/ip/mas-sustentables/00750043516054,incluido_por_criterio_proyecto,"; ficha clasifica en Más Sustentables, conservar también pertenencia a Detergente Líquido",False,1.8 L,1.8,L,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Limpieza y Aseo"":
+        - /url: /content/limpieza-y-aseo/43390617
+      - text: /
+      - link ""Más Sustentables"":
+        - /url: /browse/limpieza-y-aseo/mas-sustentables/43390617_56006489
+      - text: /
+      - link ""Detergentes y Suavizantes"":
+        - /url: /browse/limpieza-y-aseo/mas-sustentables/detergentes-y-suavizantes/43390617_56006489_93405033
+",16850,2
+00780500032438,Detergente Líquido,Limpieza y Aseo,Detergentes,"Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g",Omo,5084640,,,150G,Botella Pack,Desechable,Líquido,,11490,,,presentacion_no_confirmada,11490,lt,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:20.417Z,https://super.lider.cl/ip/detergentes/00780500032438,incluido_por_criterio_proyecto,Título de listado L g ambiguo; usar especificaciones sin sustituir original,False,L g,150.0,g,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Limpieza y Aseo"":
+        - /url: /content/limpieza-y-aseo/43390617
+      - text: /
+      - link ""Detergentes"":
+        - /url: /browse/limpieza-y-aseo/detergentes/43390617_23557375
+      - text: /
+      - link ""Detergente Líquido"":
+        - /url: /browse/limpieza-y-aseo/detergentes/detergente-liquido/43390617_23557375_37826208
+  - link ""OMO"":
+    - /url: /search?q=omo
+  - heading ""Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g"" [level=1]
+  - generic: El precio actual es
+  - generic: $11.490
+  - generic: $11.490 x lt
+  - button ""Agregar al carro - Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g"":
+    - generic: Agregar al carro
+  - generic: Derecho a retracto
+  - button ""Detalles""
+  - generic: 
+  - generic: Retiro Pickup
+  - generic: 
+  - generic: Despacho desde local a
+  - text: Peñalolén
+  - generic: 
+  - generic ""Vendido y enviado por Lider""
+  - generic: 
+  - button ""thumbnail image 1 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 1 of 5"":
+    - img ""thumbnail image 1 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 1 of 5""
+  - button ""thumbnail image 2 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 2 of 5"":
+    - img ""thumbnail image 2 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 2 of 5""
+  - button ""thumbnail image 3 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 3 of 5"":
+    - img ""thumbnail image 3 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 3 of 5""
+  - button ""thumbnail image 4 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 4 of 5"":
+    - img ""thumbnail image 4 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 4 of 5""
+  - button ""thumbnail image 5 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 5 of 5"":
+    - img ""thumbnail image 5 of Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g, 5 of 5""
+  - generic: 
+  - img ""Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack, L g""
+  - button ""Ampliar imagen modal"":
+    - generic: 
+  - heading ""Información del producto"" [level=2]
+  - separator
+  - separator
+  - heading ""Ficha nutricional"" [level=3]
+  - button ""Ficha nutricional"" [expanded]:
+    - generic: 
+  - paragraph: Consulta la etiqueta del producto para obtener la información nutricional completa, que puede estar disponible como una imagen alternativa del producto.
+  - paragraph
+  - paragraph: ""Porciones por envase: 8""
+  - table ""Datos de Nutrientes y Valor Diario"":
+    - caption: Datos de Nutrientes y Valor Diario
+    - rowgroup:
+      - row ""Nutriente 100 gr/ml por Porción"":
+        - columnheader ""Nutriente"":
+          - generic: Nutriente
+        - columnheader ""100 gr/ml""
+        - columnheader ""por Porción""
+    - rowgroup:
+      - row ""Energía(kCal) 914.4 508"":
+        - cell ""Energía(kCal)""
+        - cell ""914.4""
+        - cell ""508""
+      - row ""Proteínas(g) 9.7 5.4"":
+        - cell ""Proteínas(g)""
+        - cell ""9.7""
+        - cell ""5.4""
+      - row ""Grasas Totales(g) 54.9 30.5"":
+        - cell ""Grasas Totales(g)""
+        - cell ""54.9""
+        - cell ""30.5""
+      - row ""Grasas Saturadas(g) 6.5 3.6"":
+        - cell ""Grasas Saturadas(g)""
+        - cell ""6.5""
+        - cell ""3.6""
+      - row ""Grasas Monoinsaturadas(g) 18.0 10"":
+        - cell ""Grasas Monoinsaturadas(g)""
+        - cell ""18.0""
+        - cell ""10""
+      - row ""Grasas Polinsaturadas(g) 30.4 16.9"":
+        - cell ""Grasas Polinsaturadas(g)""
+        - cell ""30.4""
+        - cell ""16.9""
+      - row ""Ac. Grasos Trans() 0.2 0.1"":
+        - cell ""Ac. Grasos Trans()""
+        - cell ""0.2""
+        - cell ""0.1""
+      - row ""Colesterol(g) 2.2 1.2"":
+        - cell ""Colesterol(g)""
+        - cell ""2.2""
+        - cell ""1.2""
+      - row ""Hidratos de Carbono Disp.(g) 95.4 53"":
+        - cell ""Hidratos de Carbono Disp.(g)""
+        - cell ""95.4""
+        - cell ""53""
+      - row ""Azúcares Totales(g) 4.9 2.7"":
+        - cell ""Azúcares Totales(g)""
+        - cell ""4.9""
+        - cell ""2.7""
+      - row ""Sodio(mg) 846.0 470"":
+        - cell ""Sodio(mg)""
+        - cell ""846.0""
+        - cell ""470""
+  - separator
+  - separator
+  - heading ""Detalles del producto"" [level=3]
+  - button ""Detalles del producto"" [expanded]:
+    - generic: 
+  - list:
+    - listitem: Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack
+  - generic: El Detergente Ultra Power de Omo está formulado específicamente para el cuidado de la ropa de quienes tienen piel sensible. Este detergente en formato laminado proporciona una limpieza efectiva, eliminando manchas y suciedad sin causar irritación. Su presentación en bolsa desechable facilita su uso y almacenamiento. Además, es un producto vegano, lo que lo convierte en una opción consciente para el cuidado del medio ambiente. Para mantener su efectividad, se recomienda almacenarlo a una temperatura de 20°C.
+  - separator
+  - separator
+  - heading ""Especificaciones"" [level=2]
+  - button ""Especificaciones"" [expanded]:
+    - generic: 
+  - heading ""Ingredientes"" [level=3]
+  - generic: Papas, aceite alto oleico 100% de girasol (20%) y/o aceite 100% de girasol, harina de arroz, sal, extracto de levadura, cebolla, callampa molida, pimienta y sabor idéntico natural.
+  - heading ""Alérgenos declarados"" [level=3]
+  - generic: .
+  - heading ""Sellos"" [level=3]
+  - generic: ALTO EN SODIO
+  - heading ""Descripción"" [level=3]
+  - generic: Detergente Para Preparar Líquido Ultra Power Piel Sensible Botella Pack
+  - heading ""Marca"" [level=3]
+  - generic: Omo
+  - heading ""Tipo de producto"" [level=3]
+  - generic: Detergente
+  - heading ""Tipo de envase"" [level=3]
+  - generic: Desechable
+  - heading ""Formato"" [level=3]
+  - generic: Líquido
+  - heading ""Denominación dietética"" [level=3]
+  - generic: .
+  - heading ""Temperatura de almacenamiento"" [level=3]
+  - generic: 20°C
+  - heading ""Contenido neto"" [level=3]
+  - generic: 150G
+  - heading ""Item"" [level=3]
+  - generic: ""5084640""
+  - heading ""Orgánico"" [level=3]
+  - generic: ""No""
+  - heading ""Advertencias de almacenamiento"" [level=3]
+  - generic: ""No""
+  - heading ""Vegano"" [level=3]
+  - generic: Si
+  - heading ""Variedad"" [level=3]
+  - generic: Ultra Power Piel Sensible
+  - heading ""Presentación"" [level=3]
+  - generic: Botella Pack
+  - separator
+",,
+00780500032435,Detergente Líquido,Limpieza y Aseo,Detergentes,"Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L",Omo,5084638,,,,Botella,,,,13990,,,presentacion_no_confirmada,7457,lt,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:24.626Z,https://super.lider.cl/ip/detergentes/00780500032435,incluido_por_criterio_proyecto,Pack con rendimiento declarado; no equiparar 6 L a contenido neto de mezcla ni corregir precio/lt,False,6 L,,,,False,," ""breadcrumb"":
+    - list:
+      - link ""Limpieza y Aseo"":
+        - /url: /content/limpieza-y-aseo/43390617
+      - text: /
+      - link ""Detergentes"":
+        - /url: /browse/limpieza-y-aseo/detergentes/43390617_23557375
+      - text: /
+      - link ""Detergente Líquido"":
+        - /url: /browse/limpieza-y-aseo/detergentes/detergente-liquido/43390617_23557375_37826208
+  - link ""OMO"":
+    - /url: /search?q=omo
+  - heading ""Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L"" [level=1]
+  - generic: El precio actual es
+  - generic: $13.990
+  - generic: $7.457 x lt
+  - button ""Agregar al carro - Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L"":
+    - generic: Agregar al carro
+  - generic: Derecho a retracto
+  - button ""Detalles""
+  - generic: 
+  - generic: Retiro Pickup
+  - generic: 
+  - generic: Despacho desde local a
+  - text: Peñalolén
+  - generic: 
+  - generic ""Vendido y enviado por Lider""
+  - generic: 
+  - button ""thumbnail image 1 of Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L, 1 of 1"":
+    - img ""thumbnail image 1 of Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L, 1 of 1""
+  - generic: 
+  - img ""Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack, 6 L""
+  - button ""Ampliar imagen modal"":
+    - generic: 
+  - heading ""Información del producto"" [level=2]
+  - separator
+  - separator
+  - heading ""Detalles del producto"" [level=3]
+  - button ""Detalles del producto"" [expanded]:
+    - generic: 
+  - list:
+    - listitem: Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack
+  - generic: Nuevo Omo Ultra Power Ultra Concentrado con ULTRA LIMPIEZA y ULTRA RENDIMIENTO. El Omo más poderoso de la historia posee una nueva fórmula concentrada con 5X poder en remoción de manchas, removiendo cientos de manchas, incluso las más difíciles. Su nueva fórmula concentrada hace que rinda el doble* entregando un excelente desempeño y resultados. Además, Omo Ultra Power tiene una ¡explosión de fragancia! Que dejará en tu ropa un perfume mucho más intenso. Omo Ultra Concentrado para preparar posee una tecnología que te permite obtener ULTRA LIMPIEZA y ULTRA RENDIMIENTO en 3 simples pasos! 1. Coloca agua potable hasta la marca (2,5lts) en una botella de 3L 2. Agrega Omo para preparar 3. Cierra y agita hasta lograr una consistencia uniforme. *VS otros detergentes líquidos del mercado basado en instrucciones de uso de los fabricantes
+  - separator
+  - separator
+  - heading ""Especificaciones"" [level=2]
+  - button ""Especificaciones"" [expanded]:
+    - generic: 
+  - heading ""Alérgenos declarados"" [level=3]
+  - generic: .
+  - heading ""Descripción"" [level=3]
+  - generic: Detergente líquido para preparar 2 botellas 500ml+ suavizante comfort 500 ml rinden 2 lt + quix ultra pack
+  - heading ""Marca"" [level=3]
+  - generic: Omo
+  - heading ""Tipo de producto"" [level=3]
+  - generic: Detergente
+  - heading ""Advertencias de almacenamiento"" [level=3]
+  - generic: ""No""
+  - heading ""Item"" [level=3]
+  - generic: ""5084638""
+  - heading ""Denominación dietética"" [level=3]
+  - generic: .
+  - heading ""Presentación"" [level=3]
+  - generic: Botella
+  - separator
+",,
+00780500032520,Detergente Líquido,Limpieza y Aseo,Detergentes,"Pack Detergente Líquido Para Preparar Piel Sensible 2 x 500 mL + Lavalozas Quix Piel Sensible 500ml + Suavizante Comfort 500ml, 6 L",OMO,,,,,,,,,16790,,,presentacion_no_confirmada,4198,un,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:29.698Z,https://super.lider.cl/ip/detergentes/00780500032520,incluido_por_criterio_proyecto,Pack heterogéneo; referencia de medida un difiere de contenido L,False,6 L,,,,False,," ""breadcrumb"":
+    - list:
+      - link ""Limpieza y Aseo"":
+        - /url: /content/limpieza-y-aseo/43390617
+      - text: /
+      - link ""Detergentes"":
+        - /url: /browse/limpieza-y-aseo/detergentes/43390617_23557375
+      - text: /
+      - link ""Detergente Líquido"":
+        - /url: /browse/limpieza-y-aseo/detergentes/detergente-liquido/43390617_23557375_37826208
+",,
+00203030000000,Paltas,Frutas y Verduras,Frutas,Palta hass granel,Multi marca,,,,500 Gramos,Granel,,,,4990,,,kg,4990,kg,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:39.788Z,https://super.lider.cl/ip/frutas/00203030000000,incluido_por_criterio_proyecto,Venta por peso; precio/kg no representa total de una pieza; especificación ingredientes dice Melon para una palta: contradicción de fuente,False,,500.0,g,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Frutas y Verduras"":
+        - /url: /content/frutas-y-verduras/22884697
+      - text: /
+      - link ""Frutas"":
+        - /url: /browse/frutas-y-verduras/frutas/22884697_93034836
+      - text: /
+      - link ""Paltas"":
+        - /url: /browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974
+  - link ""Multi Marca"":
+    - /url: /search?q=multi-marca
+  - heading ""Palta hass granel"" [level=1]
+  - generic: El precio actual es
+  - generic: $4.990/kg
+  - generic: $4.990 x kg
+  - button ""Agregar al carro - Palta hass granel"":
+    - generic: Agregar al carro
+  - generic: Derecho a retracto
+  - button ""Detalles""
+  - generic: 
+  - generic: Retiro Pickup
+  - generic: 
+  - generic: Despacho desde local a
+  - text: Peñalolén
+  - generic: 
+  - generic ""Vendido y enviado por Lider""
+  - generic: 
+  - button ""thumbnail image 1 of Palta hass granel, 1 of 1"":
+    - img ""thumbnail image 1 of Palta hass granel, 1 of 1""
+  - generic: 
+  - img ""Palta hass granel""
+  - button ""Ampliar imagen modal"":
+    - generic: 
+  - heading ""Información del producto"" [level=2]
+  - separator
+  - separator
+  - heading ""Ficha nutricional"" [level=3]
+  - button ""Ficha nutricional"" [expanded]:
+    - generic: 
+  - paragraph: Consulta la etiqueta del producto para obtener la información nutricional completa, que puede estar disponible como una imagen alternativa del producto.
+  - paragraph
+  - paragraph: ""Porciones por envase: 4""
+  - table ""Datos de Nutrientes y Valor Diario"":
+    - caption: Datos de Nutrientes y Valor Diario
+    - rowgroup:
+      - row ""Nutriente 100 gr/ml por Porción"":
+        - columnheader ""Nutriente"":
+          - generic: Nutriente
+        - columnheader ""100 gr/ml""
+        - columnheader ""por Porción""
+    - rowgroup:
+      - row ""Energía(kCal) 1200.0 120"":
+        - cell ""Energía(kCal)""
+        - cell ""1200.0""
+        - cell ""120""
+      - row ""Proteínas(g) 800.0 80"":
+        - cell ""Proteínas(g)""
+        - cell ""800.0""
+        - cell ""80""
+      - row ""Grasas Totales(g) 1050.0 100.5"":
+        - cell ""Grasas Totales(g)""
+        - cell ""1050.0""
+        - cell ""100.5""
+      - row ""Grasas Saturadas(g) 0.0 0"":
+        - cell ""Grasas Saturadas(g)""
+        - cell ""0.0""
+        - cell ""0""
+      - row ""Grasas Monoinsaturadas(g) 180.0 18"":
+        - cell ""Grasas Monoinsaturadas(g)""
+        - cell ""180.0""
+        - cell ""18""
+      - row ""Grasas Polinsaturadas(g) 0.0 0"":
+        - cell ""Grasas Polinsaturadas(g)""
+        - cell ""0.0""
+        - cell ""0""
+      - row ""Ac. Grasos Trans() 431.0 43.1"":
+        - cell ""Ac. Grasos Trans()""
+        - cell ""431.0""
+        - cell ""43.1""
+      - row ""Colesterol(g) 613.0 60.13"":
+        - cell ""Colesterol(g)""
+        - cell ""613.0""
+        - cell ""60.13""
+      - row ""Hidratos de Carbono Disp.(g) 0.0 0"":
+        - cell ""Hidratos de Carbono Disp.(g)""
+        - cell ""0.0""
+        - cell ""0""
+      - row ""Azúcares Totales(g) 1500.0 150"":
+        - cell ""Azúcares Totales(g)""
+        - cell ""1500.0""
+        - cell ""150""
+      - row ""Sodio(mg) 1230.0 123"":
+        - cell ""Sodio(mg)""
+        - cell ""1230.0""
+        - cell ""123""
+  - separator
+  - separator
+  - heading ""Detalles del producto"" [level=3]
+  - button ""Detalles del producto"" [expanded]:
+    - generic: 
+  - list:
+    - listitem: Palta hass granel
+  - generic: Los paltas premaduras son una fruta versátil y rica en nutrientes que se puede disfrutar en una gran variedad de recetas. - Las paltas no contienen colesterol y aportan grasas insaturadas “buenas”, además de casi 20 vitaminas, minerales y fitonutrientes. - Destacan por su contenido de vitamina E, vitamina K, vitamina C y vitaminas del complejo B (B5 y B9). Son una de las frutas con menor contenido de azúcar y ayudan a la absorción de vitaminas A, D, E y K. - Al seleccionar paltas, busca aquellas con piel verde oscuro a casi negra, textura rugosa y que cedan levemente a la presión sin sentirse blandas en exceso. Ofrecen una textura cremosa, sabor suave y son ideales para preparaciones saludables en el día a día.
+  - separator
+  - separator
+  - heading ""Especificaciones"" [level=2]
+  - button ""Especificaciones"" [expanded]:
+    - generic: 
+  - heading ""Ingredientes"" [level=3]
+  - generic: Melon
+  - heading ""Descripción"" [level=3]
+  - generic: Palta hass granel
+  - heading ""Marca"" [level=3]
+  - generic: Multi marca
+  - heading ""Tipo de producto"" [level=3]
+  - generic: Paltas
+  - heading ""País de origen"" [level=3]
+  - generic: Chile
+  - heading ""Contenido neto"" [level=3]
+  - generic: 500 Gramos
+  - heading ""Presentación"" [level=3]
+  - generic: Granel
+  - separator
+",,
+00780953490126,Paltas,Frutas y Verduras,Frutas,"Palta Hass Malla., 700 g",Multi Marca,558690,,,,Malla,Malla,,,2000,2000,2990,presentacion_no_confirmada,2857,kg,,,,no publicadas en fragmentos leídos,Lider,boton_agregar_observado,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:44.120Z,https://super.lider.cl/ip/frutas/00780953490126,incluido_por_criterio_proyecto,700 g publicados en título; no se publica contenido neto en especificaciones leídas,False,700 g,,,,False,," ""breadcrumb"":
+    - list:
+      - link ""Frutas y Verduras"":
+        - /url: /content/frutas-y-verduras/22884697
+      - text: /
+      - link ""Frutas"":
+        - /url: /browse/frutas-y-verduras/frutas/22884697_93034836
+      - text: /
+      - link ""Paltas"":
+        - /url: /browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974
+  - generic: 
+  - text: Rebaja
+",,
+00200065000000,Paltas,Frutas y Verduras,Frutas,"Palta Hass Chilena Lista, 750 g",Propal,,,,750gr,Granel,reciclable,,,4990,,,presentacion_no_confirmada,4990,kg,,,,no publicadas en fragmentos leídos,Lider,no_acreditada_en_fragmento,Peñalolén,declaracion_usuario_actual,despacho,2026-10-27T16:07:47.258Z,https://super.lider.cl/ip/frutas/00200065000000,incluido_por_criterio_proyecto,750 g y precio 4990 con referencia 4990/kg; base de cobro o medida incoherente/ambigua,False,750 g,750.0,g,especificaciones,False,," ""breadcrumb"":
+    - list:
+      - link ""Frutas y Verduras"":
+        - /url: /content/frutas-y-verduras/22884697
+      - text: /
+      - link ""Frutas"":
+        - /url: /browse/frutas-y-verduras/frutas/22884697_93034836
+      - text: /
+      - link ""Paltas"":
+        - /url: /browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974
+",,

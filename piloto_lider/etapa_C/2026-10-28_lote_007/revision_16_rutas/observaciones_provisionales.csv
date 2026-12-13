@@ -1,0 +1,1205 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior
+C007R16-P0001,00750954600098,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 75 g",Colgate,75 g,75.0,g,,1000,,,,1333,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Triple-Acci-n-Menta-Original-75-g/00750954600098,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 75 g
+Agregar
+$1.000
+precio actual $1.000
+$1.333/100ml
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 75 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0002,00750954665822,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Medio Zig Zag Carbón, 1 Un",Colgate,1 Un,1.0,Un,,1000,,,,1000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Medio-Zig-Zag-Carb-n-1-Un/00750954665822,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo de Dientes Medio Zig Zag Carbón, 1 Un
+Agregar
+$1.000
+precio actual $1.000
+$1.000/EA
+Colgate
+Cepillo de Dientes Medio Zig Zag Carbón, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0003,00750954665938,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción XtraBlancura, 120 g",Colgate,120 g,120.0,g,,1000,,,,833,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Triple-Acci-n-XtraBlancura-120-g/00750954665938,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción XtraBlancura, 120 g
+Agregar
+$1.000
+precio actual $1.000
+$833/100gr
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción XtraBlancura, 120 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0004,00789102412302,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Luminous Brilliant Blanqueadora, 90 g",Colgate,90 g,90.0,g,,3000,,3000,4190,3334,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Luminous-Brilliant-Blanqueadora-90-g/00789102412302,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate Luminous Brilliant Blanqueadora, 90 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.190
+$3.334/100gr
+$4.190
+Ahorra $1.190
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Luminous Brilliant Blanqueadora, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0005,00780492585603,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Protección, 75 mL 3 Un",Colgate,75 mL,75.0,mL,,3090,,,,1144,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Triple-Acci-n-Menta-Protecci-n-75-mL-3-Un/00780492585603,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Protección, 75 mL 3 Un
+Agregar
+$3.090
+precio actual $3.090
+$1.144/100gr
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Protección, 75 mL 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0006,00750954670473,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate ultra blanco, 90 g 3 Un",Colgate,90 g,90.0,g,,4390,,,,4878,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-ultra-blanco-90-g-3-Un/00750954670473,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate ultra blanco, 90 g 3 Un
+Agregar
+$4.390
+precio actual $4.390
+$4.878/100gr
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate ultra blanco, 90 g 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0007,00780500018088,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent extra whitening, 130 g",Pepsodent,130 g,130.0,g,,1000,,,,769,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-extra-whitening-130-g/00780500018088,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent extra whitening, 130 g
+Agregar
+$1.000
+precio actual $1.000
+$769/100gr
+Pepsodent
+Pasta Dental Pepsodent extra whitening, 130 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0008,00789115009819,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Dientes Sensibles, 75 g",Pepsodent,75 g,75.0,g,,1000,,,,1333,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Dientes-Sensibles-75-g/00789115009819,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent Dientes Sensibles, 75 g
+Agregar
+$1.000
+precio actual $1.000
+$1.333/100gr
+Pepsodent
+Pasta Dental Pepsodent Dientes Sensibles, 75 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0009,00789115009480,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Triple Menta Americcana, 90 g",Pepsodent,90 g,90.0,g,,1000,,,,1111,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Triple-Menta-Americcana-90-g/00789115009480,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent Triple Menta Americcana, 90 g
+Agregar
+$1.000
+precio actual $1.000
+$1.111/100gr
+Pepsodent
+Pasta Dental Pepsodent Triple Menta Americcana, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0010,00780500032316,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Pepsodent Triple Defense Soft, 1 Un",Pepsodent,1 Un,1.0,Un,,1000,,,,7692,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Pepsodent-Triple-Defense-Soft-1-Un/00780500032316,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo de Dientes Pepsodent Triple Defense Soft, 1 Un
+Agregar
+$1.000
+precio actual $1.000
+$7.692/100gr
+Pepsodent
+Cepillo de Dientes Pepsodent Triple Defense Soft, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0011,00789102412318,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,Gel Dental anticaries con flúor Pasta Dental Colgate Max White Crystal Mint,Colgate,,,,Gel,1000,,,,1333,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Gel-Dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Max-White-Crystal-Mint/00789102412318,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Gel Dental anticaries con flúor Pasta Dental Colgate Max White Crystal Mint
+Agregar
+$1.000
+precio actual $1.000
+$1.333/100gr
+Colgate
+Gel Dental anticaries con flúor Pasta Dental Colgate Max White Crystal Mint
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0012,00750954606582,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Gel Dental anticaries con flúor Pasta Dental Colgate max white, 75 mL 3 Un",Colgate,75 mL,75.0,mL,Gel,5990,,,,7987,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Gel-Dental-anticaries-con-fl-or-Pasta-Dental-Colgate-max-white-75-mL-3-Un/00750954606582,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Gel Dental anticaries con flúor Pasta Dental Colgate max white, 75 mL 3 Un
+Agregar
+$5.990
+precio actual $5.990
+$7.987/100ml
+Colgate
+Gel Dental anticaries con flúor Pasta Dental Colgate max white, 75 mL 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0013,00780500017249,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Triple+ 3un, 90 g",Pepsodent,3un,3.0,un,,3190,,,,1181,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Triple-3un-90-g/00780500017249,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent Triple+ 3un, 90 g
+Agregar
+$3.190
+precio actual $3.190
+$1.181/100gr
+Pepsodent
+Pasta Dental Pepsodent Triple+ 3un, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0014,00893486819519,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Sensitive Expert Whitening, 60 g",Pepsodent,60 g,60.0,g,,1000,,,,16667,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Sensitive-Expert-Whitening-60-g/00893486819519,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent Sensitive Expert Whitening, 60 g
+Agregar
+$1.000
+precio actual $1.000
+$16.667/LT
+Pepsodent
+Pasta Dental Pepsodent Sensitive Expert Whitening, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0015,00789115009820,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Limpieza Profunda, 75 g",Pepsodent,75 g,75.0,g,,1000,,,,1250,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Limpieza-Profunda-75-g/00789115009820,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Pepsodent Limpieza Profunda, 75 g
+Agregar
+$1.000
+precio actual $1.000
+$1.250/100gr
+Pepsodent
+Pasta Dental Pepsodent Limpieza Profunda, 75 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0016,00750954607927,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Colgate Pro Cuidado Suave, 1 Un",Colgate,1 Un,1.0,Un,,1000,,,,1000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Colgate-Pro-Cuidado-Suave-1-Un/00750954607927,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo de Dientes Colgate Pro Cuidado Suave, 1 Un
+Agregar
+$1.000
+precio actual $1.000
+$1.000/EA
+Colgate
+Cepillo de Dientes Colgate Pro Cuidado Suave, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0017,00789102400042,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental con flúor Pasta dental Colgate Teen Titans Go, 60 g",Colgate,60 g,60.0,g,,1000,,,,1667,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-con-fl-or-Pasta-dental-Colgate-Teen-Titans-Go-60-g/00789102400042,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental con flúor Pasta dental Colgate Teen Titans Go, 60 g
+Agregar
+$1.000
+precio actual $1.000
+$1.667/100gr
+Colgate
+Crema dental con flúor Pasta dental Colgate Teen Titans Go, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0018,00750954666504,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo Dental Kids Teen Titans Go, 1 Un",Colgate,1 Un,1.0,Un,,1000,,,,1000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-Dental-Kids-Teen-Titans-Go-1-Un/00750954666504,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo Dental Kids Teen Titans Go, 1 Un
+Agregar
+$1.000
+precio actual $1.000
+$1.000/EA
+Colgate
+Cepillo Dental Kids Teen Titans Go, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0019,00770203151863,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 1 L",Listerine,1 L,1.0,L,,8190,,8190,10690,819,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-Zero-Alcohol-Menta-Suave-1-L/00770203151863,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 1 L
+Rebaja
+Agregar
+$8.190
+precio actual $8.190, Costaba $10.690
+$819/100ml
+$10.690
+Ahorra $2.500
+Listerine
+Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 1 L
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0020,00770203543250,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cool Mint Frescura Intensa, 1 L",Listerine,1 L,1.0,L,,8190,,8190,10690,819,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-Frescura-Intensa-1-L/00770203543250,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Enjuague Bucal Cool Mint Frescura Intensa, 1 L
+Rebaja
+Agregar
+$8.190
+precio actual $8.190, Costaba $10.690
+$819/100ml
+$10.690
+Ahorra $2.500
+Listerine
+Enjuague Bucal Cool Mint Frescura Intensa, 1 L
+13
+5 de 5 estrellas. 13 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0021,00779464017072,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Blanqueador Dental Sensodyne Repara & Protege Whitening, 100 g",Sensodyne,100 g,100.0,g,,5690,,5690,7490,5690,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Blanqueador-Dental-Sensodyne-Repara-Protege-Whitening-100-g/00779464017072,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Blanqueador Dental Sensodyne Repara & Protege Whitening, 100 g
+Rebaja
+Agregar
+$5.690
+precio actual $5.690, Costaba $7.490
+$5.690/100gr
+$7.490
+Ahorra $1.800
+Sensodyne
+Blanqueador Dental Sensodyne Repara & Protege Whitening, 100 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0022,00770203583384,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cuidado Total Frescura Intensa, 1 L",Listerine,1 L,1.0,L,,9490,,9490,12490,949,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Enjuague-Bucal-Cuidado-Total-Frescura-Intensa-1-L/00770203583384,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Enjuague Bucal Cuidado Total Frescura Intensa, 1 L
+Rebaja
+Agregar
+$9.490
+precio actual $9.490, Costaba $12.490
+$949/100ml
+$12.490
+Ahorra $3.000
+Listerine
+Enjuague Bucal Cuidado Total Frescura Intensa, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0023,00789601552004,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Sensodyne Whitening Extra Fresh, 90 g",Sensodyne,90 g,90.0,g,,3690,,3690,5290,4100,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Whitening-Extra-Fresh-90-g/00789601552004,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Sensodyne Whitening Extra Fresh, 90 g
+Rebaja
+Agregar
+$3.690
+precio actual $3.690, Costaba $5.290
+$4.100/100gr
+$5.290
+Ahorra $1.600
+Sensodyne
+Pasta Dental Sensodyne Whitening Extra Fresh, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0024,00789600949809,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,Pasta Dental Sensodyne Complete Protection + Whitening 90 g,Sensodyne,90 g,90.0,g,,4990,,4990,5890,4990,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Complete-Protection-Whitening-90-g/00789600949809,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Sensodyne Complete Protection + Whitening 90 g
+Rebaja
+Agregar
+$4.990
+precio actual $4.990, Costaba $5.890
+$4.990/un
+$5.890
+Ahorra $900
+Sensodyne
+Pasta Dental Sensodyne Complete Protection + Whitening 90 g
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0025,00750954606168,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Suave Colgate Slim Soft Black, 2 Un",Colgate,2 Un,2.0,Un,,4150,,4150,7190,4150,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Suave-Colgate-Slim-Soft-Black-2-Un/00750954606168,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo de Dientes Suave Colgate Slim Soft Black, 2 Un
+Rebaja
+Agregar
+$4.150
+precio actual $4.150, Costaba $7.190
+$4.150/EA
+$7.190
+Ahorra $3.040
+Colgate
+Cepillo de Dientes Suave Colgate Slim Soft Black, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0026,00750106506458,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Sensodyne Sensibilidad y Encías Blanqueadoras, 100 g",Sensodyne,100 g,100.0,g,,5690,,5690,7490,5690,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Sensibilidad-y-Enc-as-Blanqueadoras-100-g/00750106506458,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Sensodyne Sensibilidad y Encías Blanqueadoras, 100 g
+Rebaja
+Agregar
+$5.690
+precio actual $5.690, Costaba $7.490
+$5.690/100gr
+$7.490
+Ahorra $1.800
+Sensodyne
+Pasta Dental Sensodyne Sensibilidad y Encías Blanqueadoras, 100 g
+2
+1 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0027,00750954670043,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Luminous White Color Correct, 70 g",Colgate,70 g,70.0,g,,2990,,2990,4590,4271,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Luminous-White-Color-Correct-70-g/00750954670043,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Crema dental anticaries con flúor Pasta Dental Colgate Luminous White Color Correct, 70 g
+Rebaja
+Agregar
+$2.990
+precio actual $2.990, Costaba $4.590
+$4.271/100gr
+$4.590
+Ahorra $1.600
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Luminous White Color Correct, 70 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0028,00750633939823,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B 3D White Anticaries Con Flúor, 210 g",Oral-B,210 g,210.0,g,,4590,,4590,5990,2185,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-3D-White-Anticaries-Con-Fl-or-210-g/00750633939823,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Oral-B 3D White Anticaries Con Flúor, 210 g
+Rebaja
+Agregar
+$4.590
+precio actual $4.590, Costaba $5.990
+$2.185/100gr
+$5.990
+Ahorra $1.400
+Oral-B
+Pasta Dental Oral-B 3D White Anticaries Con Flúor, 210 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0029,00780490000062,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Aquafresh Advanced Cavity 2x158g Pack, 1 Un",Aquafresh,158g,158.0,g,Pack,3690,,3690,4690,3690,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-Advanced-Cavity-2x158g-Pack-1-Un/00780490000062,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Aquafresh Advanced Cavity 2x158g Pack, 1 Un
+Rebaja
+Agregar
+$3.690
+precio actual $3.690, Costaba $4.690
+$3.690/EA
+$4.690
+Ahorra $1.000
+Aquafresh
+Pasta Dental Aquafresh Advanced Cavity 2x158g Pack, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0030,00780490000098,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,Pasta Dental Aquafresh White & Shine Pack 3 Un,Aquafresh,3 Un,3.0,Un,Pack,2750,,2750,3290,2835,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-White-Shine-Pack-3-Un/00780490000098,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Aquafresh White & Shine Pack 3 Un
+Rebaja
+Agregar
+$2.750
+precio actual $2.750, Costaba $3.290
+$2.835/100gr
+$3.290
+Ahorra $540
+Aquafresh
+Pasta Dental Aquafresh White & Shine Pack 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0031,00779464017013,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Sensodyne Repara & Protege, 100 g",Sensodyne,100 g,100.0,g,,5690,,5690,7490,5690,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Repara-Protege-100-g/00779464017013,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Sensodyne Repara & Protege, 100 g
+Rebaja
+Agregar
+$5.690
+precio actual $5.690, Costaba $7.490
+$5.690/100gr
+$7.490
+Ahorra $1.800
+Sensodyne
+Pasta Dental Sensodyne Repara & Protege, 100 g
+6
+5 de 5 estrellas. 6 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0032,00421020103871,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cabezal Cepillo de Dientes Eléctrico Advanced Clean, 2 Un",Oral-B,2 Un,2.0,Un,,10350,,10350,12790,5175,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cabezal-Cepillo-de-Dientes-El-ctrico-Advanced-Clean-2-Un/00421020103871,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cabezal Cepillo de Dientes Eléctrico Advanced Clean, 2 Un
+Rebaja
+Agregar
+$10.350
+precio actual $10.350, Costaba $12.790
+$5.175/EA
+$12.790
+Ahorra $2.440
+Oral-B
+Cabezal Cepillo de Dientes Eléctrico Advanced Clean, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0033,00789102413611,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Plax Ice Freezestorm, 1 L",Colgate,1 L,1.0,L,,7890,,7890,10690,789,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Ice-Freezestorm-1-L/00789102413611,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Enjuague Bucal Plax Ice Freezestorm, 1 L
+Rebaja
+Agregar
+$7.890
+precio actual $7.890, Costaba $10.690
+$789/100ml
+$10.690
+Ahorra $2.800
+Colgate
+Enjuague Bucal Plax Ice Freezestorm, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0034,00780490000068,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Aquafresh Soft Mint 2x158g Pack, 1 Un",Aquafresh,158g,158.0,g,Pack,3690,,3690,4390,2335,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-Soft-Mint-2x158g-Pack-1-Un/00780490000068,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Pasta Dental Aquafresh Soft Mint 2x158g Pack, 1 Un
+Rebaja
+Agregar
+$3.690
+precio actual $3.690, Costaba $4.390
+$2.335/100gr
+$4.390
+Ahorra $700
+Aquafresh
+Pasta Dental Aquafresh Soft Mint 2x158g Pack, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0035,00770201013025,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo De Dientes Twister Medio, 2 Un",Colgate,2 Un,2.0,Un,,1990,,1990,3590,995,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:39.979Z,https://www.lider.cl/ip/Cepillo-De-Dientes-Twister-Medio-2-Un/00770201013025,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,12,"Cepillo De Dientes Twister Medio, 2 Un
+Rebaja
+Agregar
+$1.990
+precio actual $1.990, Costaba $3.590
+$995/EA
+$3.590
+Ahorra $1.600
+Colgate
+Cepillo De Dientes Twister Medio, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0036,00770201013024,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de dientes twister Suave, 2 Un",Colgate,2 Un,2.0,Un,,1990,,1990,3590,995,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-dientes-twister-Suave-2-Un/00770201013024,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de dientes twister Suave, 2 Un
+Rebaja
+Agregar
+$1.990
+precio actual $1.990, Costaba $3.590
+$995/EA
+$3.590
+Ahorra $1.600
+Colgate
+Cepillo de dientes twister Suave, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0037,00750043518220,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Iconic Premium Extrasuave, 3 Un",Oral-B,3 Un,3.0,Un,,6990,,6990,9990,6990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Iconic-Premium-Extrasuave-3-Un/00750043518220,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Iconic Premium Extrasuave, 3 Un
+Rebaja
+Agregar
+$6.990
+precio actual $6.990, Costaba $9.990
+$6.990/EA
+$9.990
+Ahorra $3.000
+Oral-B
+Cepillo de Dientes Iconic Premium Extrasuave, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0038,00750043513933,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B 3D White Perfection, 2 Un",Oral-B,2 Un,2.0,Un,,5690,,5690,7690,5690,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-3D-White-Perfection-2-Un/00750043513933,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Oral-B 3D White Perfection, 2 Un
+Rebaja
+Agregar
+$5.690
+precio actual $5.690, Costaba $7.690
+$5.690/EA
+$7.690
+Ahorra $2.000
+Oral-B
+Pasta Dental Oral-B 3D White Perfection, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0039,00750954601210,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Medio ZigZag Antibac Suave, 2 Un",Colgate,2 Un,2.0,Un,,2990,,2990,3990,1495,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Medio-ZigZag-Antibac-Suave-2-Un/00750954601210,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Medio ZigZag Antibac Suave, 2 Un
+Rebaja
+Agregar
+$2.990
+precio actual $2.990, Costaba $3.990
+$1.495/EA
+$3.990
+Ahorra $1.000
+Colgate
+Cepillo de Dientes Medio ZigZag Antibac Suave, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0040,00789102402883,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Total Clean Mint, 250 mL",Colgate,250 mL,250.0,mL,,2990,,2990,5490,1196,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Total-Clean-Mint-250-mL/00789102402883,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Total Clean Mint, 250 mL
+Rebaja
+Agregar
+$2.990
+precio actual $2.990, Costaba $5.490
+$1.196/100ml
+$5.490
+Ahorra $2.500
+Colgate
+Enjuague Bucal Total Clean Mint, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0041,00780490000038,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Repara & Protege Suave, 3 Un",Sensodyne,3 Un,3.0,Un,,5990,,5990,7890,11980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Repara-Protege-Suave-3-Un/00780490000038,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Repara & Protege Suave, 3 Un
+Rebaja
+Agregar
+$5.990
+precio actual $5.990, Costaba $7.890
+$11.980/100gr
+$7.890
+Ahorra $1.900
+Sensodyne
+Cepillo de Dientes Repara & Protege Suave, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0042,00893483913559,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Sensitive Expert Whitening, 100 g",Pepsodent,100 g,100.0,g,,4990,,4990,5990,4990,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Sensitive-Expert-Whitening-100-g/00893483913559,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Pepsodent Sensitive Expert Whitening, 100 g
+Rebaja
+Agregar
+$4.990
+precio actual $4.990, Costaba $5.990
+$4.990/100gr
+$5.990
+Ahorra $1.000
+Pepsodent
+Pasta Dental Pepsodent Sensitive Expert Whitening, 100 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0043,00750954667287,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Luminous White Carbón, 1 L",Colgate,1 L,1.0,L,,7890,,7890,11890,789,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Luminous-White-Carb-n-1-L/00750954667287,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Luminous White Carbón, 1 L
+Rebaja
+Agregar
+$7.890
+precio actual $7.890, Costaba $11.890
+$789/100ml
+$11.890
+Ahorra $4.000
+Colgate
+Enjuague Bucal Luminous White Carbón, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0044,00789102402737,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Plax Ice Infinity, 1 L",Colgate,1 L,1.0,L,,7890,,7890,10690,789,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Ice-Infinity-1-L/00789102402737,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Plax Ice Infinity, 1 L
+Rebaja
+Agregar
+$7.890
+precio actual $7.890, Costaba $10.690
+$789/100ml
+$10.690
+Ahorra $2.800
+Colgate
+Enjuague Bucal Plax Ice Infinity, 1 L
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0045,00789102413698,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Plax Fresh Mint, 1 L",Colgate,1 L,1.0,L,,7890,,7890,10690,789,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Fresh-Mint-1-L/00789102413698,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Plax Fresh Mint, 1 L
+Rebaja
+Agregar
+$7.890
+precio actual $7.890, Costaba $10.690
+$789/100ml
+$10.690
+Ahorra $2.800
+Colgate
+Enjuague Bucal Plax Fresh Mint, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0046,00750954669028,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Xtreme Temperatures, 110 g",Colgate,110 g,110.0,g,,4590,,4590,7190,4172,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-con-fl-or-Pasta-Dental-Colgate-Sensitive-Pro-Alivio-Inmed-ato-Xtreme-Temperatures-110-g/00750954669028,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Xtreme Temperatures, 110 g
+Rebaja
+Agregar
+$4.590
+precio actual $4.590, Costaba $7.190
+$4.172/100gr
+$7.190
+Ahorra $2.600
+Colgate
+Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Xtreme Temperatures, 110 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0047,00770203124622,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Listerine Cuidado Total Zero, 1 L",Listerine,1 L,1.0,L,,11990,,11990,14990,1199,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Listerine-Cuidado-Total-Zero-1-L/00770203124622,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Listerine Cuidado Total Zero, 1 L
+Rebaja
+Agregar
+$11.990
+precio actual $11.990, Costaba $14.990
+$1.199/100ml
+$14.990
+Ahorra $3.000
+Listerine
+Enjuague Bucal Listerine Cuidado Total Zero, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0048,00750954669508,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Suave Colgate Luminous White Rl 2X, 2 Un",Colgate,2 Un,2.0,Un,,4690,,4690,7590,2345,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Suave-Colgate-Luminous-White-Rl-2X-2-Un/00750954669508,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Suave Colgate Luminous White Rl 2X, 2 Un
+Rebaja
+Agregar
+$4.690
+precio actual $4.690, Costaba $7.590
+$2.345/EA
+$7.590
+Ahorra $2.900
+Colgate
+Cepillo de Dientes Suave Colgate Luminous White Rl 2X, 2 Un
+Pickup sin costo mañana
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0049,00789102413502,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Total Whitening con Flúor, 90 g",Colgate,90 g,90.0,g,,2490,,2490,3690,2767,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Total-Whitening-con-Fl-or-90-g/00789102413502,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental anticaries con flúor Pasta Dental Colgate Total Whitening con Flúor, 90 g
+Rebaja
+Agregar
+$2.490
+precio actual $2.490, Costaba $3.690
+$2.767/100gr
+$3.690
+Ahorra $1.200
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Total Whitening con Flúor, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0050,00750954668691,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo De Dientes Suave Sensitive Pro Alivio 1X, 1 Un",Colgate,1 Un,1.0,Un,,3190,,3190,4490,3190,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-De-Dientes-Suave-Sensitive-Pro-Alivio-1X-1-Un/00750954668691,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo De Dientes Suave Sensitive Pro Alivio 1X, 1 Un
+Rebaja
+Agregar
+$3.190
+precio actual $3.190, Costaba $4.490
+$3.190/EA
+$4.490
+Ahorra $1.300
+Colgate
+Cepillo De Dientes Suave Sensitive Pro Alivio 1X, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0051,00750954670406,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta dental Colgate Total Interdental Total limpieza Interdental, 90 g",Colgate,90 g,90.0,g,,2490,,2490,3690,27667,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-dental-Colgate-Total-Interdental-Total-limpieza-Interdental-90-g/00750954670406,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental anticaries con flúor Pasta dental Colgate Total Interdental Total limpieza Interdental, 90 g
+Rebaja
+Agregar
+$2.490
+precio actual $2.490, Costaba $3.690
+$27.667/100gr
+$3.690
+Ahorra $1.200
+Colgate
+Crema dental anticaries con flúor Pasta dental Colgate Total Interdental Total limpieza Interdental, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0052,00750954669371,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Colgate Total Suave, 1 Un",Colgate,1 Un,1.0,Un,,2000,,,,2000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Colgate-Total-Suave-1-Un/00750954669371,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Colgate Total Suave, 1 Un
+Agregar
+$2.000
+precio actual $2.000
+$2.000/EA
+Colgate
+Cepillo de Dientes Colgate Total Suave, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0053,00750954605286,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Total Encías Saludables con Flúor, 75 mL",Colgate,75 mL,75.0,mL,,2490,,2490,3690,3113,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Total-Enc-as-Saludables-con-Fl-or-75-mL/00750954605286,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental anticaries con flúor Pasta Dental Colgate Total Encías Saludables con Flúor, 75 mL
+Rebaja
+Agregar
+$2.490
+precio actual $2.490, Costaba $3.690
+$3.113/100gr
+$3.690
+Ahorra $1.200
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Total Encías Saludables con Flúor, 75 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0054,00750954668379,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Total Carbón Activado con Flúor, 75 mL",Colgate,75 mL,75.0,mL,,2490,,2490,3690,3320,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Total-Carb-n-Activado-con-Fl-or-75-mL/00750954668379,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental anticaries con flúor Pasta Dental Colgate Total Carbón Activado con Flúor, 75 mL
+Rebaja
+Agregar
+$2.490
+precio actual $2.490, Costaba $3.690
+$3.320/100ml
+$3.690
+Ahorra $1.200
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Total Carbón Activado con Flúor, 75 mL
+1
+4 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0055,00770203124630,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague bucal Extra Suave, 250 mL",Listerine,250 mL,250.0,mL,,4990,,4990,5990,1996,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-bucal-Extra-Suave-250-mL/00770203124630,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague bucal Extra Suave, 250 mL
+Rebaja
+Agregar
+$4.990
+precio actual $4.990, Costaba $5.990
+$1.996/100ml
+$5.990
+Ahorra $1.000
+Listerine
+Enjuague bucal Extra Suave, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0056,00505456328430,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Sensodyne Advanced White, 100 g",Sensodyne,100 g,100.0,g,,4000,,,,5333,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Advanced-White-100-g/00505456328430,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Sensodyne Advanced White, 100 g
+Agregar
+$4.000
+precio actual $4.000
+$5.333/100ml
+Sensodyne
+Pasta Dental Sensodyne Advanced White, 100 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0057,00789600941929,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Sensodyne Multi Protección, 90 g",Sensodyne,90 g,90.0,g,,3000,,,,3333,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Sensodyne-Multi-Protecci-n-90-g/00789600941929,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Sensodyne Multi Protección, 90 g
+Agregar
+$3.000
+precio actual $3.000
+$3.333/100gr
+Sensodyne
+Pasta Dental Sensodyne Multi Protección, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0058,00750043512741,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Kids Mickey, 2 Un",Oral-B,2 Un,2.0,Un,,3000,,3000,3990,3000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Kids-Mickey-2-Un/00750043512741,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Kids Mickey, 2 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.990
+$3.000/EA
+$3.990
+Ahorra $990
+Oral-B
+Kids Mickey, 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0059,00750954666639,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Total Clean Mint Total Original Mint, 63 mL",Colgate,63 mL,63.0,mL,,2000,,,,3175,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Total-Clean-Mint-Total-Original-Mint-63-mL/00750954666639,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Crema dental anticaries con flúor Pasta Dental Colgate Total Clean Mint Total Original Mint, 63 mL
+Agregar
+$2.000
+precio actual $2.000
+$3.175/100ml
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Total Clean Mint Total Original Mint, 63 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0060,00780490000055,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Aquafresh triple protección Pack 2x 95g, 190 g",Aquafresh,95g,95.0,g,Pack,2000,,2000,2390,1053,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-triple-protecci-n-Pack-2x-95g-190-g/00780490000055,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Aquafresh triple protección Pack 2x 95g, 190 g
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.390
+$1.053/100gr
+$2.390
+Ahorra $390
+Aquafresh
+Pasta Dental Aquafresh triple protección Pack 2x 95g, 190 g
+Pickup sin costo hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0061,00750043521615,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de dientes Indicator Black Cerdas Suaves, 3 Un",Oral-B,3 Un,3.0,Un,,3000,,,,1000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-dientes-Indicator-Black-Cerdas-Suaves-3-Un/00750043521615,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de dientes Indicator Black Cerdas Suaves, 3 Un
+Agregar
+$3.000
+precio actual $3.000
+$1.000/EA
+Oral-B
+Cepillo de dientes Indicator Black Cerdas Suaves, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0062,00789601553018,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Multiprotección, 1 Un",Sensodyne,1 Un,1.0,Un,,2000,,,,2000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Multiprotecci-n-1-Un/00789601553018,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Multiprotección, 1 Un
+Agregar
+$2.000
+precio actual $2.000
+$2.000/EA
+Sensodyne
+Cepillo de Dientes Multiprotección, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0063,00789609061217,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Sensodyne cuidado diario soft, 1 Un",Sensodyne,1 Un,1.0,Un,,2000,,,,2000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Sensodyne-cuidado-diario-soft-1-Un/00789609061217,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Sensodyne cuidado diario soft, 1 Un
+Agregar
+$2.000
+precio actual $2.000
+$2.000/EA
+Sensodyne
+Sensodyne cuidado diario soft, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0064,00770203164272,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cool Mint Frescura Intensa, 250 mL",Listerine,250 mL,250.0,mL,,4000,,4000,5450,1600,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-Frescura-Intensa-250-mL/00770203164272,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Cool Mint Frescura Intensa, 250 mL
+Rebaja
+Agregar
+$4.000
+precio actual $4.000, Costaba $5.450
+$1.600/100ml
+$5.450
+Ahorra $1.450
+Listerine
+Enjuague Bucal Cool Mint Frescura Intensa, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0065,00780490000059,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Aquafresh Intense White, 2 Un de 96g c/u",Aquafresh,2 Un,2.0,Un,,2000,,2000,2350,2000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-Intense-White-2-Un-de-96g-c-u/00780490000059,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Aquafresh Intense White, 2 Un de 96g c/u
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.350
+$2.000/EA
+$2.350
+Ahorra $350
+Aquafresh
+Pasta Dental Aquafresh Intense White, 2 Un de 96g c/u
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0066,00750629538851,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B 3D White Brilliant Fresh Anticaries Con Flúor, 107 mL",Oral-B,107 mL,107.0,mL,,3000,,3000,4190,2143,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-3D-White-Brilliant-Fresh-Anticaries-Con-Fl-or-107-mL/00750629538851,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Oral-B 3D White Brilliant Fresh Anticaries Con Flúor, 107 mL
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.190
+$2.143/100gr
+$4.190
+Ahorra $1.190
+Oral-B
+Pasta Dental Oral-B 3D White Brilliant Fresh Anticaries Con Flúor, 107 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0067,00780490000106,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Aquafresh Menta, 285 g",Aquafresh,285 g,285.0,g,,3000,,3000,3390,31579,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Pasta-Dental-Aquafresh-Menta-285-g/00780490000106,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Pasta Dental Aquafresh Menta, 285 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $3.390
+$31.579/100ml
+$3.390
+Ahorra $390
+Aquafresh
+Pasta Dental Aquafresh Menta, 285 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0068,00789101025752,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Listerine Sandia, 250 mL",Listerine,250 mL,250.0,mL,,4000,,4000,5450,1600,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Listerine-Sandia-250-mL/00789101025752,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Listerine Sandia, 250 mL
+Rebaja
+Agregar
+$4.000
+precio actual $4.000, Costaba $5.450
+$1.600/100ml
+$5.450
+Ahorra $1.450
+Listerine
+Enjuague Bucal Listerine Sandia, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0069,00750954668022,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Plax Odor Control, 1 L",Colgate,1 L,1.0,L,,7850,,7850,10690,785,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Odor-Control-1-L/00750954668022,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Plax Odor Control, 1 L
+Rebaja
+Agregar
+$7.850
+precio actual $7.850, Costaba $10.690
+$785/100ml
+$10.690
+Ahorra $2.840
+Colgate
+Enjuague Bucal Plax Odor Control, 1 L
+2
+4 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0070,00789102402884,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Total Clean Mint, 1 L",Colgate,1 L,1.0,L,,7890,,7890,10690,789,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Total-Clean-Mint-1-L/00789102402884,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Total Clean Mint, 1 L
+Rebaja
+$7.890
+precio actual $7.890, Costaba $10.690
+$789/100ml
+$10.690
+Colgate
+Enjuague Bucal Total Clean Mint, 1 L
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0071,00789601551617,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Flex 2x1 Suave, 1 Un",Aquafresh,1 Un,1.0,Un,,1990,,1990,2750,1990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Flex-2x1-Suave-1-Un/00789601551617,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Flex 2x1 Suave, 1 Un
+Rebaja
+$1.990
+precio actual $1.990, Costaba $2.750
+$1.990/EA
+$2.750
+Aquafresh
+Cepillo de Dientes Flex 2x1 Suave, 1 Un
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0072,00789601559111,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Limpieza Profunda Suave, 1 Un",Sensodyne,1 Un,1.0,Un,,2000,,2000,2490,2000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Limpieza-Profunda-Suave-1-Un/00789601559111,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Cepillo de Dientes Limpieza Profunda Suave, 1 Un
+Rebaja
+$2.000
+precio actual $2.000, Costaba $2.490
+$2.000/EA
+$2.490
+Sensodyne
+Cepillo de Dientes Limpieza Profunda Suave, 1 Un
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0073,00789102403081,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Sensitive Pro-Alivio, 250 mL",Colgate,250 mL,250.0,mL,,3090,,3090,5990,1236,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:09:54.343Z,https://www.lider.cl/ip/Enjuague-Bucal-Sensitive-Pro-Alivio-250-mL/00789102403081,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,25,"Enjuague Bucal Sensitive Pro-Alivio, 250 mL
+Rebaja
+$3.090
+precio actual $3.090, Costaba $5.990
+$1.236/100ml
+$5.990
+Colgate
+Enjuague Bucal Sensitive Pro-Alivio, 250 mL
+4
+3 de 5 estrellas. 4 reseñas
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0074,00789101097432,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 250 mL",Listerine,250 mL,250.0,mL,,4000,,4000,5450,1600,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-Zero-Alcohol-Menta-Suave-250-mL/00789101097432,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 250 mL
+Rebaja
+Agregar
+$4.000
+precio actual $4.000, Costaba $5.450
+$1.600/100ml
+$5.450
+Ahorra $1.450
+Listerine
+Enjuague Bucal Cool Mint Zero Alcohol Menta Suave, 250 mL
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0075,00750043526140,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B Frescura Duradera, 66 mL",Oral-B,66 mL,66.0,mL,,3000,,,,1000,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-Frescura-Duradera-66-mL/00750043526140,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental Oral-B Frescura Duradera, 66 mL
+Agregar
+$3.000
+precio actual $3.000
+$1.000/EA
+Oral-B
+Pasta Dental Oral-B Frescura Duradera, 66 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0076,00750954600034,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 100 mL",Colgate,100 mL,100.0,mL,,1000,,1000,1190,758,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Triple-Acci-n-Menta-Original-100-mL/00750954600034,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 100 mL
+Rebaja
+Agregar
+$1.000
+precio actual $1.000, Costaba $1.190
+$758/100gr
+$1.190
+Ahorra $190
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Triple Acción Menta Original, 100 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0077,00750954669038,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Encias, 110 g",Colgate,110 g,110.0,g,,4990,,4990,7390,4536,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Crema-dental-con-fl-or-Pasta-Dental-Colgate-Sensitive-Pro-Alivio-Inmed-ato-Encias-110-g/00750954669038,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Encias, 110 g
+Rebaja
+Agregar
+$4.990
+precio actual $4.990, Costaba $7.390
+$4.536/100gr
+$7.390
+Ahorra $2.400
+Colgate
+Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Inmedíato Encias, 110 g
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0078,00750954666774,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Therapy Suave, 1 Un",Colgate,1 Un,1.0,Un,,5950,,5950,7690,5950,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Therapy-Suave-1-Un/00750954666774,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Therapy Suave, 1 Un
+Rebaja
+Agregar
+$5.950
+precio actual $5.950, Costaba $7.690
+$5.950/EA
+$7.690
+Ahorra $1.740
+Colgate
+Cepillo de Dientes Therapy Suave, 1 Un
+5
+5 de 5 estrellas. 5 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0079,00789102413264,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Original, 110 g",Colgate,110 g,110.0,g,,4990,,4990,7390,4536,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Crema-dental-con-fl-or-Pasta-Dental-Colgate-Sensitive-Pro-Alivio-Original-110-g/00789102413264,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Original, 110 g
+Rebaja
+Agregar
+$4.990
+precio actual $4.990, Costaba $7.390
+$4.536/100gr
+$7.390
+Ahorra $2.400
+Colgate
+Crema dental con flúor Pasta Dental Colgate Sensitive Pro-Alivio Original, 110 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0080,00770203197649,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Anticaries Zero Alcohol, 500 mL",Listerine,500 mL,500.0,mL,,10490,,,,2098,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Anticaries-Zero-Alcohol-500-mL/00770203197649,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Anticaries Zero Alcohol, 500 mL
+Agregar
+$10.490
+precio actual $10.490
+$2.098/100ml
+Listerine
+Enjuague Bucal Anticaries Zero Alcohol, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0081,00780462385342,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Cool Mint Zero Alcohol, 750 mL",Listerine,750 mL,750.0,mL,,9990,,,,1332,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-Zero-Alcohol-750-mL/00780462385342,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Cool Mint Zero Alcohol, 750 mL
+Agregar
+$9.990
+precio actual $9.990
+$1.332/100ml
+Listerine
+Enjuague Bucal Cool Mint Zero Alcohol, 750 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0082,00421020133477,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Eléctrico Infantil Marvel Cars, 1 Un",Oral-B,1 Un,1.0,Un,,20590,,,,20590,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-El-ctrico-Infantil-Marvel-Cars-1-Un/00421020133477,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Eléctrico Infantil Marvel Cars, 1 Un
+Agregar
+$20.590
+precio actual $20.590
+$20.590/EA
+Oral-B
+Cepillo de Dientes Eléctrico Infantil Marvel Cars, 1 Un
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0083,00750954665351,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Total Antisarro con Flúor, 150 mL",Colgate,150 mL,150.0,mL,,5990,,,,3056,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Total-Antisarro-con-Fl-or-150-mL/00750954665351,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Crema dental anticaries con flúor Pasta Dental Colgate Total Antisarro con Flúor, 150 mL
+Agregar
+$5.990
+precio actual $5.990
+$3.056/100gr
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Total Antisarro con Flúor, 150 mL
+11
+4 de 5 estrellas. 11 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0084,00789102431619,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Medio 360°, 1 Un",Colgate,1 Un,1.0,Un,,5890,,,,5890,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Medio-360-1-Un/00789102431619,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Medio 360°, 1 Un
+Agregar
+$5.890
+precio actual $5.890
+$5.890/EA
+Colgate
+Cepillo de Dientes Medio 360°, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0085,00780500031135,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Pepsodent Protección Anti-Caries, 3x130gr, 3 Un",Pepsodent,130gr,130.0,gr,,5690,,,,1581,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-Pepsodent-Protecci-n-Anti-Caries-3x130gr-3-Un/00780500031135,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental Pepsodent Protección Anti-Caries, 3x130gr, 3 Un
+Agregar
+$5.690
+precio actual $5.690
+$1.581/100gr
+Pepsodent
+Pasta Dental Pepsodent Protección Anti-Caries, 3x130gr, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0086,00789102402799,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Colgate Total Antisarro, 500 mL",Colgate,500 mL,500.0,mL,,10290,,,,2058,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Colgate-Total-Antisarro-500-mL/00789102402799,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Colgate Total Antisarro, 500 mL
+Agregar
+$10.290
+precio actual $10.290
+$2.058/100ml
+Colgate
+Enjuague Bucal Colgate Total Antisarro, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0087,00789102418312,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Hilo Dental Colgate, 50 M 2 Un",Colgate,2 Un,2.0,Un,,5990,,,,60,MR,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Hilo-Dental-Colgate-50-M-2-Un/00789102418312,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Hilo Dental Colgate, 50 M 2 Un
+Agregar
+$5.990
+precio actual $5.990
+$60/MR
+Colgate
+Hilo Dental Colgate, 50 M 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0088,00770201063140,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo De Dientes Twister Medio, 1 Un",Colgate,1 Un,1.0,Un,,3990,,,,3990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-De-Dientes-Twister-Medio-1-Un/00770201063140,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo De Dientes Twister Medio, 1 Un
+Agregar
+$3.990
+precio actual $3.990
+$3.990/EA
+Colgate
+Cepillo De Dientes Twister Medio, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0089,00780466342021,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Aplicador de Hilo Dental Ecológico, 50 Un",Biobrush,50 Un,50.0,Un,,4490,,,,90,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Aplicador-de-Hilo-Dental-Ecol-gico-50-Un/00780466342021,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Aplicador de Hilo Dental Ecológico, 50 Un
+Agregar
+$4.490
+precio actual $4.490
+$90/EA
+Biobrush
+Aplicador de Hilo Dental Ecológico, 50 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0090,00750954666699,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Colgate Total Encías Saludables, 500 mL",Colgate,500 mL,500.0,mL,,10290,,,,2058,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Colgate-Total-Enc-as-Saludables-500-mL/00750954666699,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Colgate Total Encías Saludables, 500 mL
+Agregar
+$10.290
+precio actual $10.290
+$2.058/100ml
+Colgate
+Enjuague Bucal Colgate Total Encías Saludables, 500 mL
+5
+4 de 5 estrellas. 5 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0091,00779464017242,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Sensitive Care Pack, 1 Un",Sensodyne,1 Un,1.0,Un,Pack,6290,,,,3145,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Sensitive-Care-Pack-1-Un/00779464017242,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Sensitive Care Pack, 1 Un
+Agregar
+$6.290
+precio actual $6.290
+$3.145/un
+Sensodyne
+Cepillo de Dientes Sensitive Care Pack, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0092,00770203128835,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Control Sarro Zero Alcohol, 500 mL",Listerine,500 mL,500.0,mL,,10490,,,,2098,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Control-Sarro-Zero-Alcohol-500-mL/00770203128835,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Control Sarro Zero Alcohol, 500 mL
+Agregar
+$10.490
+precio actual $10.490
+$2.098/100ml
+Listerine
+Enjuague Bucal Control Sarro Zero Alcohol, 500 mL
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0093,00780491551526,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Paw Patrol, 90 g",Gelatti,90 g,90.0,g,,1990,,,,2211,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-Paw-Patrol-90-g/00780491551526,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental Paw Patrol, 90 g
+Agregar
+$1.990
+precio actual $1.990
+$2.211/100gr
+Gelatti
+Pasta Dental Paw Patrol, 90 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0094,00789102418318,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Hilo Dental Colgate Total, 25 m",Colgate,,,,,7790,,,,312,MR,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Hilo-Dental-Colgate-Total-25-m/00789102418318,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Hilo Dental Colgate Total, 25 m
+Agregar
+$7.790
+precio actual $7.790
+$312/MR
+Colgate
+Hilo Dental Colgate Total, 25 m
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0095,00750043515318,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B Anticaries con Flúor, 95 mL",Oral-B,95 mL,95.0,mL,,3490,,,,2908,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-Anticaries-con-Fl-or-95-mL/00750043515318,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental Oral-B Anticaries con Flúor, 95 mL
+Agregar
+$3.490
+precio actual $3.490
+$2.908/100gr
+Oral-B
+Pasta Dental Oral-B Anticaries con Flúor, 95 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0096,00750954667953,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Colgate Plax Odor Control, 500 mL",Colgate,500 mL,500.0,mL,,9390,,,,1878,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Colgate-Plax-Odor-Control-500-mL/00750954667953,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Colgate Plax Odor Control, 500 mL
+Agregar
+$9.390
+precio actual $9.390
+$1.878/100ml
+Colgate
+Enjuague Bucal Colgate Plax Odor Control, 500 mL
+2
+4 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0097,00789102402801,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Total Clean Mint, 500 mL",Colgate,500 mL,500.0,mL,,10290,,,,2058,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Total-Clean-Mint-500-mL/00789102402801,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Total Clean Mint, 500 mL
+Agregar
+$10.290
+precio actual $10.290
+$2.058/100ml
+Colgate
+Enjuague Bucal Total Clean Mint, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0098,00780466342030,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo Dental Biobrush Bambu Pro Spiral Suave, 3 Un",Biobrush,3 Un,3.0,Un,,7390,,,,2463,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-Dental-Biobrush-Bambu-Pro-Spiral-Suave-3-Un/00780466342030,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo Dental Biobrush Bambu Pro Spiral Suave, 3 Un
+Agregar
+$7.390
+precio actual $7.390
+$2.463/EA
+Biobrush
+Cepillo Dental Biobrush Bambu Pro Spiral Suave, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0099,00789101003890,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Hilo Dental Expansion Plus Menta, 50 M",REACH,,,,,3490,,3490,4690,6980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Hilo-Dental-Expansion-Plus-Menta-50-M/00789101003890,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Hilo Dental Expansion Plus Menta, 50 M
+Rebaja
+Agregar
+$3.490
+precio actual $3.490, Costaba $4.690
+$6.980/100gr
+$4.690
+Ahorra $1.200
+REACH
+Hilo Dental Expansion Plus Menta, 50 M
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0100,00421020122041,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cabezal Cepillo de Dientes Eléctrico Sensi Ultrafino, 1 Un",Oral-B,1 Un,1.0,Un,,11890,,,,5945,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cabezal-Cepillo-de-Dientes-El-ctrico-Sensi-Ultrafino-1-Un/00421020122041,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cabezal Cepillo de Dientes Eléctrico Sensi Ultrafino, 1 Un
+Comprada 1 vez
+Agregar
+$11.890
+precio actual $11.890
+$5.945/EA
+Oral-B
+Cabezal Cepillo de Dientes Eléctrico Sensi Ultrafino, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0101,00750954607439,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Colgate Slim Soft Cerdas Suaves, 3 Un",Colgate,3 Un,3.0,Un,,8390,,,,2797,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Colgate-Slim-Soft-Cerdas-Suaves-3-Un/00750954607439,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Colgate Slim Soft Cerdas Suaves, 3 Un
+Agregar
+$8.390
+precio actual $8.390
+$2.797/EA
+Colgate
+Cepillo de Dientes Colgate Slim Soft Cerdas Suaves, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0102,00780466342023,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Ecológico Menta Suave Con Flúor, 500 mL",Biobrush,500 mL,500.0,mL,,5890,,,,1178,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Ecol-gico-Menta-Suave-Con-Fl-or-500-mL/00780466342023,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Ecológico Menta Suave Con Flúor, 500 mL
+Agregar
+$5.890
+precio actual $5.890
+$1.178/100ml
+Biobrush
+Enjuague Bucal Ecológico Menta Suave Con Flúor, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0103,00750100671993,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de Dientes Clean Complete Limpieza Profunda, 2 Un",Oral-B,2 Un,2.0,Un,,2450,,,,2450,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Clean-Complete-Limpieza-Profunda-2-Un/00750100671993,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Clean Complete Limpieza Profunda, 2 Un
+Agregar
+$2.450
+precio actual $2.450
+$2.450/EA
+Oral-B
+Cepillo de Dientes Clean Complete Limpieza Profunda, 2 Un
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0104,00750100745712,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo Dental Cerdas Duras PRO Doble Acción 6m 2 Un, 1 Un",Duralon,2 Un,2.0,Un,,2290,,,,1145,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-Dental-Cerdas-Duras-PRO-Doble-Acci-n-6m-2-Un-1-Un/00750100745712,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo Dental Cerdas Duras PRO Doble Acción 6m 2 Un, 1 Un
+Agregar
+$2.290
+precio actual $2.290
+$1.145/EA
+Duralon
+Cepillo Dental Cerdas Duras PRO Doble Acción 6m 2 Un, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0105,00780491551741,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental con Cepillo de Dientes Niño, 1 Un",Gelatti,1 Un,1.0,Un,,3590,,,,3590,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-con-Cepillo-de-Dientes-Ni-o-1-Un/00780491551741,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental con Cepillo de Dientes Niño, 1 Un
+Agregar
+$3.590
+precio actual $3.590
+$3.590/un
+Gelatti
+Pasta Dental con Cepillo de Dientes Niño, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0106,00750043518037,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental Oral-B 100% de tu Boca Protegida, 1 Un",Oral-B,1 Un,1.0,Un,,6590,,,,6590,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-Oral-B-100-de-tu-Boca-Protegida-1-Un/00750043518037,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental Oral-B 100% de tu Boca Protegida, 1 Un
+Agregar
+$6.590
+precio actual $6.590
+$6.590/EA
+Oral-B
+Pasta Dental Oral-B 100% de tu Boca Protegida, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0107,00750954606546,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo de dientes Suave 360° black, 1 Un",Colgate,1 Un,1.0,Un,,5890,,,,5890,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-dientes-Suave-360-black-1-Un/00750954606546,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de dientes Suave 360° black, 1 Un
+Agregar
+$5.890
+precio actual $5.890
+$5.890/EA
+Colgate
+Cepillo de dientes Suave 360° black, 1 Un
+3
+2 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0108,00780466342001,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Cepillo Dental Bio Suave Morado, 1 Un",Biobrush,1 Un,1.0,Un,,3990,,,,3990,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-Dental-Bio-Suave-Morado-1-Un/00780466342001,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo Dental Bio Suave Morado, 1 Un
+Agregar
+$3.990
+precio actual $3.990
+$3.990/un
+Biobrush
+Cepillo Dental Bio Suave Morado, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True
+C007R16-P0109,00770203545897,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Enjuague Bucal Control Sarro Menta Suave, 1 L",Listerine,1 L,1.0,L,,12490,,,,1249,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Control-Sarro-Menta-Suave-1-L/00770203545897,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Control Sarro Menta Suave, 1 L
+Agregar
+$12.490
+precio actual $12.490
+$1.249/100ml
+Listerine
+Enjuague Bucal Control Sarro Menta Suave, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0110,00789102413442,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Crema dental anticaries con flúor Pasta Dental Colgate Sensitive Whitening 100, 100 g",Colgate,100 g,100.0,g,,2990,,2990,5790,2903,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Crema-dental-anticaries-con-fl-or-Pasta-Dental-Colgate-Sensitive-Whitening-100-100-g/00789102413442,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Crema dental anticaries con flúor Pasta Dental Colgate Sensitive Whitening 100, 100 g
+Rebaja
+$2.990
+precio actual $2.990, Costaba $5.790
+$2.903/100gr
+$5.790
+Colgate
+Crema dental anticaries con flúor Pasta Dental Colgate Sensitive Whitening 100, 100 g
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0111,00780500032296,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,Cepillo de Dientes Acción Antiplaca 4Un,Pepsodent,4Un,4.0,Un,,3690,,,,7096,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Cepillo-de-Dientes-Acci-n-Antiplaca-4Un/00780500032296,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Cepillo de Dientes Acción Antiplaca 4Un
+$3.690
+precio actual $3.690
+$7.096/100gr
+Pepsodent
+Cepillo de Dientes Acción Antiplaca 4Un
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0112,00750954666897,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,"Pasta Dental ColgateTotal Encías Saludables, con Flúor, 100 mL 2 Un",Colgate,100 mL,100.0,mL,,7390,,,,3695,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Pasta-Dental-ColgateTotal-Enc-as-Saludables-con-Fl-or-100-mL-2-Un/00750954666897,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Pasta Dental ColgateTotal Encías Saludables, con Flúor, 100 mL 2 Un
+$7.390
+precio actual $7.390
+$3.695/100ml
+Colgate
+Pasta Dental ColgateTotal Encías Saludables, con Flúor, 100 mL 2 Un
+4
+5 de 5 estrellas. 4 reseñas
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False
+C007R16-P0113,00770203128848,,,Lider,Lider,filtro_UI_Eliminar_filtro_Lider,Higiene y cuidado personal,Cuidado bucal,,grupo_no_subcategoria,Enjuague Bucal Control Sarro Zero Alcohol Menta Suave,Listerine,,,,,11990,,,,1199,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-28T19:10:00.099Z,https://www.lider.cl/ip/Enjuague-Bucal-Control-Sarro-Zero-Alcohol-Menta-Suave/00770203128848,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=3&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049,lecturas_tarjetas.json,30,"Enjuague Bucal Control Sarro Zero Alcohol Menta Suave
+$11.990
+precio actual $11.990
+$1.199/100ml
+Listerine
+Enjuague Bucal Control Sarro Zero Alcohol Menta Suave
+Agotado",provisional_cambio_catalogo,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False

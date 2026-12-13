@@ -1,0 +1,15 @@
+{
+  "controles": {
+    "catalogo_sin_codigos_duplicados": true,
+    "apariciones_coinciden": true,
+    "precios_positivos_o_nulos": true,
+    "sin_precios_asignados_al_indice": true,
+    "sin_lecturas_en_cuarentena": true,
+    "pendientes_previos_conservados": true,
+    "antecedentes_historicos_intactos": true,
+    "rutas_cobertura": true
+  },
+  "todos_correctos": true,
+  "archivos_historicos_verificados": 11,
+  "pendientes_previos_verificados": 6
+}

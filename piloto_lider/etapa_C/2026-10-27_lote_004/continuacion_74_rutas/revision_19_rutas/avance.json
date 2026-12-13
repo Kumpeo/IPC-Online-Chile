@@ -1,0 +1,427 @@
+[
+  {
+    "indice": 0,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Postres Refrigerados",
+      "subcategoria": "Flan",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/flan/45669105_15349134_31961073",
+      "total_anunciado_ultima_lectura": 18,
+      "codigos_organicos_observados": 17,
+      "codigos_incluyendo_patrocinados": 18,
+      "codigos_organicos_con_precio": 17,
+      "paginas_visitadas": 1,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Dulces mermeladas y manjar",
+      "subcategoria": "Mermeladas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/mermeladas/45669105_21333127_73460512",
+      "total_anunciado_ultima_lectura": 92,
+      "codigos_organicos_observados": 42,
+      "codigos_incluyendo_patrocinados": 42,
+      "codigos_organicos_con_precio": 42,
+      "paginas_visitadas": 3,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 3
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Quesos",
+      "subcategoria": "Chanco y Mantecoso",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/chanco-y-mantecoso/45669105_72564080_89974098",
+      "total_anunciado_ultima_lectura": 47,
+      "codigos_organicos_observados": 26,
+      "codigos_incluyendo_patrocinados": 26,
+      "codigos_organicos_con_precio": 26,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Quesos",
+      "subcategoria": "Especialidades y Tablas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/especialidades-y-tablas/45669105_72564080_76845273",
+      "total_anunciado_ultima_lectura": 71,
+      "codigos_organicos_observados": 28,
+      "codigos_incluyendo_patrocinados": 28,
+      "codigos_organicos_con_precio": 28,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Mantequillas y Margarinas",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/45669105_15064481",
+      "total_anunciado_ultima_lectura": 83,
+      "codigos_organicos_observados": 35,
+      "codigos_incluyendo_patrocinados": 35,
+      "codigos_organicos_con_precio": 35,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 5,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Huevos",
+      "subcategoria": "Huevos de campo y gallina libre",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-de-campo-y-gallina-libre/45669105_43398659_48802880",
+      "total_anunciado_ultima_lectura": 12,
+      "codigos_organicos_observados": 10,
+      "codigos_incluyendo_patrocinados": 12,
+      "codigos_organicos_con_precio": 10,
+      "paginas_visitadas": 1,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 6,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Huevos",
+      "subcategoria": "Huevos tradicionales",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-tradicionales/45669105_43398659_42673615",
+      "total_anunciado_ultima_lectura": 36,
+      "codigos_organicos_observados": 23,
+      "codigos_incluyendo_patrocinados": 23,
+      "codigos_organicos_con_precio": 23,
+      "paginas_visitadas": 1,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 7,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Huevos",
+      "subcategoria": "Otros",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/otros/45669105_43398659_63187578",
+      "total_anunciado_ultima_lectura": null,
+      "codigos_organicos_observados": 0,
+      "codigos_incluyendo_patrocinados": 0,
+      "codigos_organicos_con_precio": 0,
+      "paginas_visitadas": 1,
+      "estado": "sin_resultados_verificables"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 8,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Huevos",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/45669105_43398659",
+      "total_anunciado_ultima_lectura": 50,
+      "codigos_organicos_observados": 20,
+      "codigos_incluyendo_patrocinados": 23,
+      "codigos_organicos_con_precio": 20,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 9,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Panadería Envasada",
+      "subcategoria": "Pan de Molde Integral",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-de-molde-integral/73535247_22477361_84415371",
+      "total_anunciado_ultima_lectura": 53,
+      "codigos_organicos_observados": 27,
+      "codigos_incluyendo_patrocinados": 27,
+      "codigos_organicos_con_precio": 27,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 10,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Panadería Envasada",
+      "subcategoria": "Pan Funcional y Sin Gluten",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-funcional-y-sin-gluten/73535247_22477361_62947705",
+      "total_anunciado_ultima_lectura": 61,
+      "codigos_organicos_observados": 45,
+      "codigos_incluyendo_patrocinados": 45,
+      "codigos_organicos_con_precio": 45,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 11,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Panadería Granel",
+      "subcategoria": "Pan de Campo y Alemán",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-de-campo-y-aleman/73535247_87066079_55828653",
+      "total_anunciado_ultima_lectura": null,
+      "codigos_organicos_observados": 0,
+      "codigos_incluyendo_patrocinados": 0,
+      "codigos_organicos_con_precio": 0,
+      "paginas_visitadas": 1,
+      "estado": "sin_resultados_verificables"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 12,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Panadería Granel",
+      "subcategoria": "Pan Pita",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-pita/73535247_87066079_18746396",
+      "total_anunciado_ultima_lectura": null,
+      "codigos_organicos_observados": 0,
+      "codigos_incluyendo_patrocinados": 0,
+      "codigos_organicos_con_precio": 0,
+      "paginas_visitadas": 1,
+      "estado": "sin_resultados_verificables"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 13,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Pastelería",
+      "subcategoria": "Tortas y Pasteles",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/tortas-y-pasteles/73535247_90671850_29178081",
+      "total_anunciado_ultima_lectura": 65,
+      "codigos_organicos_observados": 38,
+      "codigos_incluyendo_patrocinados": 38,
+      "codigos_organicos_con_precio": 38,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 14,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Pastelería",
+      "subcategoria": "Queques y Brazos de Reina",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/queques-y-brazos-de-reina/73535247_90671850_30058345",
+      "total_anunciado_ultima_lectura": 39,
+      "codigos_organicos_observados": 23,
+      "codigos_incluyendo_patrocinados": 23,
+      "codigos_organicos_con_precio": 23,
+      "paginas_visitadas": 1,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 15,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Pastelería",
+      "subcategoria": "Masas Dulces y Hojaldrados",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/masas-dulces-y-hojaldrados/73535247_90671850_34676385",
+      "total_anunciado_ultima_lectura": 18,
+      "codigos_organicos_observados": 12,
+      "codigos_incluyendo_patrocinados": 12,
+      "codigos_organicos_con_precio": 12,
+      "paginas_visitadas": 1,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 16,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Repostería",
+      "subcategoria": "Mezclas y Premezclas",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/mezclas-y-premezclas/73535247_58054857_73821449",
+      "total_anunciado_ultima_lectura": 46,
+      "codigos_organicos_observados": 22,
+      "codigos_incluyendo_patrocinados": 26,
+      "codigos_organicos_con_precio": 22,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 17,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Repostería",
+      "subcategoria": "Azúcar",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/azucar/73535247_58054857_71112270",
+      "total_anunciado_ultima_lectura": null,
+      "codigos_organicos_observados": 0,
+      "codigos_incluyendo_patrocinados": 0,
+      "codigos_organicos_con_precio": 0,
+      "paginas_visitadas": 1,
+      "estado": "sin_resultados_verificables"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 18,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Repostería",
+      "subcategoria": "Endulzantes",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/endulzantes/73535247_58054857_28368901",
+      "total_anunciado_ultima_lectura": 58,
+      "codigos_organicos_observados": 37,
+      "codigos_incluyendo_patrocinados": 41,
+      "codigos_organicos_con_precio": 37,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Dulces mermeladas y manjar",
+      "subcategoria": "Mermeladas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/mermeladas/45669105_21333127_73460512",
+      "total_anunciado_ultima_lectura": 92,
+      "codigos_organicos_observados": 42,
+      "codigos_incluyendo_patrocinados": 42,
+      "codigos_organicos_con_precio": 42,
+      "paginas_visitadas": 3,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 3
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Quesos",
+      "subcategoria": "Chanco y Mantecoso",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/chanco-y-mantecoso/45669105_72564080_89974098",
+      "total_anunciado_ultima_lectura": 47,
+      "codigos_organicos_observados": 26,
+      "codigos_incluyendo_patrocinados": 26,
+      "codigos_organicos_con_precio": 26,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Quesos",
+      "subcategoria": "Especialidades y Tablas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/especialidades-y-tablas/45669105_72564080_76845273",
+      "total_anunciado_ultima_lectura": 71,
+      "codigos_organicos_observados": 28,
+      "codigos_incluyendo_patrocinados": 28,
+      "codigos_organicos_con_precio": 28,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Mantequillas y Margarinas",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/45669105_15064481",
+      "total_anunciado_ultima_lectura": 83,
+      "codigos_organicos_observados": 35,
+      "codigos_incluyendo_patrocinados": 35,
+      "codigos_organicos_con_precio": 35,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 8,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Huevos",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/45669105_43398659",
+      "total_anunciado_ultima_lectura": 50,
+      "codigos_organicos_observados": 20,
+      "codigos_incluyendo_patrocinados": 23,
+      "codigos_organicos_con_precio": 20,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 16,
+    "ruta": {
+      "categoria": "Panadería y Pastelería",
+      "grupo": "Repostería",
+      "subcategoria": "Mezclas y Premezclas",
+      "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/mezclas-y-premezclas/73535247_58054857_73821449",
+      "total_anunciado_ultima_lectura": 46,
+      "codigos_organicos_observados": 22,
+      "codigos_incluyendo_patrocinados": 26,
+      "codigos_organicos_con_precio": 22,
+      "paginas_visitadas": 2,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  }
+]

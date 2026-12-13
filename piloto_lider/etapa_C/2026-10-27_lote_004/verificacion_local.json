@@ -1,0 +1,8 @@
+{
+  "catalogo_sin_duplicados": true,
+  "historicos_intactos": true,
+  "pendientes_anteriores_fuera_del_lote_intactos": true,
+  "sin_precio_indice": true,
+  "precios_positivos_o_nulos": true,
+  "sin_datos_privados_en_control": true
+}

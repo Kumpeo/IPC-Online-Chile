@@ -1,0 +1,25 @@
+{
+  "antecedentes_11": {
+    "piloto_lider\\datos\\arroz_la_reina_despacho_2026-10-20.csv": true,
+    "piloto_lider\\datos\\bloqueo_validacion_2026-10-20.png": true,
+    "piloto_lider\\datos\\contexto_2026-10-20.json": true,
+    "piloto_lider\\datos\\evidencia_publica_2026-10-20.png": true,
+    "piloto_lider\\datos\\tarjetas_2026-10-20.json": true,
+    "piloto_lider\\datos\\validacion_fichas_2026-10-20.json": true,
+    "piloto_lider\\datos\\validacion_sku_gtin_ofertas_2026-10-20.csv": true,
+    "piloto_lider\\homologacion\\catalogo_aprobado_v1_0.json": true,
+    "piloto_lider\\homologacion\\PROTOCOLO_ACEPTACION_v1_0.md": true,
+    "piloto_lider\\homologacion\\matriz_homologacion_v1_0.csv": true,
+    "piloto_lider\\homologacion\\plan_operativo_v0_1.json": true
+  },
+  "baseline_intacto": true,
+  "matriz_16_indices_unicos": true,
+  "derivadas_no_directas": true,
+  "uniones_sin_doble_conteo": true,
+  "sin_cierres": true,
+  "coberturas_recalculadas_coinciden_con_16_rutas_vigentes": true,
+  "tipos_organicos_incluidos": [
+    "listado_organico_grupo_taxonomia_nueva",
+    "listado_organico_taxonomia_nueva"
+  ]
+}

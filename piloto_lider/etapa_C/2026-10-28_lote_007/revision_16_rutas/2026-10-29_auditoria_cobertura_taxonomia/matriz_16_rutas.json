@@ -1,0 +1,559 @@
+[
+  {
+    "indice_ruta_antecedente": 0,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Pasta Dental",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/pasta-dental/72387472_88733049_71758797",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_65867441_3882884",
+        "etiqueta": "Pasta dental",
+        "codigos_directos": 125,
+        "total_anunciado_en_evidencia": 142,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 125,
+    "codigos_union_con_descendientes_propuesta": 125,
+    "codigos_antecedente_observados_en_pertenencias": 77,
+    "comunes_entre_antecedente_y_union_directa": 67,
+    "solo_antecedente": 10,
+    "solo_union_directa": 58,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 1,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Cepillo Dental",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/cepillo-dental/72387472_88733049_86524790",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_65867441_1746899",
+        "etiqueta": "Cepillo dental",
+        "codigos_directos": 112,
+        "total_anunciado_en_evidencia": 140,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 112,
+    "codigos_union_con_descendientes_propuesta": 112,
+    "codigos_antecedente_observados_en_pertenencias": 72,
+    "comunes_entre_antecedente_y_union_directa": 49,
+    "solo_antecedente": 23,
+    "solo_union_directa": 63,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 2,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Enjuague Bucal",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_65867441_4526384",
+        "etiqueta": "Enjuague bucal",
+        "codigos_directos": 53,
+        "total_anunciado_en_evidencia": 56,
+        "paginas_leidas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 53,
+    "codigos_union_con_descendientes_propuesta": 53,
+    "codigos_antecedente_observados_en_pertenencias": 34,
+    "comunes_entre_antecedente_y_union_directa": 27,
+    "solo_antecedente": 7,
+    "solo_union_directa": 26,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 4,
+    "grupo_antecedente": "Cuidado Bucal",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_65867441",
+        "etiqueta": "Cuidado bucal",
+        "codigos_directos": 271,
+        "total_anunciado_en_evidencia": 353,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 271,
+    "codigos_union_con_descendientes_propuesta": 326,
+    "codigos_antecedente_observados_en_pertenencias": 97,
+    "comunes_entre_antecedente_y_union_directa": 75,
+    "solo_antecedente": 22,
+    "solo_union_directa": 196,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 5,
+    "grupo_antecedente": "Desodorantes y cuidado corporal",
+    "subcategoria_antecedente": "Desodorantes",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_4754746",
+        "etiqueta": "Desodorantes",
+        "codigos_directos": 296,
+        "total_anunciado_en_evidencia": 367,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 296,
+    "codigos_union_con_descendientes_propuesta": 296,
+    "codigos_antecedente_observados_en_pertenencias": 205,
+    "comunes_entre_antecedente_y_union_directa": 137,
+    "solo_antecedente": 68,
+    "solo_union_directa": 159,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 7,
+    "grupo_antecedente": "Desodorantes y cuidado corporal",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/72387472_37200412",
+    "tipo_correspondencia": "redireccion_verificada_muchos_a_uno; no_equivalencia_universos",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_4754746",
+        "etiqueta": "Desodorantes",
+        "codigos_directos": 296,
+        "total_anunciado_en_evidencia": 367,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 296,
+    "codigos_union_con_descendientes_propuesta": 296,
+    "codigos_antecedente_observados_en_pertenencias": 242,
+    "comunes_entre_antecedente_y_union_directa": 146,
+    "solo_antecedente": 96,
+    "solo_union_directa": 150,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 8,
+    "grupo_antecedente": "Jabones",
+    "subcategoria_antecedente": "Jabón liquido",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabon-liquido/72387472_38253071_42509266",
+    "tipo_correspondencia": "desdoblamiento_corporal_y_manos_propuesto",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_49167692_3941378",
+        "etiqueta": "Jabon liquido corporal",
+        "codigos_directos": 69,
+        "total_anunciado_en_evidencia": 75,
+        "paginas_leidas": [
+          1,
+          2
+        ]
+      },
+      {
+        "ruta_id": "8527299_49167692_9425433",
+        "etiqueta": "Jabon liquido de mano",
+        "codigos_directos": 73,
+        "total_anunciado_en_evidencia": 88,
+        "paginas_leidas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 122,
+    "codigos_union_con_descendientes_propuesta": 122,
+    "codigos_antecedente_observados_en_pertenencias": 94,
+    "comunes_entre_antecedente_y_union_directa": 55,
+    "solo_antecedente": 39,
+    "solo_union_directa": 67,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 12,
+    "grupo_antecedente": "Jabones",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/72387472_38253071",
+    "tipo_correspondencia": "categoria_ampliada_a_accesorios; no_equivalencia_universos",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_49167692",
+        "etiqueta": "Jabones y accesorios baño",
+        "codigos_directos": 189,
+        "total_anunciado_en_evidencia": 233,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 189,
+    "codigos_union_con_descendientes_propuesta": 201,
+    "codigos_antecedente_observados_en_pertenencias": 167,
+    "comunes_entre_antecedente_y_union_directa": 111,
+    "solo_antecedente": 56,
+    "solo_union_directa": 78,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 14,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Protectores diarios",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_19561025_2706136",
+        "etiqueta": "Protectores diarios",
+        "codigos_directos": 153,
+        "total_anunciado_en_evidencia": 165,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 153,
+    "codigos_union_con_descendientes_propuesta": 153,
+    "codigos_antecedente_observados_en_pertenencias": 18,
+    "comunes_entre_antecedente_y_union_directa": 14,
+    "solo_antecedente": 4,
+    "solo_union_directa": 139,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 15,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Toallas higienicas y tampones",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/toallas-higienicas-y-tampones/72387472_69099803_69659719",
+    "tipo_correspondencia": "desdoblamiento_Toallas_y_Tampones_verificado_UI",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_19561025_1278038",
+        "etiqueta": "Toalla higiénicas",
+        "codigos_directos": 100,
+        "total_anunciado_en_evidencia": 113,
+        "paginas_leidas": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "ruta_id": "8527299_19561025_5286645",
+        "etiqueta": "Tampones",
+        "codigos_directos": 21,
+        "total_anunciado_en_evidencia": 21,
+        "paginas_leidas": [
+          1
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 120,
+    "codigos_union_con_descendientes_propuesta": 120,
+    "codigos_antecedente_observados_en_pertenencias": 56,
+    "comunes_entre_antecedente_y_union_directa": 52,
+    "solo_antecedente": 4,
+    "solo_union_directa": 68,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 18,
+    "grupo_antecedente": "Protección femenina",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_19561025",
+        "etiqueta": "Protección femenina",
+        "codigos_directos": 263,
+        "total_anunciado_en_evidencia": 311,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 263,
+    "codigos_union_con_descendientes_propuesta": 292,
+    "codigos_antecedente_observados_en_pertenencias": 76,
+    "comunes_entre_antecedente_y_union_directa": 63,
+    "solo_antecedente": 13,
+    "solo_union_directa": 200,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 19,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Vitaminas y suplementos",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/vitaminas-y-suplementos/72387472_67725176_42056040",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_87737502",
+        "etiqueta": "Vitaminas y suplementos",
+        "codigos_directos": 117,
+        "total_anunciado_en_evidencia": 128,
+        "paginas_leidas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 117,
+    "codigos_union_con_descendientes_propuesta": 117,
+    "codigos_antecedente_observados_en_pertenencias": 39,
+    "comunes_entre_antecedente_y_union_directa": 27,
+    "solo_antecedente": 12,
+    "solo_union_directa": 90,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 20,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Primeros auxilios",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/primeros-auxilios/72387472_67725176_09893877",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_2519590_3548870",
+        "etiqueta": "Primeros auxilios",
+        "codigos_directos": 73,
+        "total_anunciado_en_evidencia": 78,
+        "paginas_leidas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 73,
+    "codigos_union_con_descendientes_propuesta": 73,
+    "codigos_antecedente_observados_en_pertenencias": 26,
+    "comunes_entre_antecedente_y_union_directa": 22,
+    "solo_antecedente": 4,
+    "solo_union_directa": 51,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 22,
+    "grupo_antecedente": "Salud y suplementos",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/72387472_67725176",
+    "tipo_correspondencia": "separacion_Salud_y_Vitaminas_propuesta; requiere_validar_universo_antiguo",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_2519590",
+        "etiqueta": "Salud y bienestar",
+        "codigos_directos": 166,
+        "total_anunciado_en_evidencia": 187,
+        "paginas_leidas": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "ruta_id": "8527299_87737502",
+        "etiqueta": "Vitaminas y suplementos",
+        "codigos_directos": 117,
+        "total_anunciado_en_evidencia": 128,
+        "paginas_leidas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 283,
+    "codigos_union_con_descendientes_propuesta": 288,
+    "codigos_antecedente_observados_en_pertenencias": 104,
+    "comunes_entre_antecedente_y_union_directa": 73,
+    "solo_antecedente": 31,
+    "solo_union_directa": 210,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 23,
+    "grupo_antecedente": "Cuidado adulto mayor",
+    "subcategoria_antecedente": "Lentes de descanso",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/lentes-de-descanso/72387472_32027656_38373177",
+    "tipo_correspondencia": "sin_ruta_Lider_verificada; busqueda_solo_Marketplace",
+    "rutas_vigentes_consideradas": [],
+    "codigos_union_directa_sin_duplicar": 0,
+    "codigos_union_con_descendientes_propuesta": 0,
+    "codigos_antecedente_observados_en_pertenencias": 0,
+    "comunes_entre_antecedente_y_union_directa": 0,
+    "solo_antecedente": 0,
+    "solo_union_directa": 0,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  },
+  {
+    "indice_ruta_antecedente": 27,
+    "grupo_antecedente": "Cuidado adulto mayor",
+    "subcategoria_antecedente": "Revisar Todo",
+    "url_antecedente": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/72387472_32027656",
+    "tipo_correspondencia": "correspondencia_semantica_provisional",
+    "rutas_vigentes_consideradas": [
+      {
+        "ruta_id": "8527299_4512281",
+        "etiqueta": "Cuidado adulto mayor",
+        "codigos_directos": 119,
+        "total_anunciado_en_evidencia": 131,
+        "paginas_leidas": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "codigos_union_directa_sin_duplicar": 119,
+    "codigos_union_con_descendientes_propuesta": 119,
+    "codigos_antecedente_observados_en_pertenencias": 57,
+    "comunes_entre_antecedente_y_union_directa": 39,
+    "solo_antecedente": 18,
+    "solo_union_directa": 80,
+    "estado_exhaustividad": "no_acreditada",
+    "estado_homologacion_INE": "pendiente",
+    "cierre_automatico": false,
+    "ubicacion_referencia": "Peñalolén",
+    "modalidad_referencia": "despacho",
+    "incidencia_geografica": "UI La Reina previa, sin revalidacion geografica independiente"
+  }
+]

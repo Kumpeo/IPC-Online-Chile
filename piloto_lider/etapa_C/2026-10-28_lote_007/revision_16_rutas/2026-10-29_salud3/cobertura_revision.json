@@ -1,0 +1,221 @@
+[
+  {
+    "ruta_actual_id": "8527299_65867441",
+    "etiqueta": "Cuidado bucal",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 4,
+    "codigos_observados_acumulados": 271,
+    "totales_anunciados_observados": [
+      353
+    ],
+    "ultimo_total": 353,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "ruta_actual_id": "8527299_65867441_3882884",
+    "etiqueta": "Pasta dental",
+    "subcategoria": "Pasta dental",
+    "indice_ruta_antecedente": 0,
+    "codigos_observados_acumulados": 122,
+    "totales_anunciados_observados": [
+      145,
+      142
+    ],
+    "ultimo_total": 142,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "ruta_actual_id": "8527299_65867441_1746899",
+    "etiqueta": "Cepillo dental",
+    "subcategoria": "Cepillo dental",
+    "indice_ruta_antecedente": 1,
+    "codigos_observados_acumulados": 110,
+    "totales_anunciados_observados": [
+      140
+    ],
+    "ultimo_total": 140,
+    "estado": "parcial",
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "ruta_actual_id": "8527299_65867441_4526384",
+    "etiqueta": "Enjuague bucal",
+    "subcategoria": "Enjuague bucal",
+    "indice_ruta_antecedente": 2,
+    "codigos_observados_acumulados": 52,
+    "totales_anunciados_observados": [
+      56
+    ],
+    "ultimo_total": 56,
+    "estado": "parcial; correspondencia_taxonomica_pendiente",
+    "paginas_con_tarjetas": [
+      1,
+      2
+    ]
+  },
+  {
+    "ruta_actual_id": "8527299_4754746",
+    "etiqueta": "Desodorantes",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 5,
+    "codigos_observados_acumulados": 296,
+    "totales_anunciados_observados": [
+      367
+    ],
+    "ultimo_total": 367,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_49167692",
+    "etiqueta": "Jabones y accesorios baño",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 12,
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "totales_anunciados_observados": [
+      232,
+      233
+    ],
+    "codigos_observados_acumulados": 188,
+    "ultimo_total": 233,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_49167692_3941378",
+    "etiqueta": "Jabon liquido corporal",
+    "subcategoria": "Jabon liquido corporal",
+    "indice_ruta_antecedente": 8,
+    "paginas_con_tarjetas": [
+      1,
+      2
+    ],
+    "totales_anunciados_observados": [
+      75
+    ],
+    "codigos_observados_acumulados": 69,
+    "ultimo_total": 75,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_19561025",
+    "etiqueta": "Protección femenina",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 18,
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "totales_anunciados_observados": [
+      311
+    ],
+    "codigos_observados_acumulados": 263,
+    "ultimo_total": 311,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_87737502",
+    "etiqueta": "Vitaminas y suplementos",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 19,
+    "codigos_observados_acumulados": 117,
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3
+    ],
+    "totales_anunciados_observados": [
+      128
+    ],
+    "ultimo_total": 128,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "Acumulado no inventario simultaneo; mapeo taxonomia y exhaustividad pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_2519590",
+    "etiqueta": "Salud y bienestar",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 22,
+    "codigos_observados_acumulados": 166,
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "totales_anunciados_observados": [
+      187,
+      188
+    ],
+    "ultimo_total": 187,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes"
+  },
+  {
+    "ruta_actual_id": "8527299_4512281",
+    "etiqueta": "Cuidado adulto mayor",
+    "subcategoria": null,
+    "indice_ruta_antecedente": 27,
+    "codigos_observados_acumulados": 119,
+    "paginas_con_tarjetas": [
+      1,
+      2,
+      3
+    ],
+    "totales_anunciados_observados": [
+      130,
+      131
+    ],
+    "ultimo_total": 131,
+    "estado": "parcial_o_comparabilidad_pendiente",
+    "nota": "Acumulado entre sesiones no inventario simultaneo; exhaustividad y taxonomia pendientes"
+  }
+]

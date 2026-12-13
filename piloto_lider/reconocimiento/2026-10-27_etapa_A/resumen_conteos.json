@@ -1,0 +1,182 @@
+[
+  {
+    "categoria": "Despensa",
+    "grupos": 8,
+    "enlaces": 49,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Belleza",
+    "grupos": 7,
+    "enlaces": 34,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupos": 6,
+    "enlaces": 29,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupos": 4,
+    "enlaces": 19,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupos": 2,
+    "enlaces": 15,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupos": 16,
+    "enlaces": 111,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupos": 9,
+    "enlaces": 64,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "La Boti",
+    "grupos": 9,
+    "enlaces": 58,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Carnes y Pescados",
+    "grupos": 7,
+    "enlaces": 45,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Frutas y Verduras",
+    "grupos": 3,
+    "enlaces": 32,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupos": 6,
+    "enlaces": 36,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupos": 10,
+    "enlaces": 78,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupos": 4,
+    "enlaces": 43,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Congelados",
+    "grupos": 4,
+    "enlaces": 22,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupos": 6,
+    "enlaces": 40,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupos": 10,
+    "enlaces": 68,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupos": 6,
+    "enlaces": 41,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupos": 2,
+    "enlaces": 11,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupos": 6,
+    "enlaces": 30,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupos": 6,
+    "enlaces": 25,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Hogar",
+    "grupos": 7,
+    "enlaces": 48,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupos": 5,
+    "enlaces": 20,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupos": 2,
+    "enlaces": 9,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupos": 5,
+    "enlaces": 38,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupos": 6,
+    "enlaces": 22,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupos": 3,
+    "enlaces": 11,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupos": 1,
+    "enlaces": 10,
+    "estado": "submenu_visible"
+  },
+  {
+    "categoria": "Soy Pyme",
+    "grupos": 0,
+    "enlaces": 0,
+    "estado": "sin_submenu_obtenido_no_equivale_a_vacio"
+  },
+  {
+    "categoria": "Salud y Estilos De Vida",
+    "grupos": 0,
+    "enlaces": 0,
+    "estado": "sin_submenu_obtenido_no_equivale_a_vacio"
+  },
+  {
+    "categoria": "Campañas",
+    "grupos": 0,
+    "enlaces": 0,
+    "estado": "sin_submenu_obtenido_no_equivale_a_vacio"
+  }
+]

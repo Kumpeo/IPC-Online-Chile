@@ -1,0 +1,30 @@
+{
+  "timestamp_utc": "2026-10-30T16:47:35.595Z",
+  "referencia_comuna": "Peñalolén",
+  "comuna_visible": "La Reina",
+  "vendedor": "Lider",
+  "opciones": [
+    {
+      "id": "actual_color-azulbebé",
+      "seleccionado": "false",
+      "texto": "Azul bebé, $3.990, Agotado\n$3.990"
+    },
+    {
+      "id": "actual_color-lila",
+      "seleccionado": "true",
+      "texto": "Lila, $4.890\n$4.890\n$4.890/EA"
+    },
+    {
+      "id": "actual_color-naranjo",
+      "seleccionado": "false",
+      "texto": "Naranjo, $3.990, Agotado\n$3.990"
+    },
+    {
+      "id": "actual_color-rosa",
+      "seleccionado": "false",
+      "texto": "Rosa, $3.990, Agotado\n$3.990"
+    }
+  ],
+  "titulo": "Limpia Heridas",
+  "url": "https://www.lider.cl/ip/Limpia-Heridas/00780507000820?_rdr=1"
+}

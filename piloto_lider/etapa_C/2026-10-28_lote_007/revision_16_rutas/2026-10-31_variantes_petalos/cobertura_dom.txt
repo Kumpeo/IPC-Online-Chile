@@ -1,0 +1,104 @@
+- main:
+  - navigation "breadcrumb":
+    - list:
+      - link "Higiene y cuidado personal":
+        - /url: /content/higiene-y-cuidado-personal/8527299
+      - text: /
+      - link "Protección femenina":
+        - /url: /browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025
+  - separator
+  - region "Sección de ordenar y filtrar":
+    - button "Ordenar y filtrar (1) , filter applied":
+      - generic: 
+      - generic: Ordenar y filtrar (1)
+      - generic: 
+    - switch "En tienda":
+      - generic: 
+      - generic: En tienda
+    - button "Precio":
+      - generic: 
+      - generic: Precio
+      - generic: 
+    - button "Marca":
+      - generic: Marca
+      - generic: 
+    - button "Eliminar todo"
+  - separator
+  - heading "Protección femenina (266)" [level=1]: Protección femenina(266)
+  - link "Protectores Femeninos Nosotras Diarios Corto X 40 Un":
+    - /url: /ip/Protectores-Femeninos-Nosotras-Diarios-Corto-X-40-Un/00770202749554?filters=%5B%7B%22intent%22%3A%22retailer%22%2C%22values%22%3A%5B%22Walmart%22%5D%7D%5D&athbdg=L1300
+    - generic: Protectores Femeninos Nosotras Diarios Corto X 40 Un
+  - generic: 
+  - text: Rebaja
+  - img "Protectores Femeninos Nosotras Diarios Corto X 40 Un"
+  - button "Agregar al carro - Protectores Femeninos Nosotras Diarios Corto X 40 Un":
+    - generic "agregar": 
+    - generic: Agregar
+  - generic: $1.350
+  - generic: precio actual $1.350, Costaba $1.790
+  - generic: $34/EA
+  - generic: $1.790
+  - generic: Ahorra $440
+  - generic: Nosotras
+  - generic: Protectores Femeninos Nosotras Diarios Corto X 40 Un
+  - text: Pickup sin costo
+  - generic: hoy
+  - text: Envío, llega
+  - generic: hoy
+  - link "Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave 14 Un":
+    - /url: /ip/Toallas-Higi-nicas-Ladysoft-Nocturna-Ultradelgada-Tela-Suave-14-Un/00780650096279?filters=%5B%7B%22intent%22%3A%22retailer%22%2C%22values%22%3A%5B%22Walmart%22%5D%7D%5D
+    - generic: Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave 14 Un
+  - img "Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave 14 Un"
+  - button "Agregar al carro - Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave 14 Un":
+    - generic "agregar": 
+    - generic: Agregar
+  - generic: $2.150
+  - generic: precio actual $2.150
+  - generic: $134/EA
+  - generic: Ladysoft
+  - generic: Toallas Higiénicas Ladysoft Nocturna Ultradelgada Tela Suave 14 Un
+  - text: Pickup sin costo
+  - generic: hoy
+  - text: Envío, llega
+  - generic: hoy
+  - link "Toallas Higiénicas Ultradelgada Tela Suave 16 Un":
+    - /url: /ip/Toallas-Higi-nicas-Ultradelgada-Tela-Suave-16-Un/00779025009613?filters=%5B%7B%22intent%22%3A%22retailer%22%2C%22values%22%3A%5B%22Walmart%22%5D%7D%5D&athbdg=L1300
+    - generic: Toallas Higiénicas Ultradelgada Tela Suave 16 Un
+  - generic: 
+  - text: Rebaja
+  - img "Toallas Higiénicas Ultradelgada Tela Suave 16 Un"
+  - button "Agregar al carro - Toallas Higiénicas Ultradelgada Tela Suave 16 Un":
+    - generic "agregar": 
+    - generic: Agregar
+  - generic: $2.490
+  - generic: precio actual $2.490, Costaba $3.290
+  - generic: $156/EA
+  - generic: $3.290
+  - generic: Ahorra $800
+  - generic: Ladysoft
+  - generic: Toallas Higiénicas Ultradelgada Tela Suave 16 Un
+  - text: Pickup sin costo
+  - generic: hoy
+  - text: Envío, llega
+  - generic: hoy
+  - link "Tampón Súper Plus 8 Un":
+    - /url: /ip/Tamp-n-S-per-Plus-8-Un/00770202614719?filters=%5B%7B%22intent%22%3A%22retailer%22%2C%22values%22%3A%5B%22Walmart%22%5D%7D%5D&athbdg=L1300
+    - generic: Tampón Súper Plus 8 Un
+  - generic: 
+  - text: Rebaja
+  - img "Tampón Súper Plus 8 Un"
+  - button "Agregar al carro - Tampón Súper Plus 8 Un":
+    - generic "agregar": 
+    - generic: Agregar
+  - generic: $2.450
+  - generic: precio actual $2.450, Costaba $3.190
+  - generic: $306/EA
+  - generic: $3.190
+  - generic: Ahorra $740
+  - generic: Nosotras
+  - generic: Tampón Súper Plus 8 Un
+  - text: Pickup sin costo
+  - generic: hoy
+  - text: Envío, llega
+  - generic: hoy
+  - img "3 cuotas lider bci"

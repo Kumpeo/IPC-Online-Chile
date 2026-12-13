@@ -1,0 +1,20 @@
+{
+  "lote": "007",
+  "fecha_local": "2026-10-28",
+  "categoria": "Higiene y Cuidado Personal",
+  "rutas_revisadas": 28,
+  "estados": {
+    "parcial": 15,
+    "igual_total_anunciado": 12,
+    "sin_resultados_verificables": 1
+  },
+  "lecturas_DOM": 551,
+  "eventos_tarjeta": 2037,
+  "codigos_lote": 987,
+  "codigos_nuevos": 984,
+  "consolidado": 8595,
+  "cola_pendiente": 564,
+  "promociones_cantidad_eventos": 118,
+  "referencia": "Peñalolén / despacho",
+  "capturas_diarias_programadas": false
+}

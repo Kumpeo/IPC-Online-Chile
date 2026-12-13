@@ -1,0 +1,256 @@
+{
+  "version": "0.1-propuesta",
+  "fecha_preparacion_local": "2026-10-22",
+  "zona_horaria": "America/Santiago",
+  "estado": "pendiente_aprobacion",
+  "consulta_lider_realizada": false,
+  "capturas_ejecutadas": 0,
+  "automatizacion_creada": false,
+  "calendario_aprobado": false,
+  "ejecucion_autorizada": false,
+  "protocolo_referencia": "PROTOCOLO_ACEPTACION_v1_0.md",
+  "nucleo_ya_aprobado": true,
+  "productos_fuera_del_nucleo_incluidos": false,
+  "presupuesto_pruebas": {
+    "sesiones": 2,
+    "fichas_por_sesion_maximo": 6,
+    "observaciones_candidatas_maximas": 12,
+    "reintentos_red_automaticos": 0
+  },
+  "sesiones_propuestas": [
+    {
+      "id": "OP01",
+      "fecha": "2026-10-26",
+      "inicio": "10:00",
+      "fin": "10:45",
+      "estado": "propuesta_no_ejecutada"
+    },
+    {
+      "id": "OP02",
+      "fecha": "2026-10-28",
+      "inicio": "10:00",
+      "fin": "10:45",
+      "estado": "propuesta_no_ejecutada"
+    }
+  ],
+  "revision_local_propuesta": [
+    "2026-10-27",
+    "2026-10-29"
+  ],
+  "condicion_parada": "Control humano, bloqueo o restricción: detener, registrar faltantes; sin evadir ni usar otra vía",
+  "comprobacion_mas_vendidos": "pendiente; no bloquea núcleo actual, no pondera y no habilita ampliar consultas",
+  "productos": [
+    {
+      "id_piloto": "RP001",
+      "codigo_fuente": "00780261500655",
+      "item_historico": "286711",
+      "descripcion": "Arroz Grado 1 Grano Largo Bolsa., 1 Kg",
+      "marca": "Miraflores",
+      "contenido_g_historico": 1000,
+      "comprobacion_particular": "Universalidad de rebaja si continúa; anterior no equivale a normal",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    },
+    {
+      "id_piloto": "RP002",
+      "codigo_fuente": "00780142022013",
+      "item_historico": "275109",
+      "descripcion": "Arroz Grado 2 Grano Largo Bolsa, 1 kg",
+      "marca": "Tucapel",
+      "contenido_g_historico": 1000,
+      "comprobacion_particular": "Distinguir de RP010 por código y descripción; mismo grado no es identidad",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    },
+    {
+      "id_piloto": "RP003",
+      "codigo_fuente": "00780261500657",
+      "item_historico": "5097656",
+      "descripcion": "Arroz Grado 2 Largo Ancho Bolsa, 1 kg",
+      "marca": "Miraflores",
+      "contenido_g_historico": 1000,
+      "comprobacion_particular": "Conservar grado 2 y largo ancho; no sustituir por RP001",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    },
+    {
+      "id_piloto": "RP004",
+      "codigo_fuente": "00780261500656",
+      "item_historico": "242330",
+      "descripcion": "Arroz Grado 1 Grano Largo Pregraneado Bolsa, 1 Kg",
+      "marca": "Miraflores",
+      "contenido_g_historico": 1000,
+      "comprobacion_particular": "Conservar pregraneado; comprobar rebaja si continúa",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    },
+    {
+      "id_piloto": "RP008",
+      "codigo_fuente": "00780465140020",
+      "item_historico": "5079626",
+      "descripcion": "Arroz Grado 1 Grano Largo Bolsa, 800 g",
+      "marca": "La Romana",
+      "contenido_g_historico": 800,
+      "comprobacion_particular": "Confirmar 800 g; normalización auxiliar por contenido real",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    },
+    {
+      "id_piloto": "RP010",
+      "codigo_fuente": "00780142000224",
+      "item_historico": null,
+      "descripcion": "Arroz Tucapel Extra Fino Grado 2 Grano largo fino, 1 kg",
+      "marca": "Tucapel",
+      "contenido_g_historico": 1000,
+      "comprobacion_particular": "Item ausente no excluye; verificar identidad sin inventar SKU/GTIN",
+      "controles": {
+        "A_universo": "cumple_documental_catalogo_aprobado",
+        "B_identidad": "pendiente",
+        "C_localizacion": "pendiente_en_cada_nueva_sesion",
+        "D_disponibilidad_vendedor": "pendiente",
+        "E_precio_impuestos": "pendiente",
+        "F_condiciones_promocion": "pendiente",
+        "G_formato_calidad": "pendiente",
+        "H_trazabilidad": "pendiente",
+        "I_duplicados": "pendiente"
+      },
+      "aceptacion_operativa": "pendiente",
+      "apto_indice": false,
+      "resultados_nuevas_sesiones": []
+    }
+  ],
+  "seguimiento_noviembre_propuesto": {
+    "estado": "candidato_condicionado_no_autorizado",
+    "requiere_cierre_operativo": true,
+    "requiere_aprobacion_calendario": true,
+    "requiere_autorizacion_ejecucion_separada": true,
+    "hora_objetivo": "10:00",
+    "ventana_local": [
+      "10:00",
+      "10:30"
+    ],
+    "incluye_fines_de_semana": true,
+    "max_observaciones_previstas": 180,
+    "fechas": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ]
+  },
+  "horizonte_posterior_no_autorizado": {
+    "auditoria_noviembre": "2026-12-01",
+    "segundo_mes_candidato": [
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "observaciones_previstas_diciembre": 186,
+    "revision_potencial": "2027-01-04",
+    "no_autoriza_capturas_ni_calculo": true
+  },
+  "base_experimental_candidata": {
+    "mes": "2026-11",
+    "nivel_referencia": 100,
+    "condiciones": "Plan y calendario aprobados antes del inicio; núcleo aceptado; las 30 fechas cumplidas para los seis bajo protocolo estricto. Si falla, posponer base; sin imputar ni renormalizar."
+  },
+  "fuentes_locales": [
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\homologacion\\catalogo_aprobado_v1_0.json",
+      "sha256": "a3bde2a8e2346c3f3142dd79a861152343a5261e75d9f174d09b2adba75046a6"
+    },
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\homologacion\\PROTOCOLO_ACEPTACION_v1_0.md",
+      "sha256": "292408430e576eb2f707d45214e97f672c4ba87c486b672ee67e8686463fe860"
+    },
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\homologacion\\matriz_homologacion_v1_0.csv",
+      "sha256": "d753e3b09814c75e9db8620c9fcc64a9daea04769ecb521d5f6aaa6b60bf6dbc"
+    }
+  ]
+}

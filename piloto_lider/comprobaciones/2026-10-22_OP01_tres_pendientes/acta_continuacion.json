@@ -1,0 +1,45 @@
+{
+  "sesion": "OP01R2-2026-10-22",
+  "autorizacion": "Usuario confirmó ficha RP004 visible en navegador integrado, La Reina/despacho y autorizó solo RP004, RP008, RP010",
+  "productos_autorizados": [
+    "RP004",
+    "RP008",
+    "RP010"
+  ],
+  "productos_leidos_en_esta_continuacion": [
+    "RP004",
+    "RP008",
+    "RP010"
+  ],
+  "primeros_tres_reconsultados": false,
+  "RP004_recargado": false,
+  "navegaciones_nuevas": 2,
+  "ficha_abierta_reutilizada": "RP004",
+  "bloqueo_reaparecio": false,
+  "automatizacion_creada": false,
+  "mas_vendidos_verificado": false,
+  "resultado_lectura": "tres_pendientes_leidos; seis_del_dia_consolidados",
+  "cierre_operativo_aceptacion": false,
+  "precios_nuevos_leidos_en_esta_continuacion": 3,
+  "observaciones_aceptadas": 0,
+  "disponibilidad_ui_acreditada_total_dia": 4,
+  "disponibilidad_pendiente": [
+    "RP003",
+    "RP008"
+  ],
+  "pendientes_comunes": [
+    "universalidad de precios y rebajas",
+    "inclusion de impuestos",
+    "revision de calidad y cierre A-I; segunda comprobacion operativa independiente"
+  ],
+  "catalogo_y_evidencia_previa_sin_cambios": true,
+  "evidencia_visual": "Se intentó captura recortada de RP010; la herramienta no pudo capturar. No se utiliza ni se declara disponible una imagen nueva. Evidencia textual y timestamps conservados.",
+  "huellas_antecedentes": {
+    "piloto_lider\\comprobaciones\\2026-10-22_OP01_reanudacion\\observaciones_parciales.json": "e274921576e7e682b6b814b9983fae72ed2cf9f9cacc182bb5eb6d6b7cd1ae6d",
+    "piloto_lider\\homologacion\\catalogo_aprobado_v1_0.json": "a3bde2a8e2346c3f3142dd79a861152343a5261e75d9f174d09b2adba75046a6",
+    "piloto_lider\\homologacion\\PROTOCOLO_ACEPTACION_v1_0.md": "292408430e576eb2f707d45214e97f672c4ba87c486b672ee67e8686463fe860",
+    "piloto_lider\\datos\\tarjetas_2026-10-20.json": "2a08795eb34a5b23f9bb64ca07b02f9957407b9163b7b582d34e0ead7396f9ab",
+    "piloto_lider\\datos\\contexto_2026-10-20.json": "5cd64bd64f7f448d35c0050a209ac2c25225fdbfea137535d2677cc0a2cbc25c"
+  },
+  "hash_observaciones_nuevas": "2210e6015adf00692838d15d26ef658903c42561c2cecdfd3d762aa181b54afb"
+}

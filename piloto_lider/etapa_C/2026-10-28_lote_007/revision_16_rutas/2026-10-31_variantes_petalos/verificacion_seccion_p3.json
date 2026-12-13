@@ -1,0 +1,71 @@
+{
+  "ejemplo": [
+    {
+      "ancestros": [
+        {
+          "role": null,
+          "tag": "A",
+          "testid": null
+        },
+        {
+          "role": "group",
+          "tag": "DIV",
+          "testid": null
+        },
+        {
+          "role": null,
+          "tag": "DIV",
+          "testid": null
+        },
+        {
+          "role": null,
+          "tag": "DIV",
+          "testid": null
+        },
+        {
+          "role": null,
+          "tag": "DIV",
+          "testid": "item-stack"
+        },
+        {
+          "role": null,
+          "tag": "DIV",
+          "testid": null
+        },
+        {
+          "role": null,
+          "tag": "SECTION",
+          "testid": null
+        }
+      ],
+      "url": "https://www.lider.cl/ip/Acondicionador-Pantene-Molecular-Bond-Repair-250-ml/00750043525899?filters=%5B%7B%22intent%22%3A%22retailer%22%2C%22values%22%3A%5B%22Walmart%22%5D%7D%5D&athbdg=L1300"
+    }
+  ],
+  "encabezados": [
+    "Protección femenina(266)"
+  ],
+  "heading": "Protección femenina(266)",
+  "paginacion": [
+    {
+      "texto": "Página anterior",
+      "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=2&affinityOverride=default"
+    },
+    {
+      "texto": "Ir a la página 2",
+      "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=2&affinityOverride=default"
+    },
+    {
+      "texto": "3",
+      "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=3&affinityOverride=default"
+    },
+    {
+      "texto": "Ir a la página 4",
+      "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=4&affinityOverride=default"
+    },
+    {
+      "texto": "Página siguiente",
+      "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=4&affinityOverride=default"
+    }
+  ],
+  "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=3&affinityOverride=default"
+}

@@ -1,0 +1,17 @@
+{
+  "fecha_local": "2026-10-28",
+  "estado": "bloqueado_control_humano_antes_de_listados",
+  "rutas_autorizadas": 16,
+  "rutas_con_nueva_lectura": 0,
+  "productos_nuevos": 0,
+  "consolidado_vigente": 8595,
+  "base_vigente": "../productos_consolidados.csv",
+  "comuna_referencia": "Peñalolén",
+  "modalidad_referencia": "despacho",
+  "contexto_verificado_en_esta_sesion": false,
+  "capturas_diarias_programadas": false,
+  "navegador": "integrado",
+  "tab_id": "1",
+  "evidencia": "control_acceso.png",
+  "incidencias_previas": "conservadas_sin_cambio"
+}

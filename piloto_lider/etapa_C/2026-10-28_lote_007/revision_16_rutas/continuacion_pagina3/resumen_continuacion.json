@@ -1,0 +1,27 @@
+{
+  "fecha_local": "2026-10-28",
+  "estado": "interrumpido_control_humano_pagina5",
+  "paginas_releidas_o_nuevas": [
+    3,
+    4,
+    5
+  ],
+  "codigos_observados_continuacion": 97,
+  "codigos_nuevos": 22,
+  "consolidado_anterior": 8634,
+  "consolidado_vigente": 8656,
+  "codigos_grupo_acumulados_taxonomia_nueva": 170,
+  "total_anunciado_actual": 353,
+  "cobertura_estado": "parcial_nueva_taxonomia",
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "comuna_referencia": "Peñalolén",
+  "modalidad_referencia": "despacho",
+  "modalidad_verificada_independientemente": false,
+  "filtro": "Vendido por Lider",
+  "checkpoint_url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=5&affinityOverride=default",
+  "pagina_interrumpida": 5,
+  "tab_id": "2",
+  "capturas_diarias_programadas": false
+}

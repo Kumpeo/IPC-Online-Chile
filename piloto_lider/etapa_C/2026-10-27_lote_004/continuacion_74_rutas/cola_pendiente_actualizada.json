@@ -1,0 +1,4678 @@
+[
+  {
+    "categoria": "Despensa",
+    "grupo": "Aceites y Aderezos",
+    "subcategoria": "Condimentos",
+    "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+    "estado": "parcial_diferencia_persistente"
+  },
+  {
+    "categoria": "Despensa",
+    "grupo": "Cocina Internacional",
+    "subcategoria": "Cocina India",
+    "url": "https://super.lider.cl/browse/despensa/cocina-internacional/cocina-india/46589040_15612080_16260289",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Perfumes y Fragancias",
+    "subcategoria": "Hombre",
+    "url": "https://super.lider.cl/browse/belleza/perfumes-y-fragancias/Hombre/70159643_96116047_64620444",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Perfumes y Fragancias",
+    "subcategoria": "Mujer",
+    "url": "https://super.lider.cl/browse/belleza/perfumes-y-fragancias/mujer/70159643_96116047_93457135",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Perfumes y Fragancias",
+    "subcategoria": "Infantil",
+    "url": "https://super.lider.cl/browse/belleza/perfumes-y-fragancias/infantil/70159643_96116047_61690299",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Perfumes y Fragancias",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/perfumes-y-fragancias/70159643_96116047",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Rostro",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/rostro/70159643_23689372_81082889",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Ojos",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/ojos/70159643_23689372_37966438",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Labios",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/labios/70159643_23689372_31980711",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Uñas",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/uas/70159643_23689372_90437504",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Accesorios Cosméticos",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/accesorios-cosmeticos/70159643_23689372_25312736",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Infantil",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/infantil/70159643_23689372_39553357",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Maquillaje",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/maquillaje/70159643_23689372",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Shampoo",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/shampoo/70159643_23785819_39647196",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Acondicionador",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/acondicionador/70159643_23785819_63287010",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Cremas, aceites y serum capilar",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/cremas,-aceites-y-serum-capilar/70159643_23785819_47171280",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Coloración",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/coloracion/70159643_23785819_39794515",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Fijadores, geles y lacas",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/fijadores,-geles-y-lacas/70159643_23785819_99593720",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Cepillos y accesorios de pelo",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/cepillos-y-accesorios-de-pelo/70159643_23785819_65850528",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina para el cabello",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/rutina-para-el-cabello/70159643_23785819",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina facial",
+    "subcategoria": "Limpiadores y exfoliantes",
+    "url": "https://super.lider.cl/browse/belleza/Rutina-facial/limpiadores-y-exfoliantes/70159643_52759372_67066166",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina facial",
+    "subcategoria": "Cremas e hidratación",
+    "url": "https://super.lider.cl/browse/belleza/rutina-facial/cremas-e-hidratacin/70159643_52759372_95774200",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina facial",
+    "subcategoria": "Serum y tratamientos",
+    "url": "https://super.lider.cl/browse/belleza/rutina-facial/serum-y-tratamientos/70159643_52759372_15727329",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina facial",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/rutina-facial/serum-y-tratamientos/70159643_52759372",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina corporal",
+    "subcategoria": "Exfoliantes",
+    "url": "https://super.lider.cl/browse/belleza/rutina-corporal/exfoliantes/70159643_38045396_08443396",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina corporal",
+    "subcategoria": "Cremas corporales",
+    "url": "https://super.lider.cl/browse/belleza/rutina-corporal/cremas%20corporales/70159643_38045396_19816531",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina corporal",
+    "subcategoria": "Cremas de manos y pies",
+    "url": "https://super.lider.cl/browse/belleza/rutina-corporal/cremas-de-manos-y-pies/70159643_38045396_28266177",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina corporal",
+    "subcategoria": "Accesorios de cuidado de manos y pies",
+    "url": "https://super.lider.cl/browse/belleza/rutina-corporal/accesorios-de-cuidado-de-manos-y-pies/70159643_38045396_09649560",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Rutina corporal",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/rutina-corporal/70159643_38045396",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Afeitado y depilación",
+    "subcategoria": "Depilación y afeitado femenina",
+    "url": "https://super.lider.cl/browse/belleza/afeitado-y-depilacion/depilacion-y-afeitado-femenina/70159643_75593741_87652755",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Afeitado y depilación",
+    "subcategoria": "Afeitado Masculino",
+    "url": "https://super.lider.cl/browse/belleza/afeitado-y-depilacion/afeitado-masculino/70159643_75593741_06622532",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Afeitado y depilación",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/afeitado-y-depilacion/70159643_75593741",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Protectores solares",
+    "subcategoria": "Bloqueadores solares y after sun",
+    "url": "https://super.lider.cl/browse/belleza/protectores-solares/bloqueadores-solares-y-after-sun/70159643_47232852_19007172",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Protectores solares",
+    "subcategoria": "Bronceador y autobronceante",
+    "url": "https://super.lider.cl/browse/belleza/protectores-solares/bronceador-y-autobronceante/70159643_47232852_75116032",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Protectores solares",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/belleza/protectores-solares/70159643_47232852",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Belleza",
+    "grupo": "Protectores solares",
+    "subcategoria": "Ir a la categoria",
+    "url": "https://super.lider.cl/content/belleza/70159643",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado Bucal",
+    "subcategoria": "Pasta Dental",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/pasta-dental/72387472_88733049_71758797",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado Bucal",
+    "subcategoria": "Cepillo Dental",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/cepillo-dental/72387472_88733049_86524790",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado Bucal",
+    "subcategoria": "Enjuague Bucal",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado Bucal",
+    "subcategoria": "Hilo dental y accesorios",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/hilo-dental-y-accesorios/72387472_88733049_08263719",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado Bucal",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Desodorantes y cuidado corporal",
+    "subcategoria": "Desodorantes",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Desodorantes y cuidado corporal",
+    "subcategoria": "Accesorios de baño",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/accesorios-de-bao/72387472_37200412_30167695",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Desodorantes y cuidado corporal",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/72387472_37200412",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Jabones",
+    "subcategoria": "Jabón liquido",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabon-liquido/72387472_38253071_42509266",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Jabones",
+    "subcategoria": "Gel de ducha",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/gel-de-ducha/72387472_38253071_87395001",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Jabones",
+    "subcategoria": "Jabón en barra",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabn-en-barra/72387472_38253071_49365759",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Jabones",
+    "subcategoria": "Jabones infantiles",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabones-infantiles/72387472_38253071_89204809",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Jabones",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/72387472_38253071",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Calzones y copas menstruales",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/calzones-y-copas-menstruales/72387472_69099803_67365333",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Protectores diarios",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Toallas higienicas y tampones",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/toallas-higienicas-y-tampones/72387472_69099803_69659719",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Jabones intimos y pañitos",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/jabones-intimos-y-panitos/72387472_69099803_12938180",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Incontinencia",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/incontinencia/72387472_69099803_06635681",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Protección femenina",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Salud y suplementos",
+    "subcategoria": "Vitaminas y suplementos",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/vitaminas-y-suplementos/72387472_67725176_42056040",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Salud y suplementos",
+    "subcategoria": "Primeros auxilios",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/primeros-auxilios/72387472_67725176_09893877",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Salud y suplementos",
+    "subcategoria": "Bienestar sexual",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/bienestar-sexual/72387472_67725176_23429133",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Salud y suplementos",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/72387472_67725176",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado adulto mayor",
+    "subcategoria": "Lentes de descanso",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/lentes-de-descanso/72387472_32027656_38373177",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado adulto mayor",
+    "subcategoria": "Pants y pañales",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/pants-y-panales/72387472_32027656_20427727",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado adulto mayor",
+    "subcategoria": "Apósitos y toallas húmedas",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/apositos-y-toallas-humedas/72387472_32027656_86394035",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado adulto mayor",
+    "subcategoria": "Protectores de cama y accesorios",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/protectores-de-cama-y-accesorios/72387472_32027656_16241235",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Higiene y Cuidado Personal",
+    "grupo": "Cuidado adulto mayor",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/72387472_32027656",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Alimento Seco",
+    "url": "https://super.lider.cl/browse/mascotas/perro/alimento-seco/07089592_29432822_59354834",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Alimento Humedo",
+    "url": "https://super.lider.cl/browse/mascotas/perro/alimento-humedo/07089592_29432822_02175062",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Snack y Premios",
+    "url": "https://super.lider.cl/browse/mascotas/perro/snack-y-premios/07089592_29432822_49543527",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Perro",
+    "subcategoria": "Accesorios y Juguetes",
+    "url": "https://super.lider.cl/browse/mascotas/perro/accesorios-y-juguetes/07089592_29432822_42226397",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Alimento Seco",
+    "url": "https://super.lider.cl/browse/mascotas/gato/alimento-seco/07089592_85723699_38537300",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Alimento Humedo",
+    "url": "https://super.lider.cl/browse/mascotas/gato/alimento-humedo/07089592_85723699_39598429",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Snack y Premios",
+    "url": "https://super.lider.cl/browse/mascotas/gato/snack-y-premios/07089592_85723699_83034796",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Gato",
+    "subcategoria": "Accesorios y Juguetes",
+    "url": "https://super.lider.cl/browse/mascotas/gato/accesorios-y-juguetes/07089592_85723699_56091010",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Otras Mascotas",
+    "subcategoria": "Alimento Conejo",
+    "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-conejo/07089592_42714284_49619948",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Otras Mascotas",
+    "subcategoria": "Alimento Pajaro",
+    "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-pajaro/07089592_42714284_59337773",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Otras Mascotas",
+    "subcategoria": "Alimento Roedor",
+    "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-roedor/07089592_42714284_53427902",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Higiene y Bienestar",
+    "subcategoria": "Arena para Gato",
+    "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/arena-para-gato/07089592_02342029_67185424",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Higiene y Bienestar",
+    "subcategoria": "Bolsas y Accesorios Sanitarios",
+    "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/bolsas-y-accesorios-sanitarios/07089592_02342029_52790901",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mascotas",
+    "grupo": "Higiene y Bienestar",
+    "subcategoria": "Baño y Limpieza",
+    "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/bao-y-limpieza/07089592_02342029_81556437",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Televisión",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/television/38052117_47224595_76248595",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Telefonía",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/telefonia/38052117_47224595_92107408",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Computación",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/computacion/38052117_47224595_11123998",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Audio",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/audio/38052117_47224595_30248383",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Videojuegos",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/videojuegos/38052117_47224595_58900283",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Pilas",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/pilas/38052117_47224595_72303271",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Tecnología",
+    "subcategoria": "Accesorios",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/tecnologia/accesorios/38052117_47224595_50580860",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Electrohogar",
+    "subcategoria": "Electrodomésticos",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/electrohogar/electrodomesticos/38052117_61885206_93449958",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Electrohogar",
+    "subcategoria": "Aspiradoras",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/electrohogar/aspiradoras/38052117_61885206_85911939",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Electrohogar",
+    "subcategoria": "Cuidado Personal",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/electrohogar/cuidado-personal/38052117_61885206_84469326",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Electrohogar",
+    "subcategoria": "Calefacción",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/electrohogar/calefaccion/38052117_61885206_16572422",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Tecno y Electro",
+    "grupo": "Electrohogar",
+    "subcategoria": "Ventilación",
+    "url": "https://super.lider.cl/browse/tecno-y-electro/electrohogar/ventilacion/38052117_61885206_17017819",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Novedades",
+    "subcategoria": "Alimentos",
+    "url": "https://super.lider.cl/browse/marcas-propias/novedades/alimentos/69507955_96996813_96153577",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Novedades",
+    "subcategoria": "Limpieza Hogar",
+    "url": "https://super.lider.cl/browse/marcas-propias/novedades/limpieza-hogar/69507955_96996813_63994704",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Lider",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/lider/69507955_30193274_77297815",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Great Value",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/great-value/69507955_30193274_56867477",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Selección",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/seleccion/69507955_30193274_33702202",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Parents Choice",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/parents-choice/69507955_30193274_25003952",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "El Buen Corte",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/el-buen-corte/69507955_30193274_45345322",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Equate",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/equate/69507955_30193274_20402528",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Marketside",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/marketside/69507955_30193274_35446480",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Your Fresh Market",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/your-fresh-market/69507955_30193274_73874363",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Our Finest",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/our-finest/69507955_30193274_91600849",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Acuenta",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/acuenta/69507955_30193274_85432170",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Marcas",
+    "subcategoria": "Autodrive",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-marcas/autodrive/69507955_30193274_77539236",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Aceites",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/aceites/69507955_88445154_48979390",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Arroz y Puré",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/arroz-y-pure/69507955_88445154_99997805",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Harinas",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/harinas/69507955_88445154_62266742",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Pastas",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/pastas/69507955_88445154_64642233",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Conservas Pescado",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/conservas-pescado/69507955_88445154_97010300",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Conservas Verdura",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/conservas-verdura/69507955_88445154_99828535",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Legumbres",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/legumbres/69507955_88445154_89243297",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Sopas y Cremas",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/sopas-y-cremas/69507955_88445154_24438768",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Despensa",
+    "subcategoria": "Bases y Caldos",
+    "url": "https://super.lider.cl/browse/marcas-propias/despensa/bases-y-caldos/69507955_88445154_78036701",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Salsas y Agregados",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/salsas-y-agregados/69507955_82726189_49819846",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Condimentos",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/condimentos/69507955_82726189_70356718",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Aderezos",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/aderezos/69507955_82726189_63308362",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Aliños",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/alinos/69507955_82726189_74596728",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Papas Fritas y Otros",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/papas-fritas-y-otros/69507955_82726189_27400036",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Frutos Secos",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/frutos-secos/69507955_82726189_29583494",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Aceitunas y Pepinillos",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/aceitunas-y-pepinillos/69507955_82726189_89435969",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Complementos y Snacks",
+    "subcategoria": "Galletas Saladas",
+    "url": "https://super.lider.cl/browse/marcas-propias/complementos-y-snacks/galletas-saladas/69507955_82726189_27674213",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Leche",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/leche/69507955_81156032_49895531",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Bebida Vegetal",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/bebida-vegetal/69507955_81156032_75937384",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Saborizantes",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/saborizantes/69507955_81156032_59213502",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Yoghurt",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/yoghurt/69507955_81156032_72213059",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Queso Mantecoso y Gauda",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/queso-mantecoso-y-gauda/69507955_81156032_26642716",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Queso Especial",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/queso-especial/69507955_81156032_27181544",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Lácteos",
+    "subcategoria": "Cremas Manjar y Mantequilla",
+    "url": "https://super.lider.cl/browse/marcas-propias/lacteos/cremas-manjar-y-mantequilla/69507955_81156032_49819427",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Helado Cassata",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/helado-cassata/69507955_76248501_84784510",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Helado Paleta y Postres",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/helado-paleta-y-postres/69507955_76248501_54968439",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Pizzas",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/pizzas/69507955_76248501_12554233",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Apanados",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/apanados/69507955_76248501_42774529",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Frutas",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/frutas/69507955_76248501_42872601",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Congelados",
+    "subcategoria": "Verduras",
+    "url": "https://super.lider.cl/browse/marcas-propias/congelados/verduras/69507955_76248501_60510565",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Vacuno",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/vacuno/69507955_18040839_50364342",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Cerdo y Pollo",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/cerdo-y-pollo/69507955_18040839_40233530",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Pescados",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/pescados/69507955_18040839_15383617",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Camarones y Mariscos",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/camarones-y-mariscos/69507955_18040839_91692547",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Hamburguesas",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/hamburguesas/69507955_18040839_55608538",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Hay Carnes",
+    "subcategoria": "Parrilleros y Salchichas",
+    "url": "https://super.lider.cl/browse/marcas-propias/hay-carnes/parrilleros-y-salchichas/69507955_18040839_53169836",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Pastelería",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/pasteleria/69507955_60983176_78488898",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Panadería",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/panaderia/69507955_60983176_81058102",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Pasta Fresca",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/pasta-fresca/69507955_60983176_69950811",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Cóctel",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/coctel/69507955_60983176_22117092",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Empanadas",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/empanadas/69507955_60983176_43231091",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Masas Listas",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/masas-listas/69507955_60983176_19185170",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Nuestras Preparaciones",
+    "subcategoria": "Ensaladas",
+    "url": "https://super.lider.cl/browse/marcas-propias/nuestras-preparaciones/ensaladas/69507955_60983176_18307281",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Café y Té",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/cafe-y-te/69507955_77670911_15030637",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Azúcar y Endulzantes",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/azucar-y-endulzantes/69507955_77670911_67506565",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Huevos",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/huevos/69507955_77670911_67465220",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Fiambrería",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/fiambreria/69507955_77670911_50822530",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Cereales",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/cereales/69507955_77670911_93278996",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Desayuno",
+    "subcategoria": "Untables",
+    "url": "https://super.lider.cl/browse/marcas-propias/desayuno/untables/69507955_77670911_79720811",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Galletas",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/galletas/69507955_60951885_44662159",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Dulces y Chocolates",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/dulces-y-chocolates/69507955_60951885_42969522",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Cabritas",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/cabritas/69507955_60951885_95864144",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Colaciones",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/colaciones/69507955_60951885_46018099",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Postres y Frutas",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/postres-y-frutas/69507955_60951885_40892526",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Dulce Momento",
+    "subcategoria": "Jugos y Aguas",
+    "url": "https://super.lider.cl/browse/marcas-propias/dulce-momento/jugos-y-aguas/69507955_60951885_26113337",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Pañales Bebé",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/panales-bebe/69507955_34690291_45452053",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Cuidado Bebé",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/cuidado-bebe/69507955_34690291_89494029",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Toallitas Humedas",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/toallitas-humedas/69507955_34690291_54826438",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Cuidado Bucal",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/cuidado-bucal/69507955_34690291_37740846",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Cuidado Facial",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/cuidado-facial/69507955_34690291_72703684",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Cuidado Corporal",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/cuidado-corporal/69507955_34690291_19729730",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Cuidado Capilar",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/cuidado-capilar/69507955_34690291_60717243",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Higiene Femenina",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/higiene-femenina/69507955_34690291_97729128",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Incontinencia Adultos",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/incontinencia-adultos/69507955_34690291_73824004",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Belleza y Bebé",
+    "subcategoria": "Primeros Auxilios",
+    "url": "https://super.lider.cl/browse/marcas-propias/belleza-y-bebe/primeros-auxilios/69507955_34690291_41131757",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Papel Higiénico",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/papel-higienico/69507955_15116335_78601612",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Servilletas y Toallas",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/servilletas-y-toallas/69507955_15116335_66186509",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Limpiadores",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/limpiadores/69507955_15116335_68053924",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Detergentes",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/detergentes/69507955_15116335_45736087",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Lavalozas",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/lavalozas/69507955_15116335_68705410",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Paños y Esponjas",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/panos-y-esponjas/69507955_15116335_71520294",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Limpieza Hogar",
+    "subcategoria": "Accesorios y envoltorios",
+    "url": "https://super.lider.cl/browse/marcas-propias/limpieza-hogar/accesorios-y-envoltorios/69507955_15116335_63559421",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Automotriz",
+    "subcategoria": "Accesorios automovil",
+    "url": "https://super.lider.cl/browse/marcas-propias/automotriz/accesorios-automovil/69507955_50552275_77726561",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Automotriz",
+    "subcategoria": "Mantenimiento automovil",
+    "url": "https://super.lider.cl/browse/marcas-propias/automotriz/mantenimiento-automovil/69507955_50552275_91523387",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Celebraciones",
+    "subcategoria": "Vasos platos y otros",
+    "url": "https://super.lider.cl/browse/marcas-propias/celebraciones/vasos-platos-y-otros/69507955_31420714_36318631",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Celebraciones",
+    "subcategoria": "Velas y globos",
+    "url": "https://super.lider.cl/browse/marcas-propias/celebraciones/velas-y-globos/69507955_31420714_69478119",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Ferreteria y Jardineria",
+    "subcategoria": "Mantencion piscina",
+    "url": "https://super.lider.cl/browse/marcas-propias/ferreteria-y-jardineria/mantencion-piscina/69507955_26243687_26186077",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Ferreteria y Jardineria",
+    "subcategoria": "Carbon",
+    "url": "https://super.lider.cl/browse/marcas-propias/ferreteria-y-jardineria/carbon/69507955_26243687_20938818",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Ferreteria y Jardineria",
+    "subcategoria": "Ampolletas y velas",
+    "url": "https://super.lider.cl/browse/marcas-propias/ferreteria-y-jardineria/ampolletas-y-velas/69507955_26243687_38770754",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Todo Bebes",
+    "subcategoria": "Seguridad y viajes",
+    "url": "https://super.lider.cl/browse/marcas-propias/todo-bebes/seguridad-y-viajes/69507955_10772765_81277271",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Propias",
+    "grupo": "Todo Bebes",
+    "subcategoria": "Accesorios bebe",
+    "url": "https://super.lider.cl/browse/marcas-propias/todo-bebes/accesorios-bebe/69507955_10772765_52370966",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Novedades",
+    "subcategoria": "Alimentos",
+    "url": "https://super.lider.cl/browse/marcas-americanas/novedades/alimentos/27359988_46265780_51440970",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Novedades",
+    "subcategoria": "Belleza y Bebe",
+    "url": "https://super.lider.cl/browse/marcas-americanas/novedades/belleza-y-bebe/27359988_46265780_88258080",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Novedades",
+    "subcategoria": "Limpieza y Hogar",
+    "url": "https://super.lider.cl/browse/marcas-americanas/novedades/limpieza-y-hogar/27359988_46265780_87302162",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Novedades",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/novedades/27359988_46265780",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Pure Balance",
+    "url": "https://super.lider.cl/content/pure-balance/38351958",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Great value",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/great-value/27359988_58702810_29315559",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Equate",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/equate/27359988_58702810_49262460",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Mainstays",
+    "url": "https://super.lider.cl/content/mainstays/42638900",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Our finest",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/our-finest/27359988_58702810_11795138",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Parents choice",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/parents-choice/27359988_58702810_95195710",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Your fresh market",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/your-fresh-market/27359988_58702810_83716921",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "ACT II",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/act-ii/27359988_58702810_90373060",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "M Y M",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/m-y-m/27359988_58702810_47573885",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Skittles",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/skittles/27359988_58702810_82972914",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Snyders",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/snyders/27359988_58702810_55188479",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Folgers",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/folgers/27359988_58702810_20819193",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/marcas-destacadas/27359988_58702810",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Helados y postres",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/helados-y-postres/27359988_23628340_21657539",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Pizza",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/pizza/27359988_23628340_92555472",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Platos preparados",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/platos-preparados/27359988_23628340_16316292",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Frutas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/frutas/27359988_23628340_59586720",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Verduras",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/verduras/27359988_23628340_73409068",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Carnes y Congelados",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/carnes-y-congelados/27359988_23628340",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Café",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/cafe/27359988_6464094_51738953",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Té y hierbas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/te-y-hierbas/27359988_6464094_14651456",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Bebestibles y Saborizantes",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/bebestibles-y-saborizantes/27359988_6464094_12097926",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Untables",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/untables/27359988_6464094_46010527",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Queso",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/queso/27359988_6464094_71698945",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Cereales y pre-mezclas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/cereales-y-pre-mezclas/27359988_6464094_60802374",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Desayuno",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/desayuno/27359988_64640941",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Aceite",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/aceite/27359988_41803797_35420717",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Conservas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/conservas/27359988_41803797_26229634",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Quinoa y pasta",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/quinoa-y-pasta/27359988_41803797_61435516",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Sopas y cremas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/sopas-y-cremas/27359988_41803797_55157272",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Jugos y aguas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/jugos-y-aguas/27359988_41803797_45942938",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Postres y edulcorantes",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/postres-y-edulcorantes/27359988_41803797_14823034",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Despensa",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/despensa/27359988_41803797",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Complementos",
+    "subcategoria": "Salsas y marinados",
+    "url": "https://super.lider.cl/browse/marcas-americanas/complementos/salsas-y-marinados/27359988_46428809_85176406",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Complementos",
+    "subcategoria": "Aderezos",
+    "url": "https://super.lider.cl/browse/marcas-americanas/complementos/aderezos/27359988_46428809_14539722",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Complementos",
+    "subcategoria": "Condimentos",
+    "url": "https://super.lider.cl/browse/marcas-americanas/complementos/condimentos/27359988_46428809_48904901",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Complementos",
+    "subcategoria": "Salsas del mundo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/complementos/salsas-del-mundo/27359988_46428809_16247944",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Complementos",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/complementos/27359988_46428809",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Chocolates",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/chocolates/27359988_17887579_85536142",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Galletas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/galletas/27359988_17887579_18362577",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Dulces y gomitas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/dulces-y-gomitas/27359988_17887579_15384651",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Cabritas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/cabritas/27359988_17887579_90058273",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Frutos secos",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/frutos-secos/27359988_17887579_30288697",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Papas fritas y soufles",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/papas-fritas-y-soufles/27359988_17887579_48051229",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Snacks salados",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/snacks-salados/27359988_17887579_33124623",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Dulces y Snacks",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/dulces-y-snacks/27359988_17887579",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Detergente",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/detergente/27359988_86741091_24765687",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Suavizantes y aroma",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/suavizantes-y-aroma/27359988_86741091_52123397",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Lavalozas",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/lavalozas/27359988_86741091_76292581",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Limpiadores",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/limpiadores/27359988_86741091_30085336",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Bolsas y accesorios",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/bolsas-y-accesorios/27359988_86741091_14518081",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Limpieza y Hogar",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/limpieza-y-hogar/27359988_86741091",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Mundo bebé",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/mundo-bebe/27359988_13440254_30166886",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Cuidado corporal",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/cuidado-corporal/27359988_13440254_10999153",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Cuidado facial",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/cuidado-facial/27359988_13440254_67399974",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Cuidado bucal",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/cuidado-bucal/27359988_13440254_61096512",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Shampoo y acondicionador",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/shampoo-y-acondicionador/27359988_13440254_40228090",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Afeitado y depilación",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/afeitado-y-depilacion/27359988_13440254_43191762",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Marcas Americanas",
+    "grupo": "Belleza y Bebe",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/marcas-americanas/belleza-y-bebe/27359988_13440254",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3 Espumantes",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3-espumantes/60338008_77596990_42321275",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 27.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-27990/60338008_77596990_41644678",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 24.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-24990/60338008_77596990_95447923",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 21.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-21990/60338008_77596990_20052510",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 18.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-18990/60338008_77596990_99448932",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 15.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-15990/60338008_77596990_83383486",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 12.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-12990/60338008_77596990_25441597",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 9.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-9990/60338008_77596990_24707406",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Combina 3x 6.990",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/combina-3x-6990/60338008_77596990_78909989",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos y Espumantes 3x",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/la-boti/vinos-y-espumantes-3x/60338008_77596990",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Combina 3x 2.990",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/combina-3x-2.990/60338008_25254512_52292572",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Combina 3x 3.990",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/combina-3x-3.990/60338008_25254512_36896307",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Premium",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/premium/60338008_25254512_37891560",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Artesanales",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/artesanales/60338008_25254512_95883367",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Importadas",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/importadas/60338008_25254512_89665872",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Tradicionales",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/tradicionales/60338008_25254512_84744709",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Saborizadas",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/saborizadas/60338008_25254512_20767940",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Cerveza",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/la-boti/cerveza/60338008_25254512",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Premium",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/premium/60338008_75569554_70698448",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Moscato y Rose",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/moscato-y-rose/60338008_75569554_43999540",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Brut y Extra Brut",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/brut-y-extra-brut/60338008_75569554_40093930",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Demi Sec",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/demi-sec/60338008_75569554_36906818",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Saborizados",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/saborizados/60338008_75569554_56792112",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/individuales/60338008_75569554_83585492",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Espumantes",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/la-boti/espumantes/60338008_75569554",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Sin Alcohol",
+    "subcategoria": "Cervezas",
+    "url": "https://super.lider.cl/browse/la-boti/sin-alcohol/cervezas/60338008_15483971_26504837",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Sin Alcohol",
+    "subcategoria": "Vinos y Espumantes",
+    "url": "https://super.lider.cl/browse/la-boti/sin-alcohol/vinos-y-espumantes/60338008_15483971_17437456",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Premium",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/premium/60338008_85836428_40470033",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Rose y Late Harvest",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/rose-y-late-harvest/60338008_85836428_66177866",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/individuales/60338008_85836428_91269168",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Sangria y Sidra",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/sangria-y-sidra/60338008_85836428_70471944",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Tinto",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/tinto/60338008_85836428_31491496",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Vinos",
+    "subcategoria": "Blanco",
+    "url": "https://super.lider.cl/browse/la-boti/vinos/blanco/60338008_85836428_40759004",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Whisky",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/whisky/60338008_18800914_67188509",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Pisco",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/pisco/60338008_18800914_61791484",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Gin",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/gin/60338008_18800914_35374371",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Tequila",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/tequila/60338008_18800914_15822818",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Ron",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/ron/60338008_18800914_97182693",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Destilados",
+    "subcategoria": "Vodka",
+    "url": "https://super.lider.cl/browse/la-boti/destilados/vodka/60338008_18800914_70647850",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Sour",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/sour/60338008_30587707_50279275",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Cremas y Coladas",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/cremas-y-coladas/60338008_30587707_89065897",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Licores y Spritz",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/licores-y-spritz/60338008_30587707_76376814",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Tragos Preparados",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/tragos-preparados/60338008_30587707_81763173",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Vermouth",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/vermouth/60338008_30587707_12773651",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Coctel",
+    "subcategoria": "Complementos",
+    "url": "https://super.lider.cl/browse/la-boti/coctel/complementos/60338008_30587707_29570768",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Sangria",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/sangria/60338008_59156238_24978901",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Michelada",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/michelada/60338008_59156238_71316960",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Gin Tonic",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/gin-tonic/60338008_59156238_84982572",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Moscow Mule",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/moscow-mule/60338008_59156238_46759941",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Mojito",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/mojito/60338008_59156238_86016342",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Preparalo tu Mismo",
+    "subcategoria": "Tequila Sunrise",
+    "url": "https://super.lider.cl/browse/la-boti/preparalo-tu-mismo/tequila-sunrise/60338008_59156238_59097423",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "La Boti",
+    "grupo": "Tabaquería",
+    "subcategoria": "Cigarros",
+    "url": "https://super.lider.cl/browse/la-boti/tabaqueria/60338008_68265076_91205993",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Carnes y Pescados",
+    "grupo": "Pollo",
+    "subcategoria": "Pechuga y Filetitos de Pollo",
+    "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pechuga-y-filetitos-de-pollo/21856785_36612818_49820290",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Carnes y Pescados",
+    "grupo": "Pollo",
+    "subcategoria": "Trutro de Pollo",
+    "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/trutro-de-pollo/21856785_36612818_80084355",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Carnes y Pescados",
+    "grupo": "Pavo",
+    "subcategoria": "Trutro de Pavo",
+    "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/trutro_de_pavo/21856785_66365889_79631022",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Carnes y Pescados",
+    "grupo": "Pavo",
+    "subcategoria": "Listo para Cocinar",
+    "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/listo_para-cocinar/21856785_66365889_91285228",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Frutas y Verduras",
+    "grupo": "Frutas",
+    "subcategoria": "Fruta Picada",
+    "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/fruta-Picada/22884697_93034836_41753395",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Frutas y Verduras",
+    "grupo": "Frutas",
+    "subcategoria": "Duraznos, Damascos y Ciruelas",
+    "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/duraznos-damascos-y-ciruelas/22884697_93034836_76362024",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Frutas y Verduras",
+    "grupo": "Frutas",
+    "subcategoria": "Frutas Orgánicas",
+    "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/frutas-organicas/22884697_93034836_14808579",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Frutas y Verduras",
+    "grupo": "Verduras",
+    "subcategoria": "Verduras Orgánicas",
+    "url": "https://super.lider.cl/browse/frutas-y-verduras/verduras/verduras-organicas/22884697_56981658_12392721",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas",
+    "subcategoria": "Regulares",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas/regulares/13901022_56657077_93029006",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas",
+    "subcategoria": "Light y Zero",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas/light-y-zero/13901022_56657077_36914852",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas/individuales/13901022_56657077_37655717",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas",
+    "subcategoria": "Retornables",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas/retornables/13901022_56657077_33265335",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas",
+    "subcategoria": "Mixer",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas/mixer/13901022_56657077_35603134",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Jugos",
+    "subcategoria": "Líquidos",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/jugos/liquidos/13901022_61163586_71774567",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Jugos",
+    "subcategoria": "En Polvo",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/jugos/en-polvo/13901022_61163586_46285707",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Jugos",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/jugos/individuales/13901022_61163586_45220448",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Jugos",
+    "subcategoria": "Colaciones",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/jugos/colaciones/13901022_61163586_54484975",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Refrigerados",
+    "subcategoria": "Jugos 100",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/refrigerados/jugos-100/13901022_41934663_48309221",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Refrigerados",
+    "subcategoria": "Jugos Nectares",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/refrigerados/jugos-nectares/13901022_41934663_66114975",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Refrigerados",
+    "subcategoria": "Jugos Prensados",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/refrigerados/jugos-prensados/13901022_41934663_28248986",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Refrigerados",
+    "subcategoria": "Kombucha",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/refrigerados/kombucha/13901022_41934663_15531995",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas Funcionales",
+    "subcategoria": "Energeticas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas-funcionales/energeticas/13901022_63687960_66329784",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas Funcionales",
+    "subcategoria": "Isotonicas y Sueros",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas-funcionales/isotonicas-y-sueros/13901022_63687960_19981018",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Bebidas Funcionales",
+    "subcategoria": "Te Helado",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/bebidas-funcionales/te-helado/13901022_63687960_65545662",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Aguas",
+    "subcategoria": "Mineral o Purificada",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/aguas/mineral-o-purificada/13901022_67311042_94721204",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Aguas",
+    "subcategoria": "Saborizadas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/aguas/saborizadas/13901022_67311042_23922996",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Aguas",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/aguas/individuales/13901022_67311042_63260507",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Aguas",
+    "subcategoria": "Bidón",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/aguas/bidon/13901022_67311042_75349459",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Aguas",
+    "subcategoria": "Aloe Vera",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/aguas/aloe-vera/13901022_67311042_89652778",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Papas Fritas y Vegetales",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/papas-fritas-y-vegetales/13901022_66742898_23317138",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Ramitas Sufles y mas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/ramitas-sufles-y-mas/13901022_66742898_63723596",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Tortillas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/tortillas/13901022_66742898_96840690",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Galletas Saladas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/galletas-saladas/13901022_66742898_71825687",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Untables",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/untables/13901022_66742898_65352178",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Frutos Secos",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/frutos-secos/13901022_66742898_63978999",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Aceitunas Pepinillos y Encurtidos",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/aceitunas-pepinillos-y-encurtidos/13901022_66742898_78341269",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Bebidas y Snacks",
+    "grupo": "Snacks y Picoteo",
+    "subcategoria": "Cabritas",
+    "url": "https://super.lider.cl/browse/bebidas-y-snacks/snacks-y-picoteo/cabritas/13901022_66742898_27078414",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Fiambres y Embutidos",
+    "subcategoria": "Jamón de Cerdo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-de-cerdo/45669105_22196003_48154606",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Fiambres y Embutidos",
+    "subcategoria": "Parrilleros",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/parrilleros/45669105_22196003_21842317",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Leche",
+    "subcategoria": "Blanca",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/blanca/45669105_39354732_67846210",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Leche",
+    "subcategoria": "En Polvo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/en-polvo/45669105_39354732_60000386",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Leche",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/individuales/45669105_39354732_42678608",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Leche",
+    "subcategoria": "Saborizadas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/saborizadas/45669105_39354732_51230408",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Leche",
+    "subcategoria": "Saborizantes",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/saborizantes/45669105_39354732_22417433",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Yoghurt",
+    "subcategoria": "Batidos",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/batidos/45669105_59066660_24871675",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Yoghurt",
+    "subcategoria": "Infantiles",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/infantiles/45669105_59066660_76245301",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Yoghurt",
+    "subcategoria": "Formato Familiar",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/formato-familiar/45669105_59066660_14769204",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Yoghurt",
+    "subcategoria": "Natural",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/natural/45669105_59066660_92081883",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Postres Refrigerados",
+    "subcategoria": "Flan",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/postres-refrigerados/flan/45669105_15349134_31961073",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Dulces mermeladas y manjar",
+    "subcategoria": "Mermeladas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/dulces_mermeladas_y_manjar/mermeladas/45669105_21333127_73460512",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Chanco y Mantecoso",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/chanco-y-mantecoso/45669105_72564080_89974098",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Quesos",
+    "subcategoria": "Especialidades y Tablas",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/quesos/especialidades-y-tablas/45669105_72564080_76845273",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Mantequillas y Margarinas",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/mantequillas-y-margarinas/45669105_15064481",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Huevos de campo y gallina libre",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-de-campo-y-gallina-libre/45669105_43398659_48802880",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Huevos tradicionales",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/huevos-tradicionales/45669105_43398659_42673615",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Otros",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/otros/45669105_43398659_63187578",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Lácteos, Fiambrería y Huevos",
+    "grupo": "Huevos",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/frescos-y-lacteos/huevos/45669105_43398659",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan de Molde Integral",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-de-molde-integral/73535247_22477361_84415371",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Envasada",
+    "subcategoria": "Pan Funcional y Sin Gluten",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-envasada/pan-funcional-y-sin-gluten/73535247_22477361_62947705",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan de Campo y Alemán",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-de-campo-y-aleman/73535247_87066079_55828653",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Panadería Granel",
+    "subcategoria": "Pan Pita",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/panaderia-granel/pan-pita/73535247_87066079_18746396",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Tortas y Pasteles",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/tortas-y-pasteles/73535247_90671850_29178081",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Queques y Brazos de Reina",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/queques-y-brazos-de-reina/73535247_90671850_30058345",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Pastelería",
+    "subcategoria": "Masas Dulces y Hojaldrados",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/pasteleria/masas-dulces-y-hojaldrados/73535247_90671850_34676385",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Mezclas y Premezclas",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/mezclas-y-premezclas/73535247_58054857_73821449",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Azúcar",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/azucar/73535247_58054857_71112270",
+    "estado": "sin_resultados_verificables"
+  },
+  {
+    "categoria": "Panadería y Pastelería",
+    "grupo": "Repostería",
+    "subcategoria": "Endulzantes",
+    "url": "https://super.lider.cl/browse/panaderia-y-pasteleria/reposteria/endulzantes/73535247_58054857_28368901",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Congelados",
+    "grupo": "Helados",
+    "subcategoria": "Helados Premium",
+    "url": "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Congelados",
+    "grupo": "Helados",
+    "subcategoria": "Helados Cremosos",
+    "url": "https://super.lider.cl/browse/congelados/helados/helados-cremosos/13010356_52337906_76671909",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Congelados",
+    "grupo": "Helados",
+    "subcategoria": "Helados Multipack",
+    "url": "https://super.lider.cl/browse/congelados/helados/helados-multipack/13010356_52337906_37486933",
+    "estado": "parcial"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Café Instantáneo",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/cafe-instantaneo/23483116_11894805_17324926",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Café en Grano y Molido",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/cafe-en-grano-y-molido/23483116_11894805_93629287",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Cápsulas de Café",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/capsulas-de-cafe/23483116_11894805_20654322",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Café Descafeinado",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/cafe-descafeinado/23483116_11894805_27014801",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Café Saborizados y Cremas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/cafe-saborizados-y-cremas/23483116_11894805_25767631",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Té Ceylan",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/te-ceylan/23483116_11894805_89993349",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Té Especiales y Sabores",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/te-especiales-y-sabores/23483116_11894805_97536167",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Café Té y Hierbas",
+    "subcategoria": "Hierbas y Yerba Mate",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cafe-te-y-hierbas/hierbas-y-yerba-mate/23483116_11894805_60147378",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Cereales",
+    "subcategoria": "Barras de Cereal",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cereales/barras-de-cereal/23483116_70936805_13936422",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Cereales",
+    "subcategoria": "Cereales",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cereales/cereales/23483116_70936805_86431999",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Cereales",
+    "subcategoria": "Cereal Trigo Inflado",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cereales/cereal-trigo-inflado/23483116_70936805_48438644",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Cereales",
+    "subcategoria": "Colaciones Escolares",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cereales/colaciones-escolares/23483116_70936805_64958996",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Cereales",
+    "subcategoria": "Avenas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/cereales/avenas/23483116_70936805_84143698",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Rellenas Bañadas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/rellenas-banadas/23483116_20760251_12832369",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Chips Chocolate",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/chips-chocolate/23483116_20760251_82235880",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Clásicas Obleas y Champaña",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/clasicas-obleas-y-champana/23483116_20760251_78598382",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Saludables",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/saludables/23483116_20760251_74336868",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Galletas Colación",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/galletas-colacion/23483116_20760251_13232333",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Galletones y Alfajores",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/galletones-y-alfajores/23483116_20760251_34760357",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Galletas y Colaciones Dulces",
+    "subcategoria": "Quequitos y Bizcochos",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/galletas-y-colaciones-dulces/quequitos-y-bizcochos/23483116_20760251_83587992",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Dulces Mermeladas y Manjar",
+    "subcategoria": "Azúcar",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/dulces-mermeladas-y-manjar/azucar/23483116_35492092_35385017",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Dulces Mermeladas y Manjar",
+    "subcategoria": "Endulzante",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/dulces-mermeladas-y-manjar/endulzante/23483116_35492092_77562456",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Dulces Mermeladas y Manjar",
+    "subcategoria": "Manjar y Dulce de Leche",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/dulces-mermeladas-y-manjar/manjar-y-dulce-de-leche/23483116_35492092_59812150",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Dulces Mermeladas y Manjar",
+    "subcategoria": "Mermeladas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/dulces-mermeladas-y-manjar/mermeladas/23483116_35492092_42714329",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Dulces Mermeladas y Manjar",
+    "subcategoria": "Miel y Dulces",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/dulces-mermeladas-y-manjar/miel-y-dulces/23483116_35492092_56308533",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "Caramelos Duros",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/caramelos-duros/23483116_82062599_87916924",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "Calugas y Masticables",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/calugas-y-masticables/23483116_82062599_11451515",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "Gomitas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/gomitas/23483116_82062599_92694896",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "MarshMallows",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/marshmallows/23483116_82062599_63895350",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "Chicles Mentitas",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/chicles-mentitas/23483116_82062599_23506684",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Chocolates y Candy",
+    "subcategoria": "Artesanales",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/chocolates-y-candy/artesanales/23483116_82062599_79292609",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Postres para Preparar",
+    "subcategoria": "Gelatina en Polvo",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/postres-para-preparar/gelatina-en-polvo/23483116_58016199_71040522",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Desayunos y Dulces",
+    "grupo": "Postres para Preparar",
+    "subcategoria": "Flan y Budín",
+    "url": "https://super.lider.cl/browse/desayunos-y-dulces/postres-para-preparar/flan-y-budin/23483116_58016199_39076644",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Detergente Líquido",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/detergente-liquido/43390617_23557375_37826208",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Detergente en Polvo",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/detergente-en-polvo/43390617_23557375_43087459",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Detergente en Cápsula",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/detergente-en-capsula/43390617_23557375_92226884",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Suavizante",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/suavizante/43390617_23557375_40368870",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Tratamiento Ropa",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/tratamiento-ropa/43390617_23557375_18992759",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Detergentes",
+    "subcategoria": "Jabon para Ropa",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/jabon-para-ropa/43390617_23557375_49917328",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Lavaloza y Lavavajilla",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/lavaloza-y-lavavajilla/43390617_15090475_36157836",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Limpiador Cocina",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/limpiador-cocina/43390617_15090475_39786712",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Limpia Vidrios",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/limpia-vidrios/43390617_15090475_67480208",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Limpiador Baño",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/limpiador-bano/43390617_15090475_34489704",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Limpiador Multiuso",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/limpiador-multiuso/43390617_15090475_93979207",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Accesorios Cocina",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/accesorios-cocina/43390617_15090475_61006974",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Baño y Cocina",
+    "subcategoria": "Accesorios Baño",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/bano-y-cocina/accesorios-bano/43390617_15090475_80332378",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Pisos y Muebles",
+    "subcategoria": "Limpiador Pisos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/pisos-y-muebles/limpiador-pisos/43390617_45008163_42399561",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Pisos y Muebles",
+    "subcategoria": "Piso Flotante",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/pisos-y-muebles/piso-flotante/43390617_45008163_27298233",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Pisos y Muebles",
+    "subcategoria": "Cera y Virutilla",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/pisos-y-muebles/cera-y-virutilla/43390617_45008163_83369891",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Pisos y Muebles",
+    "subcategoria": "Lustramuebles",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/pisos-y-muebles/lustramuebles/43390617_45008163_50204094",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Papeles",
+    "subcategoria": "Papel Higiénico",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/papeles/papel-higienico/43390617_72719306_32418994",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Papeles",
+    "subcategoria": "Toalla Papel",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/papeles/toalla-papel/43390617_72719306_42198737",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Papeles",
+    "subcategoria": "Papeles para Cocinar",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/papeles/papeles-para-cocinar/43390617_72719306_58991757",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Papeles",
+    "subcategoria": "Servilletas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/papeles/servilletas/43390617_72719306_16166608",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Papeles",
+    "subcategoria": "Pañuelos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/papeles/panuelos/43390617_72719306_85239901",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Desinfección",
+    "subcategoria": "Aerosoles Desinfectantes",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/desinfeccion/aerosoles-desinfectantes/43390617_57052803_75614758",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Desinfección",
+    "subcategoria": "Cloro",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/desinfeccion/cloro/43390617_57052803_94265323",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Desinfección",
+    "subcategoria": "Toalla Húmedas Desinfectantes",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/desinfeccion/toalla-humedas-desinfectantes/43390617_57052803_21008325",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Cuidado Calzado",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/cuidado-calzado/43390617_61764352_99985610",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Bolsas de Basura",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/bolsas-de-basura/43390617_61764352_96987954",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Bolsas Multiuso",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/bolsas-multiuso/43390617_61764352_28382301",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Envoltorios",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/envoltorios/43390617_61764352_17486012",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Paños y Mopas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/panos-y-mopas/43390617_61764352_82535168",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Esponjas y Guantes",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/esponjas-y-guantes/43390617_61764352_18064860",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Escobillones y Palas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/escobillones-y-palas/43390617_61764352_74663905",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Accesorios Aseo",
+    "subcategoria": "Fósforos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/accesorios-aseo/fosforos/43390617_61764352_97864899",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Ambientador Aerosol",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/ambientador-aerosol/43390617_32024397_64693597",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Ambientadores Automáticos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/ambientadores-automaticos/43390617_32024397_27006928",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Ambientadores Eléctricos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/ambientadores-electricos/43390617_32024397_73401333",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Ambientadores Gel",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/ambientadores-gel/43390617_32024397_40226375",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Ambientadores Toque",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/ambientadores-toque/43390617_32024397_60978553",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Ambientadores",
+    "subcategoria": "Desinfectantes Aerosol",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/ambientadores/desinfectantes-aerosol/43390617_32024397_84244549",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Moscas, mosquitos y zancudos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/moscas-mosquitos-y-zancudos/43390617_74938748_17176175",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Arañas y Cucarachas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/aranas-y-cucarachas/43390617_74938748_56928756",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Hormigas Pulgas y Garrapatas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/hormigas-pulgas-y-garrapatas/43390617_74938748_51106271",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Casa y jardin",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/casa-y-jardin/43390617_74938748_30330050",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Eléctricos y Tabletas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/electricos-y-tabletas/43390617_74938748_62241924",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Raticidas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/raticidas/43390617_74938748_97570812",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Repelentes",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/repelentes/43390617_74938748_38550225",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Polillas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/Polillas/43390617_74938748_55221911",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Insecticidas y Control de Plagas",
+    "subcategoria": "Todo Insectos",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/insecticidas-y-control-de-plagas/todo-insectos/43390617_74938748_20992823",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Ambientales",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/ambientales/43390617_56006489_11446605",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Bolsas y Envoltorios",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/bolsas-y-envoltorios/43390617_56006489_58661930",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Detergentes y Suavizantes",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/detergentes-y-suavizantes/43390617_56006489_93405033",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Limpiadores hogar",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/limpiadores-hogar/43390617_56006489_96809231",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Limpiadores Piso",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/limpiadores-piso/43390617_56006489_27078207",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Más Sustentables",
+    "subcategoria": "Papeles",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mas-sustentables/papeles/43390617_56006489_72633958",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Mascotas en Casa",
+    "subcategoria": "Limpieza y Desinfección",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mascotas-en-casa/limpieza-y-desinfeccion/43390617_43573441_61734328",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Mascotas en Casa",
+    "subcategoria": "Bolsas",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mascotas-en-casa/bolsas/43390617_43573441_01814928",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Mascotas en Casa",
+    "subcategoria": "Accesorios",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mascotas-en-casa/accesorios/43390617_43573441_34383398",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Limpieza y Aseo",
+    "grupo": "Mascotas en Casa",
+    "subcategoria": "Revisar Todo",
+    "url": "https://super.lider.cl/browse/limpieza-y-aseo/mascotas-en-casa/43390617_43573441",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Pañales y Toallas Húmedas",
+    "subcategoria": "Pañales",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/panales-y-toallas-humedas/panales/11780484_12671170_82649776",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Pañales y Toallas Húmedas",
+    "subcategoria": "Toallas Húmedas",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/panales-y-toallas-humedas/toallas-humedas/11780484_12671170_62518890",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Colados Picados y Aceites",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/colados-picados-y-aceites/11780484_23586822_54051415",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Cereales Jugos y Snacks",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/cereales-jugos-y-snacks/11780484_23586822_25882846",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Fórmulas y Suplementos",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/formulas-y-suplementos/11780484_23586822_14036163",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Accesorios para Comer",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/accesorios-para-comer/11780484_23586822_41433317",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Mamaderas Tetinas y Vasos",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/mamaderas-tetinas-y-vasos/11780484_23586822_71925836",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Alimentación y Lactancia",
+    "subcategoria": "Chupetes y Accesorios",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/alimentacion-y-lactancia/chupetes-y-accesorios/11780484_23586822_62165355",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Shampoo y Bálsamo",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/shampoo-y-balsamo/11780484_96645034_33464976",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Jabón",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/jabon/11780484_96645034_33865365",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Cremas y Aceites",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/cremas-y-aceites/11780484_96645034_57030571",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Colonias y Lociones",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/colonias-y-lociones/11780484_96645034_64397654",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Talcos y Pomadas",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/talcos-y-pomadas/11780484_96645034_48346309",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Accesorios Lactancia y Cuidado",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/accesorios-lactancia-y-cuidado/11780484_96645034_34843549",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Accesorios Baño",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/accesorios-bano/11780484_96645034_87629217",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Perfumería e Higiene",
+    "subcategoria": "Reivsar todo",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/perfumeria-e-higiene/11780484_96645034",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Centro de Actividades y Estimulación",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/centro-de-actividades-y-estimulacion/11780484_85214299_98170774",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Mordedores y Sonajeros",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/mordedores-y-sonajeros/11780484_85214299_86865170",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Coches y Sillas de Auto",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/coches-y-sillas-de-auto/11780484_85214299_70470202",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Cunas y Dormitorio",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/cunas-y-dormitorio/11780484_85214299_71173986",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Juguetes y Accesorios Baño",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/juguetes-y-accesorios-bano/11780484_85214299_97671494",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Actividades Bebé",
+    "subcategoria": "Accesorios y Seguridad",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/actividades-bebe/accesorios-y-seguridad/11780484_85214299_75609491",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Figuras de Acción y Coleccionables",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/figuras-de-accion-y-coleccionables/11780484_48411377_79231226",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Muñecas y Accesorios",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/munecas-y-accesorios/11780484_48411377_72747460",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Juegos de Mesa y Familiares",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/juegos-de-mesa-y-familiares/11780484_48411377_18736579",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Vehículos y Rodados",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/vehiculos-y-rodados/11780484_48411377_98832673",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Construcción y Bloques",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/construccion-y-bloques/11780484_48411377_20281112",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Pre Escolar e Infantiles",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/pre-escolar-e-infantiles/11780484_48411377_15807280",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Manualidades y Ciencia",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/manualidades-y-ciencia/11780484_48411377_74861030",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Juego de Roles y Disfraces",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/juego-de-roles-y-disfraces/11780484_48411377_76152972",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Juegos de Exterior",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/juegos-de-exterior/11780484_48411377_91982079",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Juguetería",
+    "subcategoria": "Lanzadores",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/jugueteria/lanzadores/11780484_48411377_34645991",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Ropa de Bebé",
+    "subcategoria": "Textil Bebé",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/ropa-de-bebe/textil-bebe/11780484_75259820_13653943",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Ropa de Bebé",
+    "subcategoria": "Accesorios Bebé",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/ropa-de-bebe/accesorios-bebe/11780484_75259820_39565084",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Mundo Bebé y Juguetería",
+    "grupo": "Ropa de Bebé",
+    "subcategoria": "Vestuario Bebé",
+    "url": "https://super.lider.cl/browse/mundo-bebe-y-jugueteria/ropa-de-bebe/vestuario-bebe/11780484_75259820_61468915",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Variedad",
+    "subcategoria": "Bombones y otros",
+    "url": "https://super.lider.cl/browse/chocolates/variedad/bombones-y-otros/29989562_94850100_10976520",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Variedad",
+    "subcategoria": "Mazapán y turrones",
+    "url": "https://super.lider.cl/browse/chocolates/variedad/mazapan-y-turrones/29989562_94850100_85381898",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Variedad",
+    "subcategoria": "Tableta con agregado",
+    "url": "https://super.lider.cl/browse/chocolates/variedad/tableta-con-agregado/29989562_94850100_93610272",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Variedad",
+    "subcategoria": "Tableta maciza",
+    "url": "https://super.lider.cl/browse/chocolates/variedad/tableta-maciza/29989562_94850100_93521730",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Variedad",
+    "subcategoria": "Tableta rellena",
+    "url": "https://super.lider.cl/browse/chocolates/variedad/tableta-rellena/29989562_94850100_40073187",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Tipos",
+    "subcategoria": "Bitter",
+    "url": "https://super.lider.cl/browse/chocolates/tipos/bitter/29989562_39577250_78729742",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Tipos",
+    "subcategoria": "Blanco",
+    "url": "https://super.lider.cl/browse/chocolates/tipos/blanco/29989562_39577250_94319913",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Chocolates",
+    "grupo": "Tipos",
+    "subcategoria": "Con leche",
+    "url": "https://super.lider.cl/browse/chocolates/tipos/con-leche/29989562_39577250_29502470",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Fruta Colación",
+    "subcategoria": "Compotas",
+    "url": "https://super.lider.cl/browse/colaciones/fruta-colacion/compotas/49858221_82147941_69034164",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Fruta Colación",
+    "subcategoria": "Fruta Picada",
+    "url": "https://super.lider.cl/browse/colaciones/fruta-colacion/fruta-picada/49858221_82147941_49485974",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Barritas y cereales",
+    "subcategoria": "Barritas Proteina y Veganas",
+    "url": "https://super.lider.cl/browse/colaciones/barritas-y-cereales/barritas-proteina-y-veganas/49858221_71008317_64381614",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Barritas y cereales",
+    "subcategoria": "Barritas Cereal",
+    "url": "https://super.lider.cl/browse/colaciones/barritas-y-cereales/barritas-cereal/49858221_71008317_76906531",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Barritas y cereales",
+    "subcategoria": "Cereales Colación",
+    "url": "https://super.lider.cl/browse/colaciones/barritas-y-cereales/cereales-colacion/49858221_71008317_24442358",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Galletas y Snack colación",
+    "subcategoria": "Galletas Colación",
+    "url": "https://super.lider.cl/browse/colaciones/galletas-y-snack-colacion/galletas-colacion/49858221_84316329_15554075",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Galletas y Snack colación",
+    "subcategoria": "Alfajores",
+    "url": "https://super.lider.cl/browse/colaciones/galletas-y-snack-colacion/alfajores/49858221_84316329_65515799",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Galletas y Snack colación",
+    "subcategoria": "Bizcochos",
+    "url": "https://super.lider.cl/browse/colaciones/galletas-y-snack-colacion/bizcochos/49858221_84316329_10933846",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Galletas y Snack colación",
+    "subcategoria": "Galletones",
+    "url": "https://super.lider.cl/browse/colaciones/galletas-y-snack-colacion/galletones/49858221_84316329_17281342",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Jugos Colación",
+    "subcategoria": "Jugos Light y Aguas Saborizadas",
+    "url": "https://super.lider.cl/browse/colaciones/jugos-colacion/jugos-light-y-aguas-saborizadas/49858221_87081691_19874809",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Jugos Colación",
+    "subcategoria": "Jugos Regulares",
+    "url": "https://super.lider.cl/browse/colaciones/jugos-colacion/jugos-regulares/49858221_87081691_68575053",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Leches Colación",
+    "subcategoria": "Saborizadas",
+    "url": "https://super.lider.cl/browse/colaciones/leches-colacion/saborizadas/49858221_52536805_37350627",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Leches Colación",
+    "subcategoria": "Sin Lactosa Vegetales y Proteínas",
+    "url": "https://super.lider.cl/browse/colaciones/leches-colacion/sin-lactosa-vegetales-y-proteinas/49858221_52536805_61477831",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Batidos",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/batidos/49858221_10191488_73231020",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Trozos",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/trozos/49858221_10191488_80833264",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Infantiles",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/infantiles/49858221_10191488_25393311",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Proteina",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/proteina/49858221_10191488_95052794",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Sin Lactosa",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/sin-lactosa/49858221_10191488_17831070",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Probióticos",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/probioticos/49858221_10191488_79786337",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Formato Familiar",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/formato-familiar/49858221_10191488_15620541",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Salud y Bienestar",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/salud-y-bienestar/49858221_10191488_90804175",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Base Vegetal",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/base-vegetal/49858221_10191488_43019893",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Colaciones",
+    "grupo": "Yoghurt",
+    "subcategoria": "Natural",
+    "url": "https://super.lider.cl/browse/colaciones/yoghurt/natural/49858221_10191488_99568026",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Cóctel",
+    "subcategoria": "Empanadas y Quiches",
+    "url": "https://super.lider.cl/browse/platos-preparados/coctel/empanadas-y-quiches/17061702_15270271_37018177",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Cóctel",
+    "subcategoria": "Pastas Untables y Hummus",
+    "url": "https://super.lider.cl/browse/platos-preparados/coctel/pastas-untables-y-hummus/17061702_15270271_36649414",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Cóctel",
+    "subcategoria": "Pizzas y Pizzetas",
+    "url": "https://super.lider.cl/browse/platos-preparados/coctel/pizzas-y-pizzetas/17061702_15270271_81171393",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Cóctel",
+    "subcategoria": "Otros",
+    "url": "https://super.lider.cl/browse/platos-preparados/coctel/otros/17061702_15270271_96121459",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Para Terminar en Casa",
+    "subcategoria": "Masas Refrigeradas",
+    "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/masas-refrigeradas/17061702_90708594_33079299",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Para Terminar en Casa",
+    "subcategoria": "Pastas Refrigeradas",
+    "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/pastas-refrigeradas/17061702_90708594_15351152",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Para Terminar en Casa",
+    "subcategoria": "Verduras Congeladas",
+    "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/verduras-congeladas/17061702_90708594_43886800",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Familiar",
+    "subcategoria": "Lasañas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/lasanas/17061702_45518396_56878097",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Familiar",
+    "subcategoria": "Pizzas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/pizzas/17061702_45518396_86067018",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Familiar",
+    "subcategoria": "Proteínas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/proteinas/17061702_45518396_80819681",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Familiar",
+    "subcategoria": "Quiches y Tortillas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/quiches-y-tortillas/17061702_45518396_74728975",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Individuales",
+    "subcategoria": "Empanadas y Sandwich",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/empanadas-y-sandwich/17061702_65983364_70470969",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Individuales",
+    "subcategoria": "Ensaladas y Sopas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/ensaladas-y-sopas/17061702_65983364_31794811",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Individuales",
+    "subcategoria": "Lasañas y Pastas",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/lasanas-y-pastas/17061702_65983364_46207535",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos Individuales",
+    "subcategoria": "Platos de Fondo",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/platos-de-fondo/17061702_65983364_12084045",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Platos Listos",
+    "subcategoria": "Pollo Asado",
+    "url": "https://super.lider.cl/browse/platos-preparados/platos-listos/pollo-asado/17061702_32270282_10079678",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Postres",
+    "subcategoria": "Familiares",
+    "url": "https://super.lider.cl/browse/platos-preparados/postres/familiares/17061702_91800486_15690691",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Postres",
+    "subcategoria": "Individuales",
+    "url": "https://super.lider.cl/browse/platos-preparados/postres/individuales/17061702_91800486_50980443",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Platos Preparados",
+    "grupo": "Postres",
+    "subcategoria": "Ir a la Categoría",
+    "url": "https://super.lider.cl/content/platos-preparados/17061702",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Ollas Sartenes y Baterías de Cocina",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/ollas-sartenes-y-baterias-de-cocina/24339485_51854813_57298360",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Fuentes Asaderas y Moldes",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/fuentes-asaderas-y-moldes/24339485_51854813_42696259",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Teteras y Lecheros",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/teteras-y-lecheros/24339485_51854813_20354079",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Herméticos y Frascos",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/hermeticos-y-frascos/24339485_51854813_45031335",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Utensilios y Accesorios de Cocina",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/utensilios-y-accesorios-de-cocina/24339485_51854813_56808847",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Cuchillos y Tablas",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/cuchillos-y-tablas/24339485_51854813_38219860",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Cocina",
+    "subcategoria": "Textil Cocina",
+    "url": "https://super.lider.cl/browse/hogar/menaje-cocina/textil-cocina/24339485_51854813_50062216",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Juegos de Loza",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/juegos-de-loza/24339485_83561084_20455296",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Vasos, Copas y Jarros",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/vasos-copas-y-jarros/24339485_83561084_35475209",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Tazones y Mugs",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/tazones-y-mugs/24339485_83561084_10351000",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Termos y Botellas",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/termos-y-botellas/24339485_83561084_13166220",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Cuchillería",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/cuchilleria/24339485_83561084_97411122",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Manteles e Individuales",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/manteles-e-individuales/24339485_83561084_59342103",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Menaje Comedor",
+    "subcategoria": "Accesorios Mesa",
+    "url": "https://super.lider.cl/browse/hogar/menaje-comedor/accesorios-mesa/24339485_83561084_24268309",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Velas",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/velas/24339485_98345941_35100872",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Marcos para Fotos",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/marcos-para-fotos/24339485_98345941_50621900",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Decoración",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/decoracion/24339485_98345941_39414400",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Muebles",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/muebles/24339485_98345941_28249607",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Alfombras",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/alfombras/24339485_98345941_50767681",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Cortinas",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/cortinas/24339485_98345941_47136738",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Muebles y Decoración",
+    "subcategoria": "Lámparas",
+    "url": "https://super.lider.cl/browse/hogar/muebles-y-decoracion/lamparas/24339485_98345941_95997106",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Cajas Organizadoras",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/cajas-organizadoras/24339485_47664950_47793479",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Colgadores",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/colgadores/24339485_47664950_69957500",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Basureros y Papeleros",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/basureros-y-papeleros/24339485_47664950_54351986",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Tendederos, Tablas para Planchar y Accesorios de Planchado",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/tendederos-tablas-para-planchar-y-accesorios-de-planchado/24339485_47664950_15861075",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Cestos, Canastos y Accesorios de lavado",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/cestos-canastos-y-accesorios-de-lavado/24339485_47664950_94613965",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Organización",
+    "subcategoria": "Repisas y Carros",
+    "url": "https://super.lider.cl/browse/hogar/organizacion/repisas-y-carros/24339485_47664950_56902844",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Camas y Colchones",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/camas-y-colchones/24339485_72053831_22786304",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Cubrecolchón",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/cubrecolchon/24339485_72053831_42678822",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Sábanas",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/sabanas/24339485_72053831_98963221",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Quilts y Cubrecamas",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/quilts-y-cubrecamas/24339485_72053831_77947833",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Plumones",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/plumones/24339485_72053831_99756661",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Frazadas y Mantas",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/frazadas-y-mantas/24339485_72053831_95537082",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Dormitorio",
+    "subcategoria": "Almohadas y Cojines de Cama",
+    "url": "https://super.lider.cl/browse/hogar/dormitorio/almohadas-y-cojines-de-cama/24339485_72053831_72963956",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Baño",
+    "subcategoria": "Accesorios de Baño",
+    "url": "https://super.lider.cl/browse/hogar/bano/accesorios-de-bano/24339485_73420017_12453539",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Baño",
+    "subcategoria": "Cortinas de Baño",
+    "url": "https://super.lider.cl/browse/hogar/bano/cortinas-de-bano/24339485_73420017_29704724",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Baño",
+    "subcategoria": "Toallas y Pisos de Baño",
+    "url": "https://super.lider.cl/browse/hogar/bano/toallas-y-pisos-de-bano/24339485_73420017_82127617",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Terraza",
+    "subcategoria": "Terraza, Jardin y Piscina",
+    "url": "https://super.lider.cl/browse/hogar/terraza/terraza-jardin-y-piscina/24339485_08770197_91572070",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Terraza",
+    "subcategoria": "Accesorios mesa y cocina",
+    "url": "https://super.lider.cl/browse/hogar/terraza/accesorios-mesa-y-cocina/24339485_08770197_44762584",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Terraza",
+    "subcategoria": "Camping y Outdoor",
+    "url": "https://super.lider.cl/browse/hogar/terraza/camping-y-outdoor/24339485_08770197_11982714",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Hogar",
+    "grupo": "Terraza",
+    "subcategoria": "Reviar Todo",
+    "url": "https://super.lider.cl/browse/hogar/terraza/24339485_08770197",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Cuidado de Jardín",
+    "subcategoria": "Herramientas de Jardín",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/cuidado-de-jardin/herramientas-de-jardin/94001531_82077559_37011719",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Cuidado de Jardín",
+    "subcategoria": "Riego",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/cuidado-de-jardin/riego/94001531_82077559_92944346",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Cuidado de Jardín",
+    "subcategoria": "Tierra y Fertilizantes",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/cuidado-de-jardin/tierra-y-fertilizantes/94001531_82077559_18230775",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Decoración de Jardín",
+    "subcategoria": "Iluminación Exterior",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/decoracion-de-jardin/iluminacion-exterior/94001531_23224562_24306442",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Decoración de Jardín",
+    "subcategoria": "Maceteros",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/decoracion-de-jardin/maceteros/94001531_23224562_81826926",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Decoración de Jardín",
+    "subcategoria": "Plantas Artificiales",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/decoracion-de-jardin/plantas-artificiales/94001531_23224562_16020227",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Mantenimiento de Piscina",
+    "subcategoria": "Cloro",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/mantenimiento-de-piscina/cloro/94001531_97701300_62679270",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Mantenimiento de Piscina",
+    "subcategoria": "Limpieza Piscina",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/mantenimiento-de-piscina/limpieza-piscina/94001531_97701300_38159726",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Parrillas y Accesorios",
+    "subcategoria": "Accesorios Parrilla",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/parrillas-y-accesorios/accesorios-parrilla/94001531_40190408_91001735",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Parrillas y Accesorios",
+    "subcategoria": "Carbón y Pellet",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/parrillas-y-accesorios/carbon-y-pellet/94001531_40190408_82754886",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Parrillas y Accesorios",
+    "subcategoria": "Parrillas",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/parrillas-y-accesorios/parrillas/94001531_40190408_47888221",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "EXPERT GARDENER",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/conoce-nuestras-marcas/expert-gardener/94001531_41805544_73266946",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "EXPERT GRILL",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/conoce-nuestras-marcas/expert-grill/94001531_41805544_43357080",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Parrillas y Jardín",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "LIDER",
+    "url": "https://super.lider.cl/browse/parrillas-y-jardin/conoce-nuestras-marcas/lider/94001531_41805544_86520007",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Aire Libre",
+    "subcategoria": "Camping y Outdoor",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/aire-libre/camping-y-outdoor/24575391_32114241_77860638",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Aire Libre",
+    "subcategoria": "Piscinas y Náuticos",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/aire-libre/piscinas-y-nauticos/24575391_32114241_69559728",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Deporte y Fitness",
+    "subcategoria": "Bicicletas y Accesorios",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/deporte-y-fitness/bicicletas-y-accesorios/24575391_66564275_27637247",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Deporte y Fitness",
+    "subcategoria": "Disciplinas",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/deporte-y-fitness/disciplinas/24575391_66564275_45369838",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Deporte y Fitness",
+    "subcategoria": "Fitness",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/deporte-y-fitness/fitness/24575391_66564275_45119751",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Deporte y Aire Libre",
+    "grupo": "Deporte y Fitness",
+    "subcategoria": "Maletas y Bolsos",
+    "url": "https://super.lider.cl/browse/deporte-y-aire-libre/deporte-y-fitness/maletas-y-bolsos/24575391_66564275_48930169",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Básico Cóctel",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/basico-coctel/34941056_22390554_19277717",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Celebraciones Ecológico",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/celebraciones-ecologico/34941056_22390554_67315686",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Celebraciones Temáticas Adulto",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/celebraciones-tematicas-adulto/34941056_22390554_89810145",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Celebraciones Temáticas Infantil",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/celebraciones-tematicas-infantil/34941056_22390554_59704779",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Disfraces",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/disfraces/34941056_22390554_15631578",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Globos",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/globos/34941056_22390554_73591613",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Pack Celebraciones",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/pack-celebraciones/34941056_22390554_33024614",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Piñatas",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/pinatas/34941056_22390554_36134159",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Platos Vasos y Cubiertos",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/platos-vasos-y-cubiertos/34941056_22390554_65532298",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Cumpleaños y Cotillón",
+    "subcategoria": "Velas",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/cumpleanos-y-cotillon/velas/34941056_22390554_54777862",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Artes Plásticas y Manualidades",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/artes-plasticas-y-manualidades/34941056_39708719_21403749",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Artículos de Oficina",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/articulos-de-oficina/34941056_39708719_83387070",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Blocks y Bolsones",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/blocks-y-bolsones/34941056_39708719_43882053",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Carpetas y Archivadores",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/carpetas-y-archivadores/34941056_39708719_80593475",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Cuadernos",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/cuadernos/34941056_39708719_42075467",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Escritura",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/escritura/34941056_39708719_49012408",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Mochilas y Estuches",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/mochilas-y-estuches/34941056_39708719_64497754",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Pegamentos y Adhesivos",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/pegamentos-y-adhesivos/34941056_39708719_54499965",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Librería",
+    "subcategoria": "Planificación y Organización",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libreria/planificacion-y-organizacion/34941056_39708719_87044859",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Libros",
+    "subcategoria": "Libros para Colorear",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libros/libros-para-colorear/34941056_28369676_75912642",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Libros",
+    "subcategoria": "Cuentos, Novelas y Otros",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libros/cuentos-novelas-y-otros/34941056_28369676_12691019",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Libros",
+    "subcategoria": "Textos Escolares y Actividades",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/libros/textos-escolares-y-actividades/34941056_28369676_57268066",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "GREAT VALUE",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/great-value/34941056_70594038_91632836",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "HELLO HOBBY",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/hello-hobby/34941056_70594038_74303514",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "HOLIDAY TIME",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/holiday-time/34941056_70594038_35610554",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "LIDER",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/lider/34941056_70594038_71260884",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "PEN AND GEAR",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/pen-and-gear/34941056_70594038_77081048",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Marcas Destacadas",
+    "subcategoria": "WAY TO CELEBRATE",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/marcas-destacadas/way-to-celebrate/34941056_70594038_21572096",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Regalería",
+    "subcategoria": "Set de Regalos Infantil",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/regaleria/set-de-regalos-infantil/34941056_86790782_39790385",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Regalería",
+    "subcategoria": "Set de Regalos Adulto",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/regaleria/set-de-regalos-adulto/34941056_86790782_79448705",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Regalería",
+    "subcategoria": "Bolsas Papeles y Cintas de regalo",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/regaleria/bolsas-papeles-y-cintas-de-regalo/34941056_86790782_48821102",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Librería y Cumpleaños",
+    "grupo": "Regalería",
+    "subcategoria": "Bolsas reutilizables",
+    "url": "https://super.lider.cl/browse/libreria-y-cumpleanos/regaleria/bolsas-reutilizables/34941056_86790782_23955071",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Adhesivos y Sujetadores",
+    "subcategoria": "Adhesivos Blandos y Duros",
+    "url": "https://super.lider.cl/browse/ferreteria/adhesivos-y-sujetadores/adhesivos-blandos-y-duros/65208759_88938693_39573295",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Adhesivos y Sujetadores",
+    "subcategoria": "Cintas",
+    "url": "https://super.lider.cl/browse/ferreteria/adhesivos-y-sujetadores/cintas/65208759_88938693_81194802",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Adhesivos y Sujetadores",
+    "subcategoria": "Ganchos",
+    "url": "https://super.lider.cl/browse/ferreteria/adhesivos-y-sujetadores/ganchos/65208759_88938693_28996623",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Adhesivos y Sujetadores",
+    "subcategoria": "Selladores",
+    "url": "https://super.lider.cl/browse/ferreteria/adhesivos-y-sujetadores/selladores/65208759_88938693_45348971",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Almacenamiento y Organización",
+    "subcategoria": "Cajas de Herramientas y Organizadores",
+    "url": "https://super.lider.cl/browse/ferreteria/almacenamiento-y-organizacion/cajas-de-herramientas-y-organizadores/65208759_16763422_36722526",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Almacenamiento y Organización",
+    "subcategoria": "Escalas y Taburetes",
+    "url": "https://super.lider.cl/browse/ferreteria/almacenamiento-y-organizacion/escalas-y-taburetes/65208759_16763422_59481529",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Herramientas",
+    "subcategoria": "Herramientas Eléctricas",
+    "url": "https://super.lider.cl/browse/ferreteria/herramientas/herramientas-electricas/65208759_64670909_99262510",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "url": "https://super.lider.cl/browse/ferreteria/herramientas/herramientas-manuales/65208759_64670909_68409072",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Iluminación y Electricidad",
+    "subcategoria": "Alargadores y Enchufes",
+    "url": "https://super.lider.cl/browse/ferreteria/iluminacion-y-electricidad/alargadores-y-enchufes/65208759_57062095_38423448",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Iluminación y Electricidad",
+    "subcategoria": "Ampolletas",
+    "url": "https://super.lider.cl/browse/ferreteria/iluminacion-y-electricidad/ampolletas/65208759_57062095_18536850",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Iluminación y Electricidad",
+    "subcategoria": "Velas y Luces de Emergencia",
+    "url": "https://super.lider.cl/browse/ferreteria/iluminacion-y-electricidad/velas-y-luces-de-emergencia/65208759_57062095_71580596",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Selecciona tu Proyecto",
+    "subcategoria": "Accesorios Baño",
+    "url": "https://super.lider.cl/browse/ferreteria/selecciona-tu-proyecto/accesorios-bano/65208759_51995310_49473847",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Selecciona tu Proyecto",
+    "subcategoria": "Pintura y Accesorio",
+    "url": "https://super.lider.cl/browse/ferreteria/selecciona-tu-proyecto/pintura-y-accesorio/65208759_51995310_59588237",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "HYPER TOUGH",
+    "url": "https://super.lider.cl/browse/ferreteria/conoce-nuestras-marcas/hyper-tough/65208759_65554299_52114174",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Ferretería",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "GREAT VALUE",
+    "url": "https://super.lider.cl/browse/ferreteria/conoce-nuestras-marcas/great-value/65208759_65554299_42718829",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Accesorios",
+    "subcategoria": "Accesorios Exterior",
+    "url": "https://super.lider.cl/browse/automovil/accesorios/accesorios-exterior/27137192_62612669_23490438",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Accesorios",
+    "subcategoria": "Accesorios Interior",
+    "url": "https://super.lider.cl/browse/automovil/accesorios/accesorios-interior/27137192_62612669_60521460",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Mantenimiento del Automóvil",
+    "subcategoria": "Aromatizantes",
+    "url": "https://super.lider.cl/browse/automovil/mantenimiento-del-automovil/aromatizantes/27137192_48862818_78375531",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Mantenimiento del Automóvil",
+    "subcategoria": "Herramientas y Seguridad",
+    "url": "https://super.lider.cl/browse/automovil/mantenimiento-del-automovil/herramientas-y-seguridad/27137192_48862818_17854045",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Mantenimiento del Automóvil",
+    "subcategoria": "Limpieza y Mantenimiento",
+    "url": "https://super.lider.cl/browse/automovil/mantenimiento-del-automovil/limpieza-y-mantenimiento/27137192_48862818_52537699",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Mantenimiento del Automóvil",
+    "subcategoria": "Líquidos y Lubricantes",
+    "url": "https://super.lider.cl/browse/automovil/mantenimiento-del-automovil/liquidos-y-lubricantes/27137192_48862818_93100418",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Automóvil",
+    "grupo": "Conoce Nuestras Marcas",
+    "subcategoria": "AUTODRIVE",
+    "url": "https://super.lider.cl/browse/automovil/conoce-nuestras-marcas/autodrive/27137192_48862818_52970174",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Vestuario Mujer",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/vestuario-mujer/31963986_76395294_74899158",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Vestuario Hombre",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/vestuario-hombre/31963986_76395294_39247805",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Vestuario Infantil",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/vestuario-infantil/31963986_76395294_58090411",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Vestuario Bebé",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/vestuario-bebe/31963986_76395294_38515026",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Calzado",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/calzado/31963986_76395294_32121016",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Calcetines",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/calcetines/31963986_76395294_25952666",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Ropa Interior",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/ropa-interior/31963986_76395294_28514237",
+    "estado": "pendiente_otro_lote"
+  },
+  {
+    "categoria": "Vestuario",
+    "grupo": "Vestuario",
+    "subcategoria": "Pijamas",
+    "url": "https://super.lider.cl/browse/vestuario/vestuario/pijamas/31963986_76395294_51562447",
+    "estado": "pendiente_otro_lote"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "estado": "control_humano",
+  "ruta": "Cuidado adulto mayor",
+  "pagina_pendiente": 2,
+  "url_objetivo": "https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/8527299_4512281?facet=retailer_type%3ALider&page=2&affinityOverride=default",
+  "tab_id": "1",
+  "timestamp_utc": "2026-10-31T16:10:49.801Z",
+  "referencia_comuna": "Peñalolén",
+  "referencia_modalidad": "despacho",
+  "comuna_ui_al_retomar": "La Reina",
+  "consolidado_preservado": 9272,
+  "capturas_diarias": false,
+  "incidencias_previas_conservadas": true
+}

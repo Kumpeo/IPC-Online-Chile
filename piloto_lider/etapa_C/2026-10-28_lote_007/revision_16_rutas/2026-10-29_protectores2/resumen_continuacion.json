@@ -1,0 +1,59 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_reconocimiento_toallas",
+  "codigos_nuevos": 11,
+  "observaciones_continuacion": 134,
+  "codigos_distintos_observados": 134,
+  "consolidado_anterior": 9250,
+  "consolidado_vigente": 9261,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T18:44:06.784Z",
+    "estado": "control_humano_reconocimiento_toallas",
+    "ruta": "Protección femenina; Toalla higiénicas pendiente de abrir",
+    "pagina": 1,
+    "tab_id": "2",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025",
+    "filtro_Lider_pendiente_de_reaplicar": true
+  },
+  "capturas_diarias_programadas": false,
+  "rutas_visitadas": [
+    {
+      "ruta_actual_id": "8527299_19561025_2706136",
+      "etiqueta": "Protectores diarios",
+      "subcategoria": "Protectores diarios",
+      "indice_ruta_antecedente": 14,
+      "codigos_observados_acumulados": 153,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "totales_anunciados_observados": [
+        165
+      ],
+      "ultimo_total": 165,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Tampones solo parte del antecedente combinado Toallas y Tampones; no cierra ruta antigua"
+    },
+    {
+      "ruta_actual_id": "8527299_19561025_5286645",
+      "etiqueta": "Tampones",
+      "subcategoria": "Tampones",
+      "indice_ruta_antecedente": 15,
+      "codigos_observados_acumulados": 21,
+      "paginas_con_tarjetas": [
+        1
+      ],
+      "totales_anunciados_observados": [
+        21
+      ],
+      "ultimo_total": 21,
+      "estado": "conteo_coincidente_subruta; homologacion_antecedente_pendiente",
+      "nota": "Tampones solo parte del antecedente combinado Toallas y Tampones; no cierra ruta antigua"
+    }
+  ]
+}

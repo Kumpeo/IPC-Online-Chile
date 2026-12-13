@@ -1,0 +1,463 @@
+[
+  {
+    "indice": 0,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Jamón de Pavo y Pollo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-de-pavo-y-pollo/45669105_22196003_63106879",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 28,
+    "codigos_observados": 28
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Jamón de Cerdo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-de-cerdo/45669105_22196003_48154606",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas_publicadas_pendientes": [
+      "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-de-cerdo/45669105_22196003_48154606?page=2"
+    ]
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Mortadela y Otros",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/mortadela-y-otros/45669105_22196003_85629212",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 17,
+    "codigos_observados": 17,
+    "paginas": 1
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Jamón Serrano y Otros",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-serrano-y-otros/45669105_22196003_91159475",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 31,
+    "codigos_observados": 31,
+    "paginas": 1
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Salame y Tocino",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/salame-y-tocino/45669105_22196003_13641579",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 35,
+    "codigos_observados": 35,
+    "paginas": 1
+  },
+  {
+    "indice": 5,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Patés",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/pates/45669105_22196003_13863897",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 28,
+    "codigos_observados": 28,
+    "paginas": 1
+  },
+  {
+    "indice": 6,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Salchichas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/salchichas/45669105_22196003_42978581",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 40,
+    "codigos_observados": 40,
+    "paginas": 1
+  },
+  {
+    "indice": 7,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Fiambres y Embutidos",
+      "subcategoria": "Parrilleros",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/parrilleros/45669105_22196003_21842317",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 72,
+    "codigos_observados": 36,
+    "paginas": 2
+  },
+  {
+    "indice": 8,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Blanca",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/blanca/45669105_39354732_67846210",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 31,
+    "codigos_observados": 21,
+    "paginas": 1
+  },
+  {
+    "indice": 9,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "En Polvo",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/en-polvo/45669105_39354732_60000386",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 43,
+    "codigos_observados": 59,
+    "paginas": 1
+  },
+  {
+    "indice": 10,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Leche sin Lactosa",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/leche-sin-lactosa/45669105_39354732_55540378",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 33,
+    "codigos_observados": 41,
+    "paginas": 1
+  },
+  {
+    "indice": 11,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Individuales",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/individuales/45669105_39354732_42678608",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 46,
+    "codigos_observados": 30,
+    "paginas": 2
+  },
+  {
+    "indice": 12,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Saborizadas",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/saborizadas/45669105_39354732_51230408",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 42,
+    "codigos_observados": 25,
+    "paginas": 1
+  },
+  {
+    "indice": 13,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Saborizantes",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/saborizantes/45669105_39354732_22417433",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 36,
+    "codigos_observados": 22,
+    "paginas": 1
+  },
+  {
+    "indice": 14,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Leche Cultivada",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/leche-cultivada/45669105_39354732_94089240",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 22,
+    "codigos_observados": 26,
+    "paginas": 1
+  },
+  {
+    "indice": 15,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Leche",
+      "subcategoria": "Bebidas Vegetales",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/leche/bebidas-vegetales/45669105_39354732_11571591",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 19,
+    "codigos_observados": 27,
+    "paginas": 1
+  },
+  {
+    "indice": 16,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Almendra",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/almendra/45669105_53011137_35310704",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 13,
+    "codigos_observados": 13,
+    "paginas": 1
+  },
+  {
+    "indice": 17,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Coco",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/coco/45669105_53011137_38679735",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 3,
+    "codigos_observados": 3,
+    "paginas": 1
+  },
+  {
+    "indice": 18,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Avena",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/avena/45669105_53011137_81935028",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 8,
+    "codigos_observados": 8,
+    "paginas": 1
+  },
+  {
+    "indice": 19,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Soya",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/soya/45669105_53011137_42950425",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 4,
+    "codigos_observados": 4,
+    "paginas": 1
+  },
+  {
+    "indice": 20,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Arroz",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/arroz/45669105_53011137_50439586",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 5,
+    "codigos_observados": 5,
+    "paginas": 1
+  },
+  {
+    "indice": 21,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Chocolate",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/chocolate/45669105_53011137_94991010",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 4,
+    "codigos_observados": 4,
+    "paginas": 1
+  },
+  {
+    "indice": 22,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Bebidas Vegetales",
+      "subcategoria": "Otras Bebidas Vegetales",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/bebidas-vegetales/otras-bebidas-vegetales/45669105_53011137_56946828",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 24,
+    "codigos_observados": 24,
+    "paginas": 1
+  },
+  {
+    "indice": 23,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Batidos",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/batidos/45669105_59066660_24871675",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 89,
+    "codigos_observados": 43,
+    "paginas": 3
+  },
+  {
+    "indice": 24,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Trozos",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/trozos/45669105_59066660_12258832",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 32,
+    "codigos_observados": 32,
+    "paginas": 1
+  },
+  {
+    "indice": 25,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Infantiles",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/infantiles/45669105_59066660_76245301",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 48,
+    "codigos_observados": 29,
+    "paginas": 2
+  },
+  {
+    "indice": 26,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Proteina",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/proteina/45669105_59066660_20390000",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 44,
+    "codigos_observados": 44,
+    "paginas": 1
+  },
+  {
+    "indice": 27,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Sin Lactosa",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/sin-lactosa/45669105_59066660_73965460",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 27,
+    "codigos_observados": 27,
+    "paginas": 1
+  },
+  {
+    "indice": 28,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Probióticos",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/probioticos/45669105_59066660_74270296",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 25,
+    "codigos_observados": 25,
+    "paginas": 1
+  },
+  {
+    "indice": 29,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Formato Familiar",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/formato-familiar/45669105_59066660_14769204",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": null,
+    "codigos_observados": 12,
+    "paginas": 1
+  },
+  {
+    "indice": 30,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Salud y Bienestar",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/salud-y-bienestar/45669105_59066660_27805453",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 26,
+    "codigos_observados": 26,
+    "paginas": 1
+  },
+  {
+    "indice": 31,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Base Vegetal",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/base-vegetal/45669105_59066660_80416783",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "total_anunciado": 3,
+    "codigos_observados": 3,
+    "paginas": 1
+  },
+  {
+    "indice": 32,
+    "ruta": {
+      "categoria": "Lácteos, Fiambrería y Huevos",
+      "grupo": "Yoghurt",
+      "subcategoria": "Natural",
+      "url": "https://super.lider.cl/browse/frescos-y-lacteos/yoghurt/natural/45669105_59066660_92081883",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "total_anunciado": 10,
+    "codigos_observados": 11,
+    "paginas": 1
+  }
+]

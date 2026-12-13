@@ -1,0 +1,1019 @@
+[
+  {
+    "codigo_fuente": "00068113100206",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00068113105947",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00069702950518",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00104183842387",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00104183842952",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00301426027926",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00421020108297",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00506092668054",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00690208860382",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043512736",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043513054",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043514379",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043524126",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750630984362",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954604985",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954605611",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954606677",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954607940",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954666698",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954668378",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954669373",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750954669502",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770201063120",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770203197639",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770203543244",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00779464017116",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00779464017273",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00779464017321",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780466342000",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780466342032",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490000033",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490000052",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490000061",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490000091",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490000097",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492554380",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492554381",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780500032357",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780500032381",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780500032489",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102403080",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102403582",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102407300",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102407816",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102407817",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102411612",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102413610",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789102413620",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_4526384"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789115010096",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789600949858",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789600949879",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789601551618",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_1746899"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789601552773",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00871716364825",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00893483913558",
+    "categoria_madre_id": "8527299_65867441",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_65867441_3882884"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00007704300221",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00068113110950",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00104183843512",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00354962000750",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00354962100784",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492000306",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378",
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492001044",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492001216",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378",
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492023023",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378",
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780492035083",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_3941378",
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780494501134",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780494503309",
+    "categoria_madre_id": "8527299_49167692",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_49167692_9425433"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00088585670771",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00400580013766",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00400590076455",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00400600029133",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043514743",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043523233",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043523299",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043524934",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750043525910",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750105634409",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750630989347",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750955296259",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202615819",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202616146",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202617836",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_5286645"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202619625",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202704409",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136",
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770202742928",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00770242596177",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00775918501170",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136",
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780460354325",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780490700396",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780494501720",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780494501771",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780650096102",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780650096171",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780960401736",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136",
+      "8527299_19561025_1278038"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00789600755255",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00841113501124",
+    "categoria_madre_id": "8527299_19561025",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_19561025_2706136"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00002571567856",
+    "categoria_madre_id": "8527299_2519590",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_2519590_3548870"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00104183842988",
+    "categoria_madre_id": "8527299_2519590",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_2519590_3548870"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00750105454289",
+    "categoria_madre_id": "8527299_2519590",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_2519590_3548870"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780494501040",
+    "categoria_madre_id": "8527299_2519590",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_2519590_3548870"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  },
+  {
+    "codigo_fuente": "00780654500000",
+    "categoria_madre_id": "8527299_2519590",
+    "tipo_relacion_propuesta": "pertenencia_derivada_por_subcategoria",
+    "evidencia_rutas_hijas": [
+      "8527299_2519590_3548870"
+    ],
+    "observado_directamente_en_madre": false,
+    "aplicada_a_base": false
+  }
+]

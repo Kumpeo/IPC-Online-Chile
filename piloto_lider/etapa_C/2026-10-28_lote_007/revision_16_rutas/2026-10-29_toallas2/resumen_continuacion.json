@@ -1,0 +1,153 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_cuidado_bucal_pagina9",
+  "codigos_nuevos": 11,
+  "observaciones_continuacion": 267,
+  "codigos_distintos_observados": 260,
+  "consolidado_anterior": 9261,
+  "consolidado_vigente": 9272,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T18:53:33.705Z",
+    "estado": "control_humano_cuidado_bucal_pagina9",
+    "ruta": "Cuidado bucal",
+    "pagina": 9,
+    "tab_id": "2",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441?facet=retailer_type%3ALider&page=9&affinityOverride=default"
+  },
+  "capturas_diarias_programadas": false,
+  "rutas_visitadas": [
+    {
+      "ruta_actual_id": "8527299_65867441_3882884",
+      "etiqueta": "Pasta dental",
+      "subcategoria": "Pasta dental",
+      "indice_ruta_antecedente": 0,
+      "codigos_observados_acumulados": 125,
+      "totales_anunciados_observados": [
+        142,
+        145
+      ],
+      "ultimo_total": 142,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_65867441_1746899",
+      "etiqueta": "Cepillo dental",
+      "subcategoria": "Cepillo dental",
+      "indice_ruta_antecedente": 1,
+      "codigos_observados_acumulados": 112,
+      "totales_anunciados_observados": [
+        140
+      ],
+      "ultimo_total": 140,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_65867441_4526384",
+      "etiqueta": "Enjuague bucal",
+      "subcategoria": "Enjuague bucal",
+      "indice_ruta_antecedente": 2,
+      "codigos_observados_acumulados": 53,
+      "totales_anunciados_observados": [
+        56
+      ],
+      "ultimo_total": 56,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "paginas_con_tarjetas": [
+        1,
+        2
+      ],
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_49167692",
+      "etiqueta": "Jabones y accesorios baño",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 12,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "totales_anunciados_observados": [
+        232,
+        233
+      ],
+      "codigos_observados_acumulados": 189,
+      "ultimo_total": 233,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_19561025_1278038",
+      "etiqueta": "Toalla higiénicas",
+      "subcategoria": "Toalla higiénicas",
+      "indice_ruta_antecedente": 15,
+      "codigos_observados_acumulados": 100,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3
+      ],
+      "totales_anunciados_observados": [
+        113
+      ],
+      "ultimo_total": 113,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_49167692_9425433",
+      "etiqueta": "Jabon liquido de mano",
+      "subcategoria": "Jabon liquido de mano",
+      "indice_ruta_antecedente": 8,
+      "codigos_observados_acumulados": 73,
+      "paginas_con_tarjetas": [
+        1,
+        2
+      ],
+      "totales_anunciados_observados": [
+        88
+      ],
+      "ultimo_total": 88,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    },
+    {
+      "ruta_actual_id": "8527299_2519590_3548870",
+      "etiqueta": "Primeros auxilios",
+      "subcategoria": "Primeros auxilios",
+      "indice_ruta_antecedente": 20,
+      "codigos_observados_acumulados": 73,
+      "paginas_con_tarjetas": [
+        1,
+        2
+      ],
+      "totales_anunciados_observados": [
+        78
+      ],
+      "ultimo_total": 78,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "Acumulado entre sesiones; ultima pagina no acredita exhaustividad; clasificacion y denominador antiguo no equivalentes"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fecha_local": "2026-10-28",
+  "alcance": "28 rutas de Higiene y Cuidado Personal; listados y paginacion",
+  "comuna_referencia": "Peñalolén",
+  "fuente_contexto": "declaracion_usuario; comuna_no_verificada_independientemente",
+  "modalidad": "despacho",
+  "modalidad_observada_en_UI": true,
+  "direccion_precisa_registrada": false,
+  "programacion_diaria": false,
+  "interrupciones": "limites de tiempo de herramienta; avance guardado y retomado",
+  "estado": "lote recorrido; cobertura parcial preservada",
+  "base_anterior": "../2026-10-28_lote_006/revision_7_rutas/productos_consolidados.json"
+}

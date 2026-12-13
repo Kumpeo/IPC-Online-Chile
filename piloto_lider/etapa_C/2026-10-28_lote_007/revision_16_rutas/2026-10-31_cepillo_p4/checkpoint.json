@@ -1,0 +1,14 @@
+{
+  "estado": "control_humano",
+  "ruta": "Jabón líquido mano",
+  "pagina_pendiente": 2,
+  "url_objetivo": "https://www.lider.cl/browse/higiene-y-cuidado-personal/jabones-y-accesorios-bano/8527299_49167692_9425433?facet=retailer_type%3ALider&page=2&affinityOverride=default",
+  "tab_id": "1",
+  "timestamp_utc": "2026-10-31T16:09:28.008Z",
+  "referencia_comuna": "Peñalolén",
+  "referencia_modalidad": "despacho",
+  "comuna_ui_al_retomar": "La Reina",
+  "consolidado_preservado": 9272,
+  "capturas_diarias": false,
+  "incidencias_previas_conservadas": true
+}

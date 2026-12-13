@@ -1,0 +1,15 @@
+{
+  "rutas_previstas": 74,
+  "rutas_visitadas": 74,
+  "lecturas": 358,
+  "apariciones_validas": 3362,
+  "codigos_unicos_continuacion": 1124,
+  "codigos_nuevos": 1105,
+  "productos_consolidados": 4364,
+  "rutas_igualan_total": 55,
+  "rutas_parciales": 15,
+  "rutas_sin_resultados_verificables": 4,
+  "cola_global_pendiente": 668,
+  "cuarentenas": 0,
+  "promociones_combinadas_apariciones": 144
+}

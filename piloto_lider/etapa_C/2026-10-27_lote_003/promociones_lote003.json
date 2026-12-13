@@ -1,0 +1,472 @@
+[
+  {
+    "observacion_id": "C003-L0003-P018",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0004-P018",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0005-P018",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0014-P020",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0014-P023",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0015-P020",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0015-P023",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0016-P020",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0016-P023",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0017-P009",
+    "codigo_fuente": "00040005110329",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0018-P007",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0019-P007",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0019-P018",
+    "codigo_fuente": "00040005110329",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0020-P004",
+    "codigo_fuente": "00040005143341",
+    "etiqueta": "2 x $9.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 9000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0020-P005",
+    "codigo_fuente": "00040000518704",
+    "etiqueta": "2 x $13.500",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13500,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0020-P006",
+    "codigo_fuente": "00040000518707",
+    "etiqueta": "2 x $11.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 11000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0020-P007",
+    "codigo_fuente": "00040000518710",
+    "etiqueta": "2 x $12.200",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 12200,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0095-P030",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0096-P030",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0097-P030",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0098-P030",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0099-P030",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0105-P028",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0106-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0107-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0108-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0109-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0110-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0111-P014",
+    "codigo_fuente": "00780193000740",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0131-P007",
+    "codigo_fuente": "00780132300185",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0132-P007",
+    "codigo_fuente": "00780132300185",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0133-P007",
+    "codigo_fuente": "00780132300185",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0134-P005",
+    "codigo_fuente": "00780132300185",
+    "etiqueta": "2 x $3.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0168-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0169-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0170-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0171-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0172-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0173-P015",
+    "codigo_fuente": "00780961171995",
+    "etiqueta": "5 x $3.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0177-P030",
+    "codigo_fuente": "00780190701666",
+    "etiqueta": "2 x $1.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0179-P016",
+    "codigo_fuente": "00040005064495",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0179-P017",
+    "codigo_fuente": "00360076386840",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0179-P019",
+    "codigo_fuente": "00400050658181",
+    "etiqueta": "Combina 2 x $13.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 13000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0181-P022",
+    "codigo_fuente": "00789151547415",
+    "etiqueta": "2 x $1.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0182-P021",
+    "codigo_fuente": "00789151547415",
+    "etiqueta": "2 x $1.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0183-P021",
+    "codigo_fuente": "00789151547415",
+    "etiqueta": "2 x $1.000",
+    "unidades_requeridas": 2,
+    "precio_total_publicado_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  },
+  {
+    "observacion_id": "C003-L0183-P037",
+    "codigo_fuente": "00780961170697",
+    "etiqueta": "5 x $2.000",
+    "unidades_requeridas": 5,
+    "precio_total_publicado_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null
+  }
+]

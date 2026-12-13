@@ -1,0 +1,9 @@
+{
+  "33_rutas_con_lectura": true,
+  "catalogo_unico": true,
+  "pendientes_anteriores_intactos": true,
+  "historicos_11_archivos_intactos": true,
+  "sin_precio_indice": true,
+  "precios_positivos_o_nulos": true,
+  "ids_unicos": true
+}

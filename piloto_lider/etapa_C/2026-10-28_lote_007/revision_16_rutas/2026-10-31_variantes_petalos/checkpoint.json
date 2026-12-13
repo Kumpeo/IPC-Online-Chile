@@ -1,0 +1,13 @@
+{
+  "estado": "control_humano",
+  "ruta_pendiente": "Toalla higiénicas",
+  "url_objetivo": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_1278038?facet=retailer_type%3ALider",
+  "tab_id": "1",
+  "timestamp_utc": "2026-10-31T15:57:50.663Z",
+  "variantes_fichas_leidas": 18,
+  "consolidado_preservado": 9272,
+  "referencia_comuna": "Peñalolén",
+  "modalidad_referencia": "despacho",
+  "comuna_ui_al_retomar": "La Reina",
+  "capturas_diarias": false
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "subcategoria": "Arroz",
+    "total_anunciado": 29,
+    "tandas": 2,
+    "apariciones": 19,
+    "codigos_unicos_observados": 12,
+    "fichas": 3
+  },
+  {
+    "subcategoria": "Detergente Líquido",
+    "total_anunciado": 84,
+    "tandas": 2,
+    "apariciones": 19,
+    "codigos_unicos_observados": 12,
+    "fichas": 4
+  },
+  {
+    "subcategoria": "Paltas",
+    "total_anunciado": 5,
+    "tandas": 2,
+    "apariciones": 10,
+    "codigos_unicos_observados": 5,
+    "fichas": 3
+  }
+]

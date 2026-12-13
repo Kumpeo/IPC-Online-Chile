@@ -1,0 +1,37 @@
+{
+  "fecha_revision": "2026-10-20",
+  "sin_acceso_a_lider": true,
+  "version_catalogo": "0.1-propuesta",
+  "fuentes": [
+    {
+      "path": "C:\\Users\\reyde\\OneDrive - UNIVERSIDAD ANDRES BELLO\\Tesis\\Sorpresa Inflacionaria\\2024\\canasta-ipc-2023=100.xlsx",
+      "sha256": "9c7425b60027161547589f5600fa6af9bf6e9e31f2371e6889c265e89819448f",
+      "localizador": "Hoja CANASTA IPC 2023=100, A1:H6"
+    },
+    {
+      "path": "C:\\Users\\reyde\\OneDrive - UNIVERSIDAD ANDRES BELLO\\Tesis\\Sorpresa Inflacionaria\\2024\\canasta-ipc-2023=100_v1.xlsx",
+      "sha256": "79c2114275507856fccca9b3e81bc044df7f70bbae8aaf61e1e726d7d8cd5f19",
+      "localizador": "Misma hoja y rango; comprobación cruzada, sin adoptar anotaciones"
+    },
+    {
+      "path": "C:\\Users\\reyde\\OneDrive - UNIVERSIDAD ANDRES BELLO\\Tesis\\Sorpresa Inflacionaria\\2024\\metodología-base-anual-2023-=-100.pdf",
+      "sha256": "6b7ac10c8896779123e5cb0b94f5676c87b8216968e70384e399850001413047",
+      "localizador": "PDF 26,44,62-65,84-85,109; páginas impresas 19,37,55-58,77-78,102"
+    },
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\datos\\tarjetas_2026-10-20.json",
+      "sha256": "2a08795eb34a5b23f9bb64ca07b02f9957407b9163b7b582d34e0ead7396f9ab",
+      "localizador": "Diez tarjetas iniciales"
+    },
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\datos\\validacion_fichas_2026-10-20.json",
+      "sha256": "389509055debf9fbd34bbb532dd9914f10867fb4d530e0b34fbf2407e182894d",
+      "localizador": "Validación previa de diez fichas, no reconsultadas"
+    },
+    {
+      "path": "C:\\Users\\reyde\\Documents\\ChatGPT\\Índice de Precios Web\\piloto_lider\\datos\\contexto_2026-10-20.json",
+      "sha256": "5cd64bd64f7f448d35c0050a209ac2c25225fdbfea137535d2677cc0a2cbc25c",
+      "localizador": "Confirmación de ubicación en captura inicial"
+    }
+  ]
+}

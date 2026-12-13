@@ -1,0 +1,13 @@
+{
+  "rutas_visitadas": 33,
+  "lecturas": 301,
+  "apariciones_validas": 3386,
+  "codigos_lote": 592,
+  "codigos_nuevos": 508,
+  "productos_consolidados": 7473,
+  "rutas_igualan_total": 26,
+  "rutas_parciales": 6,
+  "rutas_sin_resultados_verificables": 1,
+  "cola_global_pendiente": 581,
+  "cuarentenas": 0
+}

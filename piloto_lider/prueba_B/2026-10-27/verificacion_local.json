@@ -1,0 +1,11 @@
+{
+  "fichas_unicas": 10,
+  "tandas": 6,
+  "subcategorias": 3,
+  "limites_respetados": true,
+  "precios_positivos": true,
+  "historial_huellas_intacto": true,
+  "antecedentes_verificados": 11,
+  "descarga_masiva": false,
+  "programacion": false
+}

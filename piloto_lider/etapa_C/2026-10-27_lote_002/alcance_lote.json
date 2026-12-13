@@ -1,0 +1,12 @@
+{
+  "referencia": {
+    "comuna": "Peñalolén",
+    "modalidad": "despacho",
+    "fuente": "declaracion_usuario; despacho_UI"
+  },
+  "reparacion_despensa": 15,
+  "siguiente_categoria": "Frutas y Verduras",
+  "subcategorias_siguiente": 28,
+  "programacion": false,
+  "fichas_abiertas": 0
+}

@@ -1,0 +1,4 @@
+﻿ruta_actual_id,etiqueta,subcategoria,indice_ruta_antecedente,codigos_observados_acumulados,totales_anunciados_observados,ultimo_total,estado,paginas_con_tarjetas
+8527299_65867441,Cuidado bucal,,4,271,[353],353,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4, 5, 6, 7, 8]"
+8527299_65867441_3882884,Pasta dental,Pasta dental,0,122,"[145, 142]",142,parcial_o_comparabilidad_pendiente,"[1, 2, 3, 4]"
+8527299_65867441_1746899,Cepillo dental,Cepillo dental,1,80,[140],140,parcial_o_comparabilidad_pendiente,"[1, 2]"

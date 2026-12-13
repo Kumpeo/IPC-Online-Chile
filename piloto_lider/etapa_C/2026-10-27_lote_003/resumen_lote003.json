@@ -1,0 +1,109 @@
+{
+  "rutas_lote": 54,
+  "lecturas": 241,
+  "paginas_distintas": 66,
+  "apariciones_lote": 5130,
+  "codigos_unicos_lote": 1103,
+  "codigos_nuevos": 1098,
+  "productos_consolidados": 2648,
+  "pertenencias_consolidadas": 3085,
+  "cuarentenas": 0,
+  "rutas_igualan_total": 47,
+  "rutas_pendientes_lote": 7,
+  "cola_pendiente_global": 745,
+  "categorias": [
+    {
+      "categoria": "Carnes y Pescados",
+      "rutas": 37,
+      "codigos_unicos": 572,
+      "rutas_igualan_total": 33,
+      "pendientes": [
+        {
+          "categoria": "Carnes y Pescados",
+          "grupo": "Pollo",
+          "subcategoria": "Pechuga y Filetitos de Pollo",
+          "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pechuga-y-filetitos-de-pollo/21856785_36612818_49820290",
+          "total_anunciado_ultima_lectura": 63,
+          "codigos_observados": 61,
+          "codigos_con_precio": 61,
+          "paginas_visitadas": 2,
+          "estado": "parcial"
+        },
+        {
+          "categoria": "Carnes y Pescados",
+          "grupo": "Pollo",
+          "subcategoria": "Trutro de Pollo",
+          "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/trutro-de-pollo/21856785_36612818_80084355",
+          "total_anunciado_ultima_lectura": 61,
+          "codigos_observados": 50,
+          "codigos_con_precio": 50,
+          "paginas_visitadas": 2,
+          "estado": "parcial"
+        },
+        {
+          "categoria": "Carnes y Pescados",
+          "grupo": "Pavo",
+          "subcategoria": "Trutro de Pavo",
+          "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/trutro_de_pavo/21856785_66365889_79631022",
+          "total_anunciado_ultima_lectura": null,
+          "codigos_observados": 0,
+          "codigos_con_precio": 0,
+          "paginas_visitadas": 1,
+          "estado": "sin_resultados_verificables"
+        },
+        {
+          "categoria": "Carnes y Pescados",
+          "grupo": "Pavo",
+          "subcategoria": "Listo para Cocinar",
+          "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/listo_para-cocinar/21856785_66365889_91285228",
+          "total_anunciado_ultima_lectura": null,
+          "codigos_observados": 0,
+          "codigos_con_precio": 0,
+          "paginas_visitadas": 1,
+          "estado": "sin_resultados_verificables"
+        }
+      ]
+    },
+    {
+      "categoria": "Congelados",
+      "rutas": 17,
+      "codigos_unicos": 540,
+      "rutas_igualan_total": 14,
+      "pendientes": [
+        {
+          "categoria": "Congelados",
+          "grupo": "Helados",
+          "subcategoria": "Helados Premium",
+          "url": "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396",
+          "total_anunciado_ultima_lectura": 100,
+          "codigos_observados": 82,
+          "codigos_con_precio": 82,
+          "paginas_visitadas": 3,
+          "estado": "parcial"
+        },
+        {
+          "categoria": "Congelados",
+          "grupo": "Helados",
+          "subcategoria": "Helados Cremosos",
+          "url": "https://super.lider.cl/browse/congelados/helados/helados-cremosos/13010356_52337906_76671909",
+          "total_anunciado_ultima_lectura": 73,
+          "codigos_observados": 47,
+          "codigos_con_precio": 47,
+          "paginas_visitadas": 2,
+          "estado": "parcial"
+        },
+        {
+          "categoria": "Congelados",
+          "grupo": "Helados",
+          "subcategoria": "Helados Multipack",
+          "url": "https://super.lider.cl/browse/congelados/helados/helados-multipack/13010356_52337906_37486933",
+          "total_anunciado_ultima_lectura": 56,
+          "codigos_observados": 52,
+          "codigos_con_precio": 52,
+          "paginas_visitadas": 2,
+          "estado": "parcial"
+        }
+      ]
+    }
+  ]
+}

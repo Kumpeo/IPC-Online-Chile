@@ -1,0 +1,16 @@
+{
+  "inicio_utc": "2026-10-27T16:12:06.669Z",
+  "fin_navegacion_utc": "2026-10-27T16:19:29.089Z",
+  "comuna_referencia": "Peñalolén",
+  "fuente_comuna": "declaracion_usuario",
+  "modalidad": "despacho",
+  "modalidad_observada": true,
+  "control_humano": false,
+  "etapa": "C",
+  "lote": "001_Despensa",
+  "rutas_base": 40,
+  "paginas_visitadas": 54,
+  "fichas_abiertas": 0,
+  "programacion": false,
+  "estado": "lote_inicial_cerrado_para_reconciliacion; etapa_C_incompleta"
+}

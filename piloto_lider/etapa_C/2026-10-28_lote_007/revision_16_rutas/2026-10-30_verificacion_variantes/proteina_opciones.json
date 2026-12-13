@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-10-30",
+  "referencia_comuna": "Peñalolén",
+  "comuna_visible": "La Reina",
+  "vendedor": "Lider",
+  "precio_actual_clp": 79990,
+  "pum_publicado": "$7.999/100gr",
+  "opciones": [
+    {
+      "id": "flavor-chocolate",
+      "seleccionado": "false",
+      "texto": "Chocolate, $69.990, Agotado\nChocolate\n$69.990"
+    },
+    {
+      "id": "flavor-vainilla",
+      "seleccionado": "true",
+      "texto": "Vainilla, $79.990\nVainilla\n$79.990\n$7.999/100gr"
+    }
+  ],
+  "titulo": "Suplemento de Proteína Iso win sabor vainilla",
+  "url": "https://www.lider.cl/ip/Suplemento-de-Prote-na-Iso-win-sabor-vainilla/00780466627169?_rdr=1"
+}

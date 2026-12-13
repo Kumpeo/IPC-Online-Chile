@@ -1,0 +1,121 @@
+[
+  {
+    "indice": 0,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Alimento Humedo",
+      "url": "https://super.lider.cl/browse/mascotas/perro/alimento-humedo/07089592_29432822_02175062",
+      "codigos_organicos_observados": 25,
+      "codigos_incluyendo_patrocinados": 25,
+      "total_anunciado_ultima_lectura": 46,
+      "paginas_visitadas": 2,
+      "lecturas": 16,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Snack y Premios",
+      "url": "https://super.lider.cl/browse/mascotas/perro/snack-y-premios/07089592_29432822_49543527",
+      "codigos_organicos_observados": 35,
+      "codigos_incluyendo_patrocinados": 35,
+      "total_anunciado_ultima_lectura": 84,
+      "paginas_visitadas": 2,
+      "lecturas": 16,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Accesorios y Juguetes",
+      "url": "https://super.lider.cl/browse/mascotas/perro/accesorios-y-juguetes/07089592_29432822_42226397",
+      "codigos_organicos_observados": 80,
+      "codigos_incluyendo_patrocinados": 80,
+      "total_anunciado_ultima_lectura": 113,
+      "paginas_visitadas": 3,
+      "lecturas": 23,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 3
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Alimento Seco",
+      "url": "https://super.lider.cl/browse/mascotas/gato/alimento-seco/07089592_85723699_38537300",
+      "codigos_organicos_observados": 34,
+      "codigos_incluyendo_patrocinados": 34,
+      "total_anunciado_ultima_lectura": 51,
+      "paginas_visitadas": 2,
+      "lecturas": 15,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Snack y Premios",
+      "url": "https://super.lider.cl/browse/mascotas/gato/snack-y-premios/07089592_85723699_83034796",
+      "codigos_organicos_observados": 31,
+      "codigos_incluyendo_patrocinados": 31,
+      "total_anunciado_ultima_lectura": 52,
+      "paginas_visitadas": 2,
+      "lecturas": 14,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 2
+  },
+  {
+    "indice": 5,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Familiar",
+      "subcategoria": "Quiches y Tortillas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/quiches-y-tortillas/17061702_45518396_74728975",
+      "codigos_organicos_observados": 0,
+      "codigos_incluyendo_patrocinados": 0,
+      "total_anunciado_ultima_lectura": null,
+      "paginas_visitadas": 1,
+      "lecturas": 4,
+      "estado": "sin_resultados_verificables"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  },
+  {
+    "indice": 6,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Postres",
+      "subcategoria": "Ir a la Categoría",
+      "url": "https://super.lider.cl/content/platos-preparados/17061702",
+      "codigos_organicos_observados": 38,
+      "codigos_incluyendo_patrocinados": 38,
+      "total_anunciado_ultima_lectura": null,
+      "paginas_visitadas": 1,
+      "lecturas": 5,
+      "estado": "parcial"
+    },
+    "estado": "revisada",
+    "paginas": 1
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "rutas_revisadas": 23,
+  "lecturas": 570,
+  "apariciones_validas": 13374,
+  "codigos_revision": 1533,
+  "codigos_nuevos": 277,
+  "productos_consolidados": 6965,
+  "rutas_resueltas": 13,
+  "rutas_parciales_persistentes": 10,
+  "cola_global_pendiente": 607,
+  "cuarentenas": 0
+}

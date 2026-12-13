@@ -1,0 +1,1140 @@
+[
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes para Parrilla",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-parrilla/21856785_29265944_50526969",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 31,
+    "total_anunciado": 31,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-parrilla/21856785_29265944_50526969"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 0,
+    "lectura_hasta": 4
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes Premium",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/Carnes-premium/21856785_29265944_30952649",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 28,
+    "total_anunciado": 28,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/Carnes-premium/21856785_29265944_30952649"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 5,
+    "lectura_hasta": 9
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes Americanas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-americanas/21856785_29265944_50210659",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 10,
+    "total_anunciado": 10,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-americanas/21856785_29265944_50210659"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 10,
+    "lectura_hasta": 10
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes para Olla",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-%20olla/21856785_29265944_96511332",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 25,
+    "total_anunciado": 25,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-%20olla/21856785_29265944_96511332"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 11,
+    "lectura_hasta": 15
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes para Sartén",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para%20sarten/21856785_29265944_80964603",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 18,
+    "total_anunciado": 18,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para%20sarten/21856785_29265944_80964603"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 16,
+    "lectura_hasta": 18
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes Molidas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-molidas/21856785_29265944_68501092",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 11,
+    "total_anunciado": 11,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-molidas/21856785_29265944_68501092"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 19,
+    "lectura_hasta": 19
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Vacuno",
+      "etiqueta": "Carnes para Horno",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-horno/21856785_29265944_60492631",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 4,
+    "total_anunciado": 4,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/vacuno/carnes-para-horno/21856785_29265944_60492631"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 20,
+    "lectura_hasta": 20
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Chuletas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/chuletas/21856785_97025819_47338432",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 14,
+    "total_anunciado": 14,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/chuletas/21856785_97025819_47338432"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 21,
+    "lectura_hasta": 23
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Cortes Parrilleros",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/cortes-parrilleros/21856785_97025819_74915247",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 21,
+    "total_anunciado": 21,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/cortes-parrilleros/21856785_97025819_74915247"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 24,
+    "lectura_hasta": 26
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Costillar y Costillitas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/costillar-y-costillitas/21856785_97025819_51448656",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 24,
+    "total_anunciado": 24,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/costillar-y-costillitas/21856785_97025819_51448656"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 27,
+    "lectura_hasta": 31
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Lomo",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/lomo/21856785_97025819_91139765",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 16,
+    "total_anunciado": 16,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/lomo/21856785_97025819_91139765"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 32,
+    "lectura_hasta": 33
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Pulpa",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/pulpa/21856785_97025819_35224679",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 15,
+    "total_anunciado": 15,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/pulpa/21856785_97025819_35224679"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 34,
+    "lectura_hasta": 36
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cerdo",
+      "etiqueta": "Molidas y Otros",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cerdo/molidas-y-otros/21856785_97025819_17833060",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 1,
+    "total_anunciado": 1,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cerdo/molidas-y-otros/21856785_97025819_17833060"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 37,
+    "lectura_hasta": 37
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Pechuga y Filetitos de Pollo",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pechuga-y-filetitos-de-pollo/21856785_36612818_49820290",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 61,
+    "total_anunciado": 63,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/pechuga-y-filetitos-de-pollo/21856785_36612818_49820290",
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/pechuga-y-filetitos-de-pollo/21856785_36612818_49820290?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 38,
+    "lectura_hasta": 50
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Trutro de Pollo",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/trutro-de-pollo/21856785_36612818_80084355",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 50,
+    "total_anunciado": 61,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/trutro-de-pollo/21856785_36612818_80084355",
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/trutro-de-pollo/21856785_36612818_80084355?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 51,
+    "lectura_hasta": 66
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Pollo sin Marinar",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-sin-marinar/21856785_36612818_73535774",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 12,
+    "total_anunciado": 12,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-sin-marinar/21856785_36612818_73535774"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 67,
+    "lectura_hasta": 67
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Pollo Entero",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-%20entero/21856785_36612818_47980549",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 10,
+    "total_anunciado": 10,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-%20entero/21856785_36612818_47980549"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 68,
+    "lectura_hasta": 68
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Parrilla y Saborizados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/parrilla-y-saborizados/21856785_36612818_13798362",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 14,
+    "total_anunciado": 14,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/parrilla-y-saborizados/21856785_36612818_13798362"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 69,
+    "lectura_hasta": 70
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Subproductos y Otros",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/subproductos-y-otros/21856785_36612818_81490114",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 19,
+    "total_anunciado": 19,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/subproductos-y-otros/21856785_36612818_81490114"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 71,
+    "lectura_hasta": 72
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pollo",
+      "etiqueta": "Pollo Asado",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-asado/21856785_36612818_85138768",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 3,
+    "total_anunciado": 3,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pollo/pollo-asado/21856785_36612818_85138768"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 73,
+    "lectura_hasta": 73
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pavo",
+      "etiqueta": "Pechuga y Filetes",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/pechuga-y-filetes/21856785_66365889_22249135",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 6,
+    "total_anunciado": 6,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pavo/pechuga-y-filetes/21856785_66365889_22249135"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 74,
+    "lectura_hasta": 74
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pavo",
+      "etiqueta": "Trutro de Pavo",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/trutro_de_pavo/21856785_66365889_79631022",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 0,
+    "total_anunciado": null,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pavo/trutro_de_pavo/21856785_66365889_79631022"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 75,
+    "lectura_hasta": 77
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pavo",
+      "etiqueta": "Molida y Hamburguesas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/molida_y_hamburguesas/21856785_66365889_81213008",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 2,
+    "total_anunciado": 2,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pavo/molida_y_hamburguesas/21856785_66365889_81213008"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 78,
+    "lectura_hasta": 78
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pavo",
+      "etiqueta": "Listo para Cocinar",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pavo/listo_para-cocinar/21856785_66365889_91285228",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 0,
+    "total_anunciado": null,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pavo/listo_para-cocinar/21856785_66365889_91285228"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 79,
+    "lectura_hasta": 81
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Para Parrilla",
+      "etiqueta": "Parrilleros",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/parrilleros/21856785_96130591_58087468",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 108,
+    "total_anunciado": 108,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/parrilleros/21856785_96130591_58087468",
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/parrilleros/21856785_96130591_58087468?page=2",
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/parrilleros/21856785_96130591_58087468?page=3"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 82,
+    "lectura_hasta": 100
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Para Parrilla",
+      "etiqueta": "Salchichas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/salchichas/21856785_96130591_17828745",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 71,
+    "total_anunciado": 71,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/salchichas/21856785_96130591_17828745",
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/salchichas/21856785_96130591_17828745?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 101,
+    "lectura_hasta": 113
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Para Parrilla",
+      "etiqueta": "Carbón y Pellet",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/carbon-y-pellet/21856785_96130591_60168331",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 8,
+    "total_anunciado": 8,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/para-parrilla/carbon-y-pellet/21856785_96130591_60168331"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 114,
+    "lectura_hasta": 114
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Cordero",
+      "etiqueta": "Chuletas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/cordero/chuletas/21856785_32675613_99151867",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 1,
+    "total_anunciado": 1,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/cordero/chuletas/21856785_32675613_99151867"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 115,
+    "lectura_hasta": 115
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Novedades",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados_y_mariscos/novedades/21856785_89519682_10513320",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 11,
+    "total_anunciado": 11,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados_y_mariscos/novedades/21856785_89519682_10513320"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 116,
+    "lectura_hasta": 116
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Camarón",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/camaron/21856785_89519682_92610187",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 29,
+    "total_anunciado": 29,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/camaron/21856785_89519682_92610187"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 117,
+    "lectura_hasta": 120
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Salmón",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/salmon/21856785_89519682_82454763",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 28,
+    "total_anunciado": 28,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/salmon/21856785_89519682_82454763"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 121,
+    "lectura_hasta": 124
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Atún",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/atun/21856785_89519682_12298061",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 7,
+    "total_anunciado": 7,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/atun/21856785_89519682_12298061"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 125,
+    "lectura_hasta": 125
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Mariscos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/mariscos/21856785_89519682_86920189",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 21,
+    "total_anunciado": 21,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/mariscos/21856785_89519682_86920189"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 126,
+    "lectura_hasta": 127
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Apanados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/apanados/21856785_89519682_72708957",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 20,
+    "total_anunciado": 20,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/apanados/21856785_89519682_72708957"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 128,
+    "lectura_hasta": 129
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Otros Pescados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/otros-pescados/21856785_89519682_38823790",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 28,
+    "total_anunciado": 28,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/otros-pescados/21856785_89519682_38823790"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 130,
+    "lectura_hasta": 133
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Merluza",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/merluza/21856785_89519682_86937463",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 22,
+    "total_anunciado": 22,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/merluza/21856785_89519682_86937463"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 134,
+    "lectura_hasta": 135
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Carnes y Pescados",
+      "grupo_submenu": "Pescados y Mariscos",
+      "etiqueta": "Especialidades",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/especialidades/21856785_89519682_21662988",
+      "timestamp_utc": "2026-10-27T15:49:04.988Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 8,
+    "total_anunciado": 8,
+    "paginas": [
+      "https://super.lider.cl/browse/carnes-y-pescados/pescados-y-mariscos/especialidades/21856785_89519682_21662988"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 136,
+    "lectura_hasta": 136
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Verduras y Frutas Congeladas",
+      "etiqueta": "Verduras Congeladas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/verduras-congeladas/13010356_19939301_87269140",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 110,
+    "total_anunciado": 110,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/verduras-congeladas/13010356_19939301_87269140",
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/verduras-congeladas/13010356_19939301_87269140?page=2",
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/verduras-congeladas/13010356_19939301_87269140?page=3"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 137,
+    "lectura_hasta": 157
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Verduras y Frutas Congeladas",
+      "etiqueta": "Papas Congeladas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/papas-congeladas/13010356_19939301_26661364",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 31,
+    "total_anunciado": 31,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/papas-congeladas/13010356_19939301_26661364"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 158,
+    "lectura_hasta": 160
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Verduras y Frutas Congeladas",
+      "etiqueta": "Frutas Congeladas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/frutas-congeladas/13010356_19939301_36133902",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 30,
+    "total_anunciado": 30,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/frutas-congeladas/13010356_19939301_36133902"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 161,
+    "lectura_hasta": 163
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Verduras y Frutas Congeladas",
+      "etiqueta": "Pulpas de Fruta y Smoothies",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/pulpas-de-fruta-y-smoothies/13010356_19939301_71703882",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 18,
+    "total_anunciado": 18,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/verduras-y-frutas-congeladas/pulpas-de-fruta-y-smoothies/13010356_19939301_71703882"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 164,
+    "lectura_hasta": 165
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Hamburguesas y Churrascos",
+      "etiqueta": "Hamburguesas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/hamburguesas/13010356_13257607_57000340",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 74,
+    "total_anunciado": 74,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/hamburguesas/13010356_13257607_57000340",
+      "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/hamburguesas/13010356_13257607_57000340?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 166,
+    "lectura_hasta": 176
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Hamburguesas y Churrascos",
+      "etiqueta": "Churrascos y Lomitos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/churrascos-y-lomitos/13010356_13257607_83001412",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 19,
+    "total_anunciado": 19,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/churrascos-y-lomitos/13010356_13257607_83001412"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 177,
+    "lectura_hasta": 178
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Hamburguesas y Churrascos",
+      "etiqueta": "Apanados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/apanados/13010356_13257607_99116249",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 39,
+    "total_anunciado": 39,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/apanados/13010356_13257607_99116249"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 179,
+    "lectura_hasta": 182
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Hamburguesas y Churrascos",
+      "etiqueta": "Vegetarianos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/vegetarianos/13010356_13257607_91758612",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 25,
+    "total_anunciado": 25,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/hamburguesas-y-churrascos/vegetarianos/13010356_13257607_91758612"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 183,
+    "lectura_hasta": 185
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Comidas Congeladas",
+      "etiqueta": "Platos Preparados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/comidas-congeladas/platos-preparados/13010356_98401550_23299738",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 37,
+    "total_anunciado": 37,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/comidas-congeladas/platos-preparados/13010356_98401550_23299738"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 186,
+    "lectura_hasta": 190
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Comidas Congeladas",
+      "etiqueta": "Pizzas Congeladas",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/comidas-congeladas/pizzas-congeladas/13010356_98401550_14539867",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 29,
+    "total_anunciado": 29,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/comidas-congeladas/pizzas-congeladas/13010356_98401550_14539867"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 191,
+    "lectura_hasta": 193
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Comidas Congeladas",
+      "etiqueta": "Cocktelería",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/comidas-congeladas/cockteleria/13010356_98401550_80735507",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 17,
+    "total_anunciado": 17,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/comidas-congeladas/cockteleria/13010356_98401550_80735507"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado",
+    "lectura_desde": 194,
+    "lectura_hasta": 195
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Helados Premium",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 82,
+    "total_anunciado": 100,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396",
+      "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396?page=2",
+      "https://super.lider.cl/browse/congelados/helados/helados-premium/13010356_52337906_31898396?page=3"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 196,
+    "lectura_hasta": 215
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Helados Cremosos",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/helados-cremosos/13010356_52337906_76671909",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 47,
+    "total_anunciado": 73,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/helados-cremosos/13010356_52337906_76671909",
+      "https://super.lider.cl/browse/congelados/helados/helados-cremosos/13010356_52337906_76671909?page=2"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "parcial",
+    "lectura_desde": 216,
+    "lectura_hasta": 226
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Helados Multipack",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/helados-multipack/13010356_52337906_37486933",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 52,
+    "total_anunciado": 56,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/helados-multipack/13010356_52337906_37486933",
+      "https://super.lider.cl/browse/congelados/helados/helados-multipack/13010356_52337906_37486933?page=2"
+    ],
+    "estado": "parcial",
+    "recuperacion_tras_timeout": true
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Helados de Agua",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/helados-de-agua/13010356_52337906_32845082",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 5,
+    "total_anunciado": 5,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/helados-de-agua/13010356_52337906_32845082"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Helados Light Diet",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/helados-light-diet/13010356_52337906_21304806",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 14,
+    "total_anunciado": 14,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/helados-light-diet/13010356_52337906_21304806"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado"
+  },
+  {
+    "ruta": {
+      "categoria_menu": "Congelados",
+      "grupo_submenu": "Helados",
+      "etiqueta": "Postres Congelados",
+      "tipo_enlace": "enlace_submenu",
+      "url": "https://super.lider.cl/browse/congelados/helados/postres-congelados/13010356_52337906_18544276",
+      "timestamp_utc": "2026-10-27T15:49:13.442Z",
+      "contexto_la_reina_validado": false,
+      "destino_abierto": false
+    },
+    "codigos_observados": 27,
+    "total_anunciado": 27,
+    "paginas": [
+      "https://super.lider.cl/browse/congelados/helados/postres-congelados/13010356_52337906_18544276"
+    ],
+    "pendientes_paginacion": [],
+    "estado": "total_anunciado_observado"
+  }
+]

@@ -1,0 +1,1302 @@
+[
+  {
+    "observacion_id": "C006-L0019-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0019-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0020-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0020-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0020-P013",
+    "codigo_fuente": "00779745300080",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0020-P015",
+    "codigo_fuente": "00779745300046",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0022-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0022-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0023-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0023-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0024-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0024-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0025-P005",
+    "codigo_fuente": "00789602902225",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0025-P006",
+    "codigo_fuente": "00779745300047",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0026-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0027-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0031-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0032-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0033-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0034-P001",
+    "codigo_fuente": "00779745397176",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0089-P004",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0089-P005",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0089-P006",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0089-P007",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0089-P008",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0089-P009",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0090-P004",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0090-P005",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0090-P006",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0090-P007",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0090-P008",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0090-P009",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0090-P017",
+    "codigo_fuente": "00789100024106",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0090-P018",
+    "codigo_fuente": "00779745300041",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P003",
+    "codigo_fuente": "00779745300148",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P004",
+    "codigo_fuente": "00779745300149",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P005",
+    "codigo_fuente": "00779745300147",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P006",
+    "codigo_fuente": "00789602904662",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P008",
+    "codigo_fuente": "00789602904656",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P011",
+    "codigo_fuente": "00789100024117",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0092-P014",
+    "codigo_fuente": "00789100045027",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0092-P016",
+    "codigo_fuente": "00789100012077",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0092-P017",
+    "codigo_fuente": "00789100024062",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0092-P020",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P021",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P022",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0092-P023",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P003",
+    "codigo_fuente": "00779745300148",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P004",
+    "codigo_fuente": "00779745300149",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P005",
+    "codigo_fuente": "00779745300147",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P006",
+    "codigo_fuente": "00789602904662",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P008",
+    "codigo_fuente": "00789602904656",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P011",
+    "codigo_fuente": "00789100024117",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P014",
+    "codigo_fuente": "00789100045027",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P016",
+    "codigo_fuente": "00789100012077",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P017",
+    "codigo_fuente": "00789100024062",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P020",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P021",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P022",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P023",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P030",
+    "codigo_fuente": "00789100024106",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P033",
+    "codigo_fuente": "00779745300041",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0093-P039",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P040",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0093-P041",
+    "codigo_fuente": "00789100024108",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P003",
+    "codigo_fuente": "00779745300148",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P004",
+    "codigo_fuente": "00779745300149",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P005",
+    "codigo_fuente": "00779745300147",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P006",
+    "codigo_fuente": "00789602904662",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P008",
+    "codigo_fuente": "00789602904656",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P011",
+    "codigo_fuente": "00789100024117",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P014",
+    "codigo_fuente": "00789100045027",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P016",
+    "codigo_fuente": "00789100012077",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P017",
+    "codigo_fuente": "00789100024062",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P020",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P021",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P022",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P023",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P030",
+    "codigo_fuente": "00789100024106",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P033",
+    "codigo_fuente": "00779745300041",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0094-P039",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P040",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0094-P041",
+    "codigo_fuente": "00789100024108",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P003",
+    "codigo_fuente": "00779745300148",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P004",
+    "codigo_fuente": "00779745300149",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P005",
+    "codigo_fuente": "00779745300147",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P006",
+    "codigo_fuente": "00789602904662",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P008",
+    "codigo_fuente": "00789602904656",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P011",
+    "codigo_fuente": "00789100024117",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P014",
+    "codigo_fuente": "00789100045027",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P016",
+    "codigo_fuente": "00789100012077",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P017",
+    "codigo_fuente": "00789100024062",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P020",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P021",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P022",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P023",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P030",
+    "codigo_fuente": "00789100024106",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P033",
+    "codigo_fuente": "00779745300041",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0095-P039",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P040",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0095-P041",
+    "codigo_fuente": "00789100024108",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P003",
+    "codigo_fuente": "00779745300148",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P004",
+    "codigo_fuente": "00779745300149",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P005",
+    "codigo_fuente": "00779745300147",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P006",
+    "codigo_fuente": "00789602904662",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P008",
+    "codigo_fuente": "00789602904656",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P011",
+    "codigo_fuente": "00789100024117",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P014",
+    "codigo_fuente": "00789100045027",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P016",
+    "codigo_fuente": "00789100012077",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P017",
+    "codigo_fuente": "00789100024062",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P020",
+    "codigo_fuente": "00779745300055",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P021",
+    "codigo_fuente": "00779745300043",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P022",
+    "codigo_fuente": "00779745300042",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P023",
+    "codigo_fuente": "00789100024113",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P030",
+    "codigo_fuente": "00789100024106",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P033",
+    "codigo_fuente": "00779745300041",
+    "cantidad_requerida": 5,
+    "precio_total_promocion_clp": 2890,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 5 x $2.890"
+  },
+  {
+    "observacion_id": "C006-L0096-P039",
+    "codigo_fuente": "00789100042330",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P040",
+    "codigo_fuente": "00789100042328",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0096-P041",
+    "codigo_fuente": "00789100024108",
+    "cantidad_requerida": 4,
+    "precio_total_promocion_clp": 2000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "Combina 4 x $2.000"
+  },
+  {
+    "observacion_id": "C006-L0097-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0098-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0100-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0101-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0102-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0103-P009",
+    "codigo_fuente": "00780445700247",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 3000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $3.000"
+  },
+  {
+    "observacion_id": "C006-L0154-P021",
+    "codigo_fuente": "00074674766589",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $1.000"
+  },
+  {
+    "observacion_id": "C006-L0157-P012",
+    "codigo_fuente": "00074674766589",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $1.000"
+  },
+  {
+    "observacion_id": "C006-L0158-P012",
+    "codigo_fuente": "00074674766589",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $1.000"
+  },
+  {
+    "observacion_id": "C006-L0159-P012",
+    "codigo_fuente": "00074674766589",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $1.000"
+  },
+  {
+    "observacion_id": "C006-L0160-P012",
+    "codigo_fuente": "00074674766589",
+    "cantidad_requerida": 2,
+    "precio_total_promocion_clp": 1000,
+    "precio_individual_inferido": null,
+    "inicio": null,
+    "termino": null,
+    "texto_publicado": "2 x $1.000"
+  }
+]

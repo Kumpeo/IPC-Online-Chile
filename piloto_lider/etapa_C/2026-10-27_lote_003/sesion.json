@@ -1,0 +1,18 @@
+{
+  "fecha_local": "2026-10-27",
+  "fin_navegacion_utc": "2026-10-27T20:29:02.894Z",
+  "categorias": [
+    "Carnes y Pescados",
+    "Congelados"
+  ],
+  "rutas_previstas": 54,
+  "control_humano": false,
+  "comuna_referencia": "Peñalolén",
+  "fuente_comuna": "declaracion_usuario",
+  "modalidad": "despacho",
+  "fichas_abiertas": 0,
+  "programacion": false,
+  "interrupcion_tiempo_herramienta_recuperada": true,
+  "modalidad_despacho_ui_observada": true,
+  "estado_contexto": "Peñalolén declarada por usuario; modalidad observada si disponible"
+}

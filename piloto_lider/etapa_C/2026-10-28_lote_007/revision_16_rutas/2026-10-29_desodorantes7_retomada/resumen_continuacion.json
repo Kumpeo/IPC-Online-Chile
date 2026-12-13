@@ -1,0 +1,102 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_proteccion_femenina_pagina5",
+  "observaciones_continuacion": 509,
+  "codigos_distintos_observados": 443,
+  "codigos_nuevos": 158,
+  "consolidado_anterior": 8828,
+  "consolidado_vigente": 8986,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint_url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default",
+  "tab_id": "2",
+  "paginas_control_excluidas": [
+    5
+  ],
+  "capturas_diarias_programadas": false,
+  "cobertura_rutas_visitadas": [
+    {
+      "ruta_actual_id": "8527299_4754746",
+      "etiqueta": "Desodorantes",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 5,
+      "codigos_observados_acumulados": 296,
+      "totales_anunciados_observados": [
+        367
+      ],
+      "ultimo_total": 367,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+    },
+    {
+      "ruta_actual_id": "8527299_49167692",
+      "etiqueta": "Jabones y accesorios baño",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 12,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "totales_anunciados_observados": [
+        232,
+        233
+      ],
+      "codigos_observados_acumulados": 188,
+      "ultimo_total": 233,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+    },
+    {
+      "ruta_actual_id": "8527299_49167692_3941378",
+      "etiqueta": "Jabon liquido corporal",
+      "subcategoria": "Jabon liquido corporal",
+      "indice_ruta_antecedente": 8,
+      "paginas_con_tarjetas": [
+        1,
+        2
+      ],
+      "totales_anunciados_observados": [
+        75
+      ],
+      "codigos_observados_acumulados": 69,
+      "ultimo_total": 75,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+    },
+    {
+      "ruta_actual_id": "8527299_19561025",
+      "etiqueta": "Protección femenina",
+      "subcategoria": null,
+      "indice_ruta_antecedente": 18,
+      "paginas_con_tarjetas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "totales_anunciados_observados": [
+        311
+      ],
+      "codigos_observados_acumulados": 157,
+      "ultimo_total": 311,
+      "estado": "parcial_o_comparabilidad_pendiente",
+      "nota": "acumulado entre sesiones, no inventario simultaneo; diferencias de conteo y migracion pendientes"
+    }
+  ]
+}

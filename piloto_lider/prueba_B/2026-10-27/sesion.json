@@ -1,0 +1,33 @@
+{
+  "inicio_utc": "2026-10-27T16:05:43.909Z",
+  "fin_utc": "2026-10-27T16:07:47.260Z",
+  "rutas": [
+    {
+      "nombre": "Arroz",
+      "categoria": "Despensa",
+      "grupo": "Arroz y Legumbres",
+      "url": "https://super.lider.cl/browse/despensa/arroz-y-legumbres/arroz/46589040_29552324_51088530"
+    },
+    {
+      "nombre": "Detergente Líquido",
+      "categoria": "Limpieza y Aseo",
+      "grupo": "Detergentes",
+      "url": "https://super.lider.cl/browse/limpieza-y-aseo/detergentes/detergente-liquido/43390617_23557375_37826208"
+    },
+    {
+      "nombre": "Paltas",
+      "categoria": "Frutas y Verduras",
+      "grupo": "Frutas",
+      "url": "https://super.lider.cl/browse/frutas-y-verduras/frutas/paltas/22884697_93034836_74747974"
+    }
+  ],
+  "tandas_por_ruta": 2,
+  "fichas_abiertas": 10,
+  "control_humano": false,
+  "comuna_referencia": "Peñalolén",
+  "fuente_comuna": "declaracion_usuario_actual; no se infiere de direccion exacta",
+  "modalidad": "despacho",
+  "modalidad_ui_observada": true,
+  "descarga_masiva": false,
+  "programacion": false
+}

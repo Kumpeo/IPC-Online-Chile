@@ -1,0 +1,31 @@
+[
+  {
+    "codigo_objetivo": "00780466627061",
+    "timestamp_utc": "2026-10-30T16:49:37.215Z",
+    "breadcrumb": [
+      {
+        "texto": "Vitaminas y suplementos",
+        "url": "https://www.lider.cl/content/vitaminas-y-suplementos/87737502"
+      },
+      {
+        "texto": "Otras vitamina y minerales",
+        "url": "https://www.lider.cl/browse/vitaminas-y-suplementos/otras-vitamina-y-minerales/87737502_77478335"
+      }
+    ],
+    "opciones": [
+      {
+        "id": "flavor-cápsula",
+        "seleccionado": "false",
+        "texto": "Cápsula, $26.990\nCápsula\n$26.990"
+      },
+      {
+        "id": "flavor-neutro/sinsabor",
+        "seleccionado": "true",
+        "texto": "Neutro/Sin sabor, $21.990\nNeutro/Sin sabor\n$21.990\n$73.300/100gr"
+      }
+    ],
+    "texto_publico": "Vitaminas y suplementos/Otras vitamina y minerales\nWinkler nutrition\nSuplemento Zma nightime\nEl precio actual es\n$21.990\n$73.300/100gr\nAgregar al carro\nOpciones de otros vendedores (1)\nDesde $28.990\nComparar a los vendedores\n",
+    "titulo": "Suplemento Zma nightime",
+    "url": "https://www.lider.cl/ip/Suplemento-Zma-nightime/00780466627061?_rdr=1"
+  }
+]

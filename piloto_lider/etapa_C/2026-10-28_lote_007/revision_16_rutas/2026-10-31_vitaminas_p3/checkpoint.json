@@ -1,0 +1,13 @@
+{
+  "fecha_utc": "2026-10-31T16:23:16.184Z",
+  "estado": "control_humano",
+  "completado": "Vitaminas página 3: 33 tarjetas, 122 publicados, sin siguiente",
+  "reanudar": "https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=8&affinityOverride=default",
+  "base_normalizada": 9272,
+  "incidencias": [
+    "Taxonomía mixta; homologación pendiente",
+    "Referencia Peñalolén/despacho; interfaz La Reina; revisión geográfica pendiente",
+    "Captura de pantalla no disponible por tiempo de espera"
+  ],
+  "programacion_diaria": false
+}

@@ -1,0 +1,4566 @@
+[
+  {
+    "observacion_id": "C001-L0001-P001",
+    "codigo_fuente": "00780963720030",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0002-P001",
+    "codigo_fuente": "00780963720030",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P003",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P006",
+    "codigo_fuente": "00780012074910",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P007",
+    "codigo_fuente": "00780250022159",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P008",
+    "codigo_fuente": "00780250018457",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P009",
+    "codigo_fuente": "00780250000801",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0003-P011",
+    "codigo_fuente": "00780250000105",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P003",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P006",
+    "codigo_fuente": "00780012074910",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P007",
+    "codigo_fuente": "00780250022159",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P008",
+    "codigo_fuente": "00780250018457",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P009",
+    "codigo_fuente": "00780250000801",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P011",
+    "codigo_fuente": "00780250000105",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P014",
+    "codigo_fuente": "00780250000102",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P016",
+    "codigo_fuente": "00780250000302",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P020",
+    "codigo_fuente": "00780250018448",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P022",
+    "codigo_fuente": "00780257500055",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P023",
+    "codigo_fuente": "00780250000001",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P028",
+    "codigo_fuente": "00780250000107",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0004-P035",
+    "codigo_fuente": "00780250000052",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P003",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P006",
+    "codigo_fuente": "00780012074910",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P007",
+    "codigo_fuente": "00780250022159",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P008",
+    "codigo_fuente": "00780250018457",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P009",
+    "codigo_fuente": "00780250000801",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P011",
+    "codigo_fuente": "00780250000105",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P014",
+    "codigo_fuente": "00780250000102",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P016",
+    "codigo_fuente": "00780250000302",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P020",
+    "codigo_fuente": "00780250018448",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P022",
+    "codigo_fuente": "00780257500055",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P023",
+    "codigo_fuente": "00780250000001",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P028",
+    "codigo_fuente": "00780250000107",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P035",
+    "codigo_fuente": "00780250000052",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P037",
+    "codigo_fuente": "00780257500645",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P039",
+    "codigo_fuente": "00780257501221",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P040",
+    "codigo_fuente": "00780250000802",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P041",
+    "codigo_fuente": "00780250000808",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0005-P043",
+    "codigo_fuente": "00780250000108",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0007-P003",
+    "codigo_fuente": "00040000751584",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0007-P005",
+    "codigo_fuente": "00780257501567",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0007-P007",
+    "codigo_fuente": "00780250000704",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0007-P009",
+    "codigo_fuente": "00780250000005",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P003",
+    "codigo_fuente": "00040000751584",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P005",
+    "codigo_fuente": "00780257501567",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P007",
+    "codigo_fuente": "00780250000704",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P009",
+    "codigo_fuente": "00780250000005",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P017",
+    "codigo_fuente": "00780250000003",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P018",
+    "codigo_fuente": "00780250000235",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P019",
+    "codigo_fuente": "00780257501672",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P020",
+    "codigo_fuente": "00780250000042",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P022",
+    "codigo_fuente": "00780250000703",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P027",
+    "codigo_fuente": "00780250000702",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0008-P030",
+    "codigo_fuente": "00780250000004",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0009-P008",
+    "codigo_fuente": "00800166571027",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0010-P008",
+    "codigo_fuente": "00800166571027",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0010-P017",
+    "codigo_fuente": "00780250022166",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0011-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0011-P006",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0012-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0012-P006",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0013-P005",
+    "codigo_fuente": "00780257501571",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0013-P006",
+    "codigo_fuente": "00780257501574",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0014-P002",
+    "codigo_fuente": "00780257501546",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0014-P003",
+    "codigo_fuente": "00780257501545",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0016-P008",
+    "codigo_fuente": "00008490900529",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0016-P013",
+    "codigo_fuente": "00780257513454",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P010",
+    "codigo_fuente": "00780257534116",
+    "incidencias": [
+      "marca_no_determinada",
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P011",
+    "codigo_fuente": "00780257534114",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P013",
+    "codigo_fuente": "00780015908139",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P016",
+    "codigo_fuente": "00780015908141",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P017",
+    "codigo_fuente": "00780015908140",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P022",
+    "codigo_fuente": "00780257535309",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P023",
+    "codigo_fuente": "00780257534115",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P024",
+    "codigo_fuente": "00780180010725",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P030",
+    "codigo_fuente": "00780180010727",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P032",
+    "codigo_fuente": "00780257534113",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P034",
+    "codigo_fuente": "00780257535308",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0018-P035",
+    "codigo_fuente": "00780250003705",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P010",
+    "codigo_fuente": "00780257534116",
+    "incidencias": [
+      "marca_no_determinada",
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P011",
+    "codigo_fuente": "00780257534114",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P013",
+    "codigo_fuente": "00780015908139",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P016",
+    "codigo_fuente": "00780015908141",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P017",
+    "codigo_fuente": "00780015908140",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P022",
+    "codigo_fuente": "00780257535309",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P023",
+    "codigo_fuente": "00780257534115",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P024",
+    "codigo_fuente": "00780180010725",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P030",
+    "codigo_fuente": "00780180010727",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P032",
+    "codigo_fuente": "00780257534113",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P034",
+    "codigo_fuente": "00780257535308",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0019-P035",
+    "codigo_fuente": "00780250003705",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0022-P014",
+    "codigo_fuente": "00780012045576",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0022-P016",
+    "codigo_fuente": "00040000708278",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0022-P020",
+    "codigo_fuente": "00780463883130",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0023-P006",
+    "codigo_fuente": "00780265100013",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0024-P008",
+    "codigo_fuente": "00780012045577",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0025-P008",
+    "codigo_fuente": "00780012045577",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0027-P007",
+    "codigo_fuente": "00780012017677",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0028-P007",
+    "codigo_fuente": "00780012017677",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0029-P010",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0029-P012",
+    "codigo_fuente": "00780223700113",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P010",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P012",
+    "codigo_fuente": "00780223700113",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P016",
+    "codigo_fuente": "00780180010825",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P022",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P026",
+    "codigo_fuente": "00040000831251",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P028",
+    "codigo_fuente": "00040000831253",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P029",
+    "codigo_fuente": "00780180010824",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P032",
+    "codigo_fuente": "00780150500305",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P034",
+    "codigo_fuente": "00780209500009",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0030-P035",
+    "codigo_fuente": "00040000749765",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0033-P010",
+    "codigo_fuente": "00780257503118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0034-P010",
+    "codigo_fuente": "00780257503118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0034-P014",
+    "codigo_fuente": "00780874360466",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0034-P028",
+    "codigo_fuente": "00780874360585",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0034-P029",
+    "codigo_fuente": "00780012074903",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0037-P001",
+    "codigo_fuente": "00780500032452",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0037-P005",
+    "codigo_fuente": "00780015908174",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0037-P006",
+    "codigo_fuente": "00780500032519",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P001",
+    "codigo_fuente": "00780500032452",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P005",
+    "codigo_fuente": "00780015908174",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P006",
+    "codigo_fuente": "00780500032519",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P008",
+    "codigo_fuente": "00780500032467",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P010",
+    "codigo_fuente": "00780500032468",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P012",
+    "codigo_fuente": "00780500032466",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P014",
+    "codigo_fuente": "00780500032456",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P018",
+    "codigo_fuente": "00007874206530",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0038-P022",
+    "codigo_fuente": "00780235100173",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P001",
+    "codigo_fuente": "00780500032452",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P005",
+    "codigo_fuente": "00780015908174",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P006",
+    "codigo_fuente": "00780500032519",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P008",
+    "codigo_fuente": "00780500032467",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P010",
+    "codigo_fuente": "00780500032468",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P012",
+    "codigo_fuente": "00780500032466",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P014",
+    "codigo_fuente": "00780500032456",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P018",
+    "codigo_fuente": "00007874206530",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P022",
+    "codigo_fuente": "00780235100173",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P026",
+    "codigo_fuente": "00780235100046",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P029",
+    "codigo_fuente": "00780015900091",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P031",
+    "codigo_fuente": "00780235100238",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P033",
+    "codigo_fuente": "00780235100174",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P036",
+    "codigo_fuente": "00780015900090",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P037",
+    "codigo_fuente": "00002100007026",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0039-P042",
+    "codigo_fuente": "00780500032462",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P001",
+    "codigo_fuente": "00060887500771",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P004",
+    "codigo_fuente": "00780500032250",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P005",
+    "codigo_fuente": "00780015908118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P007",
+    "codigo_fuente": "00060887500514",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P008",
+    "codigo_fuente": "00779400074425",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0040-P009",
+    "codigo_fuente": "00780500032251",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P001",
+    "codigo_fuente": "00060887500771",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P004",
+    "codigo_fuente": "00780500032250",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P005",
+    "codigo_fuente": "00780015908118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P007",
+    "codigo_fuente": "00060887500514",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P008",
+    "codigo_fuente": "00779400074425",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P009",
+    "codigo_fuente": "00780500032251",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P013",
+    "codigo_fuente": "00780015908122",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P017",
+    "codigo_fuente": "00780235100176",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P018",
+    "codigo_fuente": "00073505101637",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0041-P019",
+    "codigo_fuente": "00780264072053",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0042-P001",
+    "codigo_fuente": "00780015900104",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0042-P002",
+    "codigo_fuente": "00780015908130",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0042-P005",
+    "codigo_fuente": "00780015908109",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0042-P006",
+    "codigo_fuente": "00303681020128",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0042-P011",
+    "codigo_fuente": "00780235100214",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P001",
+    "codigo_fuente": "00780015900104",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P002",
+    "codigo_fuente": "00780015908130",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P005",
+    "codigo_fuente": "00780015908109",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P006",
+    "codigo_fuente": "00303681020128",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P011",
+    "codigo_fuente": "00780235100214",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P014",
+    "codigo_fuente": "00780264040028",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P016",
+    "codigo_fuente": "00780264081016",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P017",
+    "codigo_fuente": "00780235100215",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P019",
+    "codigo_fuente": "00780264079405",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P020",
+    "codigo_fuente": "00780015900105",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0043-P023",
+    "codigo_fuente": "00007874210066",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0045-P021",
+    "codigo_fuente": "00001121000001",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0046-P002",
+    "codigo_fuente": "00775024304288",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0046-P005",
+    "codigo_fuente": "00780241063930",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0046-P008",
+    "codigo_fuente": "00780257534718",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0046-P010",
+    "codigo_fuente": "00775024303033",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P002",
+    "codigo_fuente": "00775024304288",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P005",
+    "codigo_fuente": "00780241063930",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P008",
+    "codigo_fuente": "00780257534718",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P010",
+    "codigo_fuente": "00775024303033",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P019",
+    "codigo_fuente": "00063314810061",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P021",
+    "codigo_fuente": "00780220018302",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0047-P032",
+    "codigo_fuente": "00007874206985",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0051-P019",
+    "codigo_fuente": "00040005066696",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0052-P019",
+    "codigo_fuente": "00040005066696",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0053-P002",
+    "codigo_fuente": "00780876090046",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0054-P002",
+    "codigo_fuente": "00780876090046",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P015",
+    "codigo_fuente": "00065832588240",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P025",
+    "codigo_fuente": "00076041295827",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P026",
+    "codigo_fuente": "00780360000185",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P028",
+    "codigo_fuente": "00076041295828",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P029",
+    "codigo_fuente": "00780360000086",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0058-P035",
+    "codigo_fuente": "00780360000037",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0061-P002",
+    "codigo_fuente": "00780241041630",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0061-P003",
+    "codigo_fuente": "00780233710104",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0061-P005",
+    "codigo_fuente": "00780233710230",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0061-P007",
+    "codigo_fuente": "00780241040027",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P002",
+    "codigo_fuente": "00780241041630",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P003",
+    "codigo_fuente": "00780233710104",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P005",
+    "codigo_fuente": "00780233710230",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P007",
+    "codigo_fuente": "00780241040027",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P014",
+    "codigo_fuente": "00780233780103",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0062-P020",
+    "codigo_fuente": "00780233710106",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P002",
+    "codigo_fuente": "00780241041630",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P003",
+    "codigo_fuente": "00780233710104",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P005",
+    "codigo_fuente": "00780233710230",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P007",
+    "codigo_fuente": "00780241040027",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P014",
+    "codigo_fuente": "00780233780103",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P020",
+    "codigo_fuente": "00780233710106",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0063-P024",
+    "codigo_fuente": "00780241040023",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0066-P010",
+    "codigo_fuente": "00003384400220",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0066-P013",
+    "codigo_fuente": "00003384400540",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0066-P031",
+    "codigo_fuente": "00003384400107",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P001",
+    "codigo_fuente": "00780462147220",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P002",
+    "codigo_fuente": "00780462147221",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P003",
+    "codigo_fuente": "00770236701288",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P004",
+    "codigo_fuente": "00770236729335",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P005",
+    "codigo_fuente": "00885846300344",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P006",
+    "codigo_fuente": "00780462147178",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P007",
+    "codigo_fuente": "00780462147226",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P008",
+    "codigo_fuente": "00780462147225",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P009",
+    "codigo_fuente": "00040000692639",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P010",
+    "codigo_fuente": "00084773623819",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P011",
+    "codigo_fuente": "00040000114316",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0069-P012",
+    "codigo_fuente": "00780126800204",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P001",
+    "codigo_fuente": "00780462147220",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P002",
+    "codigo_fuente": "00780462147221",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P003",
+    "codigo_fuente": "00770236701288",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P004",
+    "codigo_fuente": "00770236729335",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P005",
+    "codigo_fuente": "00885846300344",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P006",
+    "codigo_fuente": "00780462147178",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P007",
+    "codigo_fuente": "00780462147226",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P008",
+    "codigo_fuente": "00780462147225",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P009",
+    "codigo_fuente": "00040000692639",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P010",
+    "codigo_fuente": "00084773623819",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P011",
+    "codigo_fuente": "00040000114316",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P012",
+    "codigo_fuente": "00780126800204",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P013",
+    "codigo_fuente": "00885846300349",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P014",
+    "codigo_fuente": "00780123500241",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P015",
+    "codigo_fuente": "00780462147129",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P016",
+    "codigo_fuente": "00885846300345",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P017",
+    "codigo_fuente": "00780142400073",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P018",
+    "codigo_fuente": "00780142400113",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P019",
+    "codigo_fuente": "00780126800203",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P020",
+    "codigo_fuente": "00780123500242",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P022",
+    "codigo_fuente": "00780462147029",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P023",
+    "codigo_fuente": "00780153400233",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P024",
+    "codigo_fuente": "00780462147218",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P025",
+    "codigo_fuente": "00780123500240",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P026",
+    "codigo_fuente": "00780142400072",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P027",
+    "codigo_fuente": "00780153400232",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P028",
+    "codigo_fuente": "00885846300348",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P029",
+    "codigo_fuente": "00008477362383",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P030",
+    "codigo_fuente": "00780462147122",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P031",
+    "codigo_fuente": "00780153400322",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P032",
+    "codigo_fuente": "00780462147028",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0070-P033",
+    "codigo_fuente": "00780462147065",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P001",
+    "codigo_fuente": "00008477361150",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P002",
+    "codigo_fuente": "00008477361151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P003",
+    "codigo_fuente": "00780462147204",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P004",
+    "codigo_fuente": "00008477361058",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P005",
+    "codigo_fuente": "00841072107063",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P006",
+    "codigo_fuente": "00780125000020",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0073-P007",
+    "codigo_fuente": "00841072107070",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P001",
+    "codigo_fuente": "00008477361150",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P002",
+    "codigo_fuente": "00008477361151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P003",
+    "codigo_fuente": "00780462147204",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P004",
+    "codigo_fuente": "00008477361058",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P005",
+    "codigo_fuente": "00841072107063",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P006",
+    "codigo_fuente": "00780125000020",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P007",
+    "codigo_fuente": "00841072107070",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P008",
+    "codigo_fuente": "00780125000081",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P009",
+    "codigo_fuente": "00008477360127",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P010",
+    "codigo_fuente": "00780126800036",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P011",
+    "codigo_fuente": "00780125000022",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P012",
+    "codigo_fuente": "00780126800037",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P013",
+    "codigo_fuente": "00841072107069",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P014",
+    "codigo_fuente": "00008477360125",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P015",
+    "codigo_fuente": "00841072107054",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P016",
+    "codigo_fuente": "00841072107065",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P017",
+    "codigo_fuente": "00008477360126",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P018",
+    "codigo_fuente": "00780123527611",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P019",
+    "codigo_fuente": "00008477360250",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P020",
+    "codigo_fuente": "00780123527711",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P021",
+    "codigo_fuente": "00841072107057",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P022",
+    "codigo_fuente": "00008477360550",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P023",
+    "codigo_fuente": "00841072107048",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P024",
+    "codigo_fuente": "00841072107053",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P025",
+    "codigo_fuente": "00841072107067",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P026",
+    "codigo_fuente": "00841072107064",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P027",
+    "codigo_fuente": "00841072107083",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P028",
+    "codigo_fuente": "00780125000080",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P029",
+    "codigo_fuente": "00008477360220",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P030",
+    "codigo_fuente": "00841072107066",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P031",
+    "codigo_fuente": "00841072107049",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0074-P032",
+    "codigo_fuente": "00780462147223",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P001",
+    "codigo_fuente": "00780462481002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P002",
+    "codigo_fuente": "00786101390044",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P003",
+    "codigo_fuente": "00780130500409",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P004",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P005",
+    "codigo_fuente": "00780130500407",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P006",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0075-P007",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P001",
+    "codigo_fuente": "00780462481002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P002",
+    "codigo_fuente": "00786101390044",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P003",
+    "codigo_fuente": "00780130500409",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P004",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P005",
+    "codigo_fuente": "00780130500407",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P006",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P007",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P008",
+    "codigo_fuente": "00780130500415",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P009",
+    "codigo_fuente": "00780150500305",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P010",
+    "codigo_fuente": "00780130500408",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P011",
+    "codigo_fuente": "00780130500188",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P012",
+    "codigo_fuente": "00780130500515",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P013",
+    "codigo_fuente": "00780242051040",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P014",
+    "codigo_fuente": "00780130513364",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P015",
+    "codigo_fuente": "00040000739630",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P016",
+    "codigo_fuente": "00780242051011",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P017",
+    "codigo_fuente": "00780130500364",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P018",
+    "codigo_fuente": "00780130500365",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P019",
+    "codigo_fuente": "00040000739628",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P020",
+    "codigo_fuente": "00040000739629",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P021",
+    "codigo_fuente": "00040000725572",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P022",
+    "codigo_fuente": "00780130500541",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P023",
+    "codigo_fuente": "00780153400207",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P024",
+    "codigo_fuente": "00040000704916",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P025",
+    "codigo_fuente": "00040000739631",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P026",
+    "codigo_fuente": "00780311100164",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P028",
+    "codigo_fuente": "00780242051015",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P029",
+    "codigo_fuente": "00780311100165",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P030",
+    "codigo_fuente": "00780130500319",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P031",
+    "codigo_fuente": "00780130500244",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P032",
+    "codigo_fuente": "00780180010715",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0076-P035",
+    "codigo_fuente": "00780311100226",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P001",
+    "codigo_fuente": "00780462481002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P002",
+    "codigo_fuente": "00786101390044",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P003",
+    "codigo_fuente": "00780130500409",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P004",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P005",
+    "codigo_fuente": "00780130500407",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P006",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P007",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P008",
+    "codigo_fuente": "00780130500415",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P009",
+    "codigo_fuente": "00780150500305",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P010",
+    "codigo_fuente": "00780130500408",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P011",
+    "codigo_fuente": "00780130500188",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P012",
+    "codigo_fuente": "00780130500515",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P013",
+    "codigo_fuente": "00780242051040",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P014",
+    "codigo_fuente": "00780130513364",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P015",
+    "codigo_fuente": "00040000739630",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P016",
+    "codigo_fuente": "00780242051011",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P017",
+    "codigo_fuente": "00780130500364",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P018",
+    "codigo_fuente": "00780130500365",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P019",
+    "codigo_fuente": "00040000739628",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P020",
+    "codigo_fuente": "00040000739629",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P021",
+    "codigo_fuente": "00040000725572",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P022",
+    "codigo_fuente": "00780130500541",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P023",
+    "codigo_fuente": "00780153400207",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P024",
+    "codigo_fuente": "00040000704916",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P025",
+    "codigo_fuente": "00040000739631",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P026",
+    "codigo_fuente": "00780311100164",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P028",
+    "codigo_fuente": "00780242051015",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P029",
+    "codigo_fuente": "00780311100165",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P030",
+    "codigo_fuente": "00780130500319",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P031",
+    "codigo_fuente": "00780130500244",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P032",
+    "codigo_fuente": "00780180010715",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0077-P035",
+    "codigo_fuente": "00780311100226",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P003",
+    "codigo_fuente": "00780468206004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P004",
+    "codigo_fuente": "00780468206005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P006",
+    "codigo_fuente": "00780130500558",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P009",
+    "codigo_fuente": "00780223100002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P010",
+    "codigo_fuente": "00780130510005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P011",
+    "codigo_fuente": "00780223100003",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0079-P012",
+    "codigo_fuente": "00780180010004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P003",
+    "codigo_fuente": "00780468206004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P004",
+    "codigo_fuente": "00780468206005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P006",
+    "codigo_fuente": "00780130500558",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P009",
+    "codigo_fuente": "00780223100002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P010",
+    "codigo_fuente": "00780130510005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P011",
+    "codigo_fuente": "00780223100003",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P012",
+    "codigo_fuente": "00780180010004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P013",
+    "codigo_fuente": "00780130500416",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P014",
+    "codigo_fuente": "00780180000207",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P015",
+    "codigo_fuente": "00780131515160",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P016",
+    "codigo_fuente": "00780956240118",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P017",
+    "codigo_fuente": "00780130510025",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P018",
+    "codigo_fuente": "00780130500151",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P019",
+    "codigo_fuente": "00780180000002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P020",
+    "codigo_fuente": "00780180000205",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P021",
+    "codigo_fuente": "00780130500556",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P022",
+    "codigo_fuente": "00780130510145",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P023",
+    "codigo_fuente": "00780956240121",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P024",
+    "codigo_fuente": "00780130500413",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P025",
+    "codigo_fuente": "00780180010001",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P026",
+    "codigo_fuente": "00780130500564",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P027",
+    "codigo_fuente": "00780130500279",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P028",
+    "codigo_fuente": "00780180010211",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P029",
+    "codigo_fuente": "00780242000716",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P030",
+    "codigo_fuente": "00780180010753",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P031",
+    "codigo_fuente": "00780130510135",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P032",
+    "codigo_fuente": "00780468206006",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P033",
+    "codigo_fuente": "00780130500557",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P034",
+    "codigo_fuente": "00780180010616",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0080-P035",
+    "codigo_fuente": "00780468206019",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P003",
+    "codigo_fuente": "00780468206004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P004",
+    "codigo_fuente": "00780468206005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P006",
+    "codigo_fuente": "00780130500558",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P009",
+    "codigo_fuente": "00780223100002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P010",
+    "codigo_fuente": "00780130510005",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P011",
+    "codigo_fuente": "00780223100003",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P012",
+    "codigo_fuente": "00780180010004",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P013",
+    "codigo_fuente": "00780130500416",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P014",
+    "codigo_fuente": "00780180000207",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P015",
+    "codigo_fuente": "00780131515160",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P016",
+    "codigo_fuente": "00780956240118",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P017",
+    "codigo_fuente": "00780130510025",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P018",
+    "codigo_fuente": "00780130500151",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P019",
+    "codigo_fuente": "00780180000002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P020",
+    "codigo_fuente": "00780180000205",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P021",
+    "codigo_fuente": "00780130500556",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P022",
+    "codigo_fuente": "00780130510145",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P023",
+    "codigo_fuente": "00780956240121",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P024",
+    "codigo_fuente": "00780130500413",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P025",
+    "codigo_fuente": "00780180010001",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P026",
+    "codigo_fuente": "00780130500564",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P027",
+    "codigo_fuente": "00780130500279",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P028",
+    "codigo_fuente": "00780180010211",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P029",
+    "codigo_fuente": "00780242000716",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P030",
+    "codigo_fuente": "00780180010753",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P031",
+    "codigo_fuente": "00780130510135",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P032",
+    "codigo_fuente": "00780468206006",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P033",
+    "codigo_fuente": "00780130500557",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P034",
+    "codigo_fuente": "00780180010616",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P035",
+    "codigo_fuente": "00780468206019",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P036",
+    "codigo_fuente": "00780130500205",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P038",
+    "codigo_fuente": "00780180010036",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P039",
+    "codigo_fuente": "00040000696183",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0081-P040",
+    "codigo_fuente": "00040000774263",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0083-P004",
+    "codigo_fuente": "00780223700081",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P004",
+    "codigo_fuente": "00780223700081",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P019",
+    "codigo_fuente": "00780209500009",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P020",
+    "codigo_fuente": "00008490900529",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P023",
+    "codigo_fuente": "00780223700115",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P029",
+    "codigo_fuente": "00780257503118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0084-P034",
+    "codigo_fuente": "00885813505402",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0087-P001",
+    "codigo_fuente": "00780241037103",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0087-P002",
+    "codigo_fuente": "00780241000034",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0087-P003",
+    "codigo_fuente": "00780241000087",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0087-P004",
+    "codigo_fuente": "00780241000526",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0087-P006",
+    "codigo_fuente": "00780241000565",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P001",
+    "codigo_fuente": "00780241037103",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P002",
+    "codigo_fuente": "00780241000034",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P003",
+    "codigo_fuente": "00780241000087",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P004",
+    "codigo_fuente": "00780241000526",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P006",
+    "codigo_fuente": "00780241000565",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P009",
+    "codigo_fuente": "00780241000035",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P010",
+    "codigo_fuente": "00780241000289",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P012",
+    "codigo_fuente": "00780241013710",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P017",
+    "codigo_fuente": "00844529016403",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P022",
+    "codigo_fuente": "00844529011831",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0088-P023",
+    "codigo_fuente": "00780295000661",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0091-P002",
+    "codigo_fuente": "00780463883135",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0091-P003",
+    "codigo_fuente": "00780463883133",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0091-P004",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0091-P005",
+    "codigo_fuente": "00780150500305",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P002",
+    "codigo_fuente": "00780463883135",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P003",
+    "codigo_fuente": "00780463883133",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P004",
+    "codigo_fuente": "00780150500306",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P005",
+    "codigo_fuente": "00780150500305",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P014",
+    "codigo_fuente": "00780462147122",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P015",
+    "codigo_fuente": "00844529000429",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P016",
+    "codigo_fuente": "00780463883134",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P019",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P020",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0092-P025",
+    "codigo_fuente": "00780130500205",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0093-P005",
+    "codigo_fuente": "00844529079491",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P005",
+    "codigo_fuente": "00844529079491",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P014",
+    "codigo_fuente": "00844529011831",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P015",
+    "codigo_fuente": "00780241000502",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P016",
+    "codigo_fuente": "00761303125982",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P017",
+    "codigo_fuente": "00844529031151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P018",
+    "codigo_fuente": "00761303519182",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P026",
+    "codigo_fuente": "00761303001906",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P027",
+    "codigo_fuente": "00780295000442",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P028",
+    "codigo_fuente": "00780241035080",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0094-P031",
+    "codigo_fuente": "00780241035065",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0097-P003",
+    "codigo_fuente": "00780223700081",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0097-P007",
+    "codigo_fuente": "00780223700115",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0100-P006",
+    "codigo_fuente": "00780209500009",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0103-P001",
+    "codigo_fuente": "00775024304288",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0103-P002",
+    "codigo_fuente": "00775024303033",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0103-P003",
+    "codigo_fuente": "00775024306273",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0103-P008",
+    "codigo_fuente": "00775150636050",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0103-P012",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0104-P007",
+    "codigo_fuente": "00780153400318",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0105-P003",
+    "codigo_fuente": "00780250018448",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0105-P006",
+    "codigo_fuente": "00780257500055",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0106-P003",
+    "codigo_fuente": "00780250018448",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0106-P006",
+    "codigo_fuente": "00780257500055",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0107-P003",
+    "codigo_fuente": "00780250018448",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0107-P006",
+    "codigo_fuente": "00780257500055",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0109-P005",
+    "codigo_fuente": "00780180010725",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0109-P007",
+    "codigo_fuente": "00780230078589",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0110-P005",
+    "codigo_fuente": "00780180010725",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0110-P007",
+    "codigo_fuente": "00780230078589",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0110-P016",
+    "codigo_fuente": "00780180010727",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0110-P020",
+    "codigo_fuente": "00780257534113",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0110-P023",
+    "codigo_fuente": "00780257534119",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido",
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P009",
+    "codigo_fuente": "00040000831252",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P010",
+    "codigo_fuente": "00040000831250",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P014",
+    "codigo_fuente": "00040000831249",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P015",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P016",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0114-P019",
+    "codigo_fuente": "00040000749764",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P009",
+    "codigo_fuente": "00040000831252",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P010",
+    "codigo_fuente": "00040000831250",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P014",
+    "codigo_fuente": "00040000831249",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P015",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P016",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0115-P019",
+    "codigo_fuente": "00040000749764",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P009",
+    "codigo_fuente": "00040000831252",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P010",
+    "codigo_fuente": "00040000831250",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P014",
+    "codigo_fuente": "00040000831249",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P015",
+    "codigo_fuente": "00780150500304",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P016",
+    "codigo_fuente": "00780150500303",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0116-P019",
+    "codigo_fuente": "00040000749764",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0117-P004",
+    "codigo_fuente": "00780012074906",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0117-P006",
+    "codigo_fuente": "00780222568984",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0118-P004",
+    "codigo_fuente": "00780012074906",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0118-P006",
+    "codigo_fuente": "00780222568984",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0119-P004",
+    "codigo_fuente": "00780012074906",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0119-P006",
+    "codigo_fuente": "00780222568984",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0120-P002",
+    "codigo_fuente": "00040005143341",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0120-P003",
+    "codigo_fuente": "00007889530001",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0120-P010",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P002",
+    "codigo_fuente": "00040005143341",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P003",
+    "codigo_fuente": "00007889530001",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P010",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P014",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P019",
+    "codigo_fuente": "00062891524326",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P023",
+    "codigo_fuente": "00761303157152",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P024",
+    "codigo_fuente": "00780015908118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P025",
+    "codigo_fuente": "00761303157144",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P027",
+    "codigo_fuente": "00007874230890",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P029",
+    "codigo_fuente": "00007889531002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P032",
+    "codigo_fuente": "00761303125932",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P033",
+    "codigo_fuente": "00780241040035",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P034",
+    "codigo_fuente": "00063314810001",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0121-P035",
+    "codigo_fuente": "00780241022530",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P002",
+    "codigo_fuente": "00040005143341",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P003",
+    "codigo_fuente": "00007889530001",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P010",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P014",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P019",
+    "codigo_fuente": "00062891524326",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P023",
+    "codigo_fuente": "00761303157152",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P024",
+    "codigo_fuente": "00780015908118",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P025",
+    "codigo_fuente": "00761303157144",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P027",
+    "codigo_fuente": "00007874230890",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P029",
+    "codigo_fuente": "00007889531002",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P032",
+    "codigo_fuente": "00761303125932",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P033",
+    "codigo_fuente": "00780241040035",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P034",
+    "codigo_fuente": "00063314810001",
+    "incidencias": [
+      "marca_no_determinada",
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P035",
+    "codigo_fuente": "00780241022530",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0122-P041",
+    "codigo_fuente": "00780015908117",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0124-P001",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0124-P005",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0124-P006",
+    "codigo_fuente": "00780460893062",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0124-P007",
+    "codigo_fuente": "00040005049945",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P001",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P005",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P006",
+    "codigo_fuente": "00780460893062",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P007",
+    "codigo_fuente": "00040005049945",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P010",
+    "codigo_fuente": "00061414328044",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0125-P011",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P001",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P005",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P006",
+    "codigo_fuente": "00780460893062",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P007",
+    "codigo_fuente": "00040005049945",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P010",
+    "codigo_fuente": "00061414328044",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0126-P011",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P001",
+    "codigo_fuente": "00007874230891",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P005",
+    "codigo_fuente": "00019434617688",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P006",
+    "codigo_fuente": "00780460893062",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P007",
+    "codigo_fuente": "00040005049945",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P010",
+    "codigo_fuente": "00061414328044",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0127-P011",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0128-P002",
+    "codigo_fuente": "00780460872011",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0129-P002",
+    "codigo_fuente": "00780460872011",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0130-P002",
+    "codigo_fuente": "00780460872011",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0135-P011",
+    "codigo_fuente": "00007874223126",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0136-P011",
+    "codigo_fuente": "00007874223126",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0136-P012",
+    "codigo_fuente": "00780241000419",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0140-P012",
+    "codigo_fuente": "00780241000419",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0140-P018",
+    "codigo_fuente": "00007874223126",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0141-P012",
+    "codigo_fuente": "00780241000419",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0141-P018",
+    "codigo_fuente": "00007874223126",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0144-P008",
+    "codigo_fuente": "00750101700440",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0144-P010",
+    "codigo_fuente": "00780209500009",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0145-P008",
+    "codigo_fuente": "00750101700440",
+    "incidencias": [
+      "contenido_no_normalizado_desde_titulo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0145-P010",
+    "codigo_fuente": "00780209500009",
+    "incidencias": [
+      "marca_no_determinada"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0147-P001",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0148-P001",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0149-P001",
+    "codigo_fuente": "00775024307792",
+    "incidencias": [
+      "pack_o_multiple_revisar_contenido"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0150-P001",
+    "codigo_fuente": "00780241000454",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0150-P005",
+    "codigo_fuente": "00780241037102",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0150-P010",
+    "codigo_fuente": "00844529174236",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0150-P012",
+    "codigo_fuente": "00780241000453",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P001",
+    "codigo_fuente": "00780241000454",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P005",
+    "codigo_fuente": "00780241037102",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P010",
+    "codigo_fuente": "00844529174236",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P012",
+    "codigo_fuente": "00780241000453",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P013",
+    "codigo_fuente": "00780241000289",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P014",
+    "codigo_fuente": "00844529016389",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P018",
+    "codigo_fuente": "00780295000663",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0151-P019",
+    "codigo_fuente": "00780295000661",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P002",
+    "codigo_fuente": "00780241000502",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P003",
+    "codigo_fuente": "00780241035120",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P006",
+    "codigo_fuente": "00780241035080",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P007",
+    "codigo_fuente": "00761303519182",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P009",
+    "codigo_fuente": "00761303519179",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0154-P010",
+    "codigo_fuente": "00844529031151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P002",
+    "codigo_fuente": "00780241000502",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P003",
+    "codigo_fuente": "00780241035120",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P006",
+    "codigo_fuente": "00780241035080",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P007",
+    "codigo_fuente": "00761303519182",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P009",
+    "codigo_fuente": "00761303519179",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P010",
+    "codigo_fuente": "00844529031151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P013",
+    "codigo_fuente": "00844529011831",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P014",
+    "codigo_fuente": "00780295000442",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0155-P015",
+    "codigo_fuente": "00761303125982",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P002",
+    "codigo_fuente": "00780241000502",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P003",
+    "codigo_fuente": "00780241035120",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P006",
+    "codigo_fuente": "00780241035080",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P007",
+    "codigo_fuente": "00761303519182",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P009",
+    "codigo_fuente": "00761303519179",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P010",
+    "codigo_fuente": "00844529031151",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P013",
+    "codigo_fuente": "00844529011831",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P014",
+    "codigo_fuente": "00780295000442",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  },
+  {
+    "observacion_id": "C001-L0156-P015",
+    "codigo_fuente": "00761303125982",
+    "incidencias": [
+      "oferta_multiple_preservada_sin_prorrateo"
+    ]
+  }
+]

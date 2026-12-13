@@ -1,0 +1,338 @@
+[
+  {
+    "indice": 0,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado Bucal",
+      "subcategoria": "Pasta Dental",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/pasta-dental/72387472_88733049_71758797",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 3
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado Bucal",
+      "subcategoria": "Cepillo Dental",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/cepillo-dental/72387472_88733049_86524790",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 3
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado Bucal",
+      "subcategoria": "Enjuague Bucal",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 2
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado Bucal",
+      "subcategoria": "Hilo dental y accesorios",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/hilo-dental-y-accesorios/72387472_88733049_08263719",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado Bucal",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-Personal/cuidado-bucal/72387472_88733049",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 7
+  },
+  {
+    "indice": 5,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Desodorantes y cuidado corporal",
+      "subcategoria": "Desodorantes",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 7
+  },
+  {
+    "indice": 6,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Desodorantes y cuidado corporal",
+      "subcategoria": "Accesorios de baño",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/accesorios-de-bao/72387472_37200412_30167695",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 7,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Desodorantes y cuidado corporal",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/72387472_37200412",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 7
+  },
+  {
+    "indice": 8,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Jabones",
+      "subcategoria": "Jabón liquido",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabon-liquido/72387472_38253071_42509266",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 3
+  },
+  {
+    "indice": 9,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Jabones",
+      "subcategoria": "Gel de ducha",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/gel-de-ducha/72387472_38253071_87395001",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 10,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Jabones",
+      "subcategoria": "Jabón en barra",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabn-en-barra/72387472_38253071_49365759",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 11,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Jabones",
+      "subcategoria": "Jabones infantiles",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/jabones-infantiles/72387472_38253071_89204809",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 12,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Jabones",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/jabones/72387472_38253071",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 5
+  },
+  {
+    "indice": 13,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Calzones y copas menstruales",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/calzones-y-copas-menstruales/72387472_69099803_67365333",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 14,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Protectores diarios",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/protectores-diarios/72387472_69099803_78052493",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 1
+  },
+  {
+    "indice": 15,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Toallas higienicas y tampones",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/toallas-higienicas-y-tampones/72387472_69099803_69659719",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 2
+  },
+  {
+    "indice": 16,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Jabones intimos y pañitos",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/jabones-intimos-y-panitos/72387472_69099803_12938180",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 17,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Incontinencia",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/incontinencia/72387472_69099803_06635681",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 18,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Protección femenina",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 4
+  },
+  {
+    "indice": 19,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Salud y suplementos",
+      "subcategoria": "Vitaminas y suplementos",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/vitaminas-y-suplementos/72387472_67725176_42056040",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 2
+  },
+  {
+    "indice": 20,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Salud y suplementos",
+      "subcategoria": "Primeros auxilios",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/primeros-auxilios/72387472_67725176_09893877",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 2
+  },
+  {
+    "indice": 21,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Salud y suplementos",
+      "subcategoria": "Bienestar sexual",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/bienestar-sexual/72387472_67725176_23429133",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 22,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Salud y suplementos",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/salud-y-suplementos/72387472_67725176",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 4
+  },
+  {
+    "indice": 23,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado adulto mayor",
+      "subcategoria": "Lentes de descanso",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/lentes-de-descanso/72387472_32027656_38373177",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "sin_resultados_verificables",
+    "paginas": 0
+  },
+  {
+    "indice": 24,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado adulto mayor",
+      "subcategoria": "Pants y pañales",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/pants-y-panales/72387472_32027656_20427727",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 2
+  },
+  {
+    "indice": 25,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado adulto mayor",
+      "subcategoria": "Apósitos y toallas húmedas",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/apositos-y-toallas-humedas/72387472_32027656_86394035",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 26,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado adulto mayor",
+      "subcategoria": "Protectores de cama y accesorios",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/protectores-de-cama-y-accesorios/72387472_32027656_16241235",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "igual_total_anunciado",
+    "paginas": 1
+  },
+  {
+    "indice": 27,
+    "ruta": {
+      "categoria": "Higiene y Cuidado Personal",
+      "grupo": "Cuidado adulto mayor",
+      "subcategoria": "Revisar Todo",
+      "url": "https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-adulto-mayor/72387472_32027656",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "parcial",
+    "paginas": 2
+  }
+]

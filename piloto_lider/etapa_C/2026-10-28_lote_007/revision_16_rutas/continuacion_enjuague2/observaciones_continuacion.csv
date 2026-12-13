@@ -1,0 +1,481 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior,lote,subcategoria_grupo_original,ruta_categoria_completa,vendedor,fuente_atributos,moneda,base_precio_publicado,disponibilidad,fuente_comuna,pertenencia_estado,patrocinado,criterio_vista,fechas_motivo,version_catalogo,numero_pertenencias,subcategoria
+C007R16CE2-E0001,00780467049002,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague bucal Zero Alcohol Sabor Menta, 500 mL",Fresh up,500 mL,500.0,mL,,3690,,,,738,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-bucal-Zero-Alcohol-Sabor-Menta-500-mL/00780467049002,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague bucal Zero Alcohol Sabor Menta, 500 mL
+Agregar
+$3.690
+precio actual $3.690
+$738/100ml
+Fresh up
+Enjuague bucal Zero Alcohol Sabor Menta, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0002,00069702950518,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Blanqueador, 473 mL",TheraBreath,473 mL,473.0,mL,,14990,,,,3169,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Blanqueador-473-mL/00069702950518,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Blanqueador, 473 mL
+Agregar
+$14.990
+precio actual $14.990
+$3.169/LT
+TheraBreath
+Enjuague Bucal Blanqueador, 473 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0003,00770203188794,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Cuidado Total Zero Alcohol, 500 mL",Listerine,500 mL,500.0,mL,,10490,,,,2098,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Cuidado-Total-Zero-Alcohol-500-mL/00770203188794,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Cuidado Total Zero Alcohol, 500 mL
+Agregar
+$10.490
+precio actual $10.490
+$2.098/100ml
+Listerine
+Enjuague Bucal Cuidado Total Zero Alcohol, 500 mL
+10
+5 de 5 estrellas. 10 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0004,00068113103642,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Múltiples Beneficios, 1 L",Equate,1 L,1.0,L,,4390,,,,439,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-M-ltiples-Beneficios-1-L/00068113103642,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Múltiples Beneficios, 1 L
+Agregar
+$4.390
+precio actual $4.390
+$439/100ml
+Equate
+Enjuague Bucal Múltiples Beneficios, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0005,00069702910116,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Ice Mint, 473 mL",TheraBreath,473 mL,473.0,mL,,10150,,10150,12490,2146,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Ice-Mint-473-mL/00069702910116,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Ice Mint, 473 mL
+Rebaja
+Agregar
+$10.150
+precio actual $10.150, Costaba $12.490
+$2.146/100ml
+$12.490
+Ahorra $2.340
+TheraBreath
+Enjuague Bucal Ice Mint, 473 mL
+858
+5 de 5 estrellas. 858 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0006,00780467049041,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague bucal Zero Alcohol con Flúor Sabor Menta, 500 mL",Fresh up,500 mL,500.0,mL,,4490,,,,898,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-bucal-Zero-Alcohol-con-Fl-or-Sabor-Menta-500-mL/00780467049041,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague bucal Zero Alcohol con Flúor Sabor Menta, 500 mL
+Agregar
+$4.490
+precio actual $4.490
+$898/100ml
+Fresh up
+Enjuague bucal Zero Alcohol con Flúor Sabor Menta, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0007,00789102404262,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Plax Ice Infinity Ice Infinity, 500+180 mL",Colgate,180 mL,180.0,mL,,10290,,,,1513,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Ice-Infinity-Ice-Infinity-500-180-mL/00789102404262,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Plax Ice Infinity Ice Infinity, 500+180 mL
+Agregar
+$10.290
+precio actual $10.290
+$1.513/100ml
+Colgate
+Enjuague Bucal Plax Ice Infinity Ice Infinity, 500+180 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0008,00789102413640,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Plax Fresh Mint, 250 mL",Colgate,250 mL,250.0,mL,,5490,,,,2196,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Plax-Fresh-Mint-250-mL/00789102413640,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Plax Fresh Mint, 250 mL
+Agregar
+$5.490
+precio actual $5.490
+$2.196/100ml
+Colgate
+Enjuague Bucal Plax Fresh Mint, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0009,00069702910016,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Mild Mint, 473 mL",TheraBreath,473 mL,473.0,mL,,12490,,,,2641,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Mild-Mint-473-mL/00069702910016,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Mild Mint, 473 mL
+Agregar
+$12.490
+precio actual $12.490
+$2.641/100ml
+TheraBreath
+Enjuague Bucal Mild Mint, 473 mL
+1275
+5 de 5 estrellas. 1275 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0010,00770203543233,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Cool Mint, 500 mL",Listerine,500 mL,500.0,mL,,8490,,,,1698,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Cool-Mint-500-mL/00770203543233,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Cool Mint, 500 mL
+Agregar
+$8.490
+precio actual $8.490
+$1.698/100ml
+Listerine
+Enjuague Bucal Cool Mint, 500 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0011,00081915602020,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,"Enjuague Bucal Hello Carbón, 473 mL",Hello,473 mL,473.0,mL,,8590,,,,1816,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Hello-Carb-n-473-mL/00081915602020,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Hello Carbón, 473 mL
+$8.590
+precio actual $8.590
+$1.816/100ml
+Hello
+Enjuague Bucal Hello Carbón, 473 mL
+79
+4 de 5 estrellas. 79 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0012,00789102413610,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Cuidado bucal,Enjuague bucal,subcategoria,Enjuague Bucal Colgate Plax Ice,Colgate,,,,,8990,,,,1798,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:43:43.918Z,https://www.lider.cl/ip/Enjuague-Bucal-Colgate-Plax-Ice/00789102413610,https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_4526384?facet=retailer_type%3ALider&page=2&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/enjuague-bucal/72387472_88733049_57734500,lecturas_tarjetas.json,6,"Enjuague Bucal Colgate Plax Ice
+$8.990
+precio actual $8.990
+$1.798/100ml
+Colgate
+Enjuague Bucal Colgate Plax Ice
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Cuidado bucal,Higiene y cuidado personal > Cuidado bucal > Enjuague bucal,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,Enjuague bucal
+C007R16CE2-E0013,00400590003671,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Invisible Black & White Hombre, 150 mL",NIVEA,150 mL,150.0,mL,,3590,,,,2393,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Invisible-Black-White-Hombre-150-mL/00400590003671,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Nivea Invisible Black & White Hombre, 150 mL
+2 x $5090
+Combinar
+Agregar
+$3.590
+precio actual $3.590
+$2.393/100ml
+NIVEA
+Desodorante Aerosol Nivea Invisible Black & White Hombre, 150 mL
+5
+5 de 5 estrellas. 5 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0014,00750954607796,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Spray Lady Speed Stick Fresh Protección Mujer, 91 g 2 Un",Lady Speed Stick,91 g,91.0,g,,4550,,,5990,1517,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Spray-Lady-Speed-Stick-Fresh-Protecci-n-Mujer-91-g-2-Un/00750954607796,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Spray Lady Speed Stick Fresh Protección Mujer, 91 g 2 Un
+2 x $9090
+Combinar
+Agregar
+$4.550
+precio actual $4.550, Costaba $5.990
+$1.517/100ml
+$5.990
+Ahorra $1.440
+Lady Speed Stick
+Desodorante Spray Lady Speed Stick Fresh Protección Mujer, 91 g 2 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0015,00400580866379,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Sensitive Protect Hombre, 150 mL",NIVEA,150 mL,150.0,mL,,3590,,,,2393,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Sensitive-Protect-Hombre-150-mL/00400580866379,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Nivea Sensitive Protect Hombre, 150 mL
+2 x $5090
+Combinar
+Agregar
+$3.590
+precio actual $3.590
+$2.393/100ml
+NIVEA
+Desodorante Aerosol Nivea Sensitive Protect Hombre, 150 mL
+131
+5 de 5 estrellas. 131 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0016,00400590003664,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Invisible Black and White Mujer, 150 mL",NIVEA,150 mL,150.0,mL,,3590,,,,2362,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Invisible-Black-and-White-Mujer-150-mL/00400590003664,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Nivea Invisible Black and White Mujer, 150 mL
+2 x $5090
+Combinar
+Agregar
+$3.590
+precio actual $3.590
+$2.362/100ml
+NIVEA
+Desodorante Aerosol Nivea Invisible Black and White Mujer, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0017,00400600004383,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Nivea Dermo Control Clinical Mujer, 54 mL",NIVEA,54 mL,54.0,mL,Barra,6490,,,,12019,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Nivea-Dermo-Control-Clinical-Mujer-54-mL/00400600004383,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Nivea Dermo Control Clinical Mujer, 54 mL
+2 x $9490
+Agregar
+$6.490
+precio actual $6.490
+$12.019/100ml
+NIVEA
+Desodorante Barra Nivea Dermo Control Clinical Mujer, 54 mL
+3
+4 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0018,00779129302877,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Black Hombre, 152 mL",Axe,152 mL,152.0,mL,,3490,,,,3966,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Black-Hombre-152-mL/00779129302877,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Axe Black Hombre, 152 mL
+Agregar
+$3.490
+precio actual $3.490
+$3.966/100gr
+Axe
+Desodorante Aerosol Axe Black Hombre, 152 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0019,00750954605643,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Gel Speed Stick Adn Hombre, 85 g",Speed Stick,85 g,85.0,g,Gel,3000,,3000,5750,3530,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Gel-Speed-Stick-Adn-Hombre-85-g/00750954605643,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Gel Speed Stick Adn Hombre, 85 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $5.750
+$3.530/100gr
+$5.750
+Ahorra $2.750
+Speed Stick
+Desodorante Gel Speed Stick Adn Hombre, 85 g
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0020,00779129304379,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Para Hombre Marine Hombre, 150 mL",Axe,150 mL,150.0,mL,,3490,,,,3598,ZP,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Para-Hombre-Marine-Hombre-150-mL/00779129304379,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Axe Para Hombre Marine Hombre, 150 mL
+2 x $5890
+Combinar
+Agregar
+$3.490
+precio actual $3.490
+$3.598/ZP
+Axe
+Desodorante Aerosol Axe Para Hombre Marine Hombre, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0021,00779129304380,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Axe Para Hombre Musk Hombre, 150 mL",Axe,150 mL,150.0,mL,,3490,,,,3598,ZP,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Axe-Para-Hombre-Musk-Hombre-150-mL/00779129304380,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Axe Para Hombre Musk Hombre, 150 mL
+2 x $5890
+Combinar
+Agregar
+$3.490
+precio actual $3.490
+$3.598/ZP
+Axe
+Desodorante Aerosol Axe Para Hombre Musk Hombre, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0022,00780490061095,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Etiquet On Clásico Mujer, 60 g",Etiquet,60 g,60.0,g,,1990,,1990,2390,3316,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Etiquet-On-Cl-sico-Mujer-60-g/00780490061095,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll On Etiquet On Clásico Mujer, 60 g
+Rebaja
+Agregar
+$1.990
+precio actual $1.990, Costaba $2.390
+$3.316/100gr
+$2.390
+Ahorra $400
+Etiquet
+Desodorante Roll On Etiquet On Clásico Mujer, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0023,00779129305166,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Dove All Body Raspberry Mujer, 150 mL",Dove,150 mL,150.0,mL,,4990,,,,33267,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Dove-All-Body-Raspberry-Mujer-150-mL/00779129305166,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Dove All Body Raspberry Mujer, 150 mL
+Agregar
+$4.990
+precio actual $4.990
+$33.267/LT
+Dove
+Desodorante Aerosol Dove All Body Raspberry Mujer, 150 mL
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0024,00750954600447,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Lady Speed Stick Pro5 Protección Avanzada Mujer, 45 g",Lady Speed Stick,45 g,45.0,g,Barra,4490,,,,9978,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Lady-Speed-Stick-Pro5-Protecci-n-Avanzada-Mujer-45-g/00750954600447,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Lady Speed Stick Pro5 Protección Avanzada Mujer, 45 g
+2 x $6090
+Combinar
+Agregar
+$4.490
+precio actual $4.490
+$9.978/100gr
+Lady Speed Stick
+Desodorante Barra Lady Speed Stick Pro5 Protección Avanzada Mujer, 45 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0025,00400590037645,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Invisible For Black & White Fresh Hombre, 150 mL",NIVEA,150 mL,150.0,mL,,3590,,,,2393,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Invisible-For-Black-White-Fresh-Hombre-150-mL/00400590037645,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Nivea Invisible For Black & White Fresh Hombre, 150 mL
+2 x $5090
+Combinar
+Agregar
+$3.590
+precio actual $3.590
+$2.393/100ml
+NIVEA
+Desodorante Aerosol Nivea Invisible For Black & White Fresh Hombre, 150 mL
+4
+4 de 5 estrellas. 4 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0026,00750954604532,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Gel Speed Stick Ultra Hombre, 85 g",Speed Stick,85 g,85.0,g,Gel,3000,,3000,5750,3530,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Gel-Speed-Stick-Ultra-Hombre-85-g/00750954604532,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Gel Speed Stick Ultra Hombre, 85 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $5.750
+$3.530/100gr
+$5.750
+Ahorra $2.750
+Speed Stick
+Desodorante Gel Speed Stick Ultra Hombre, 85 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0027,00000007507943,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g",Dove,58 g,58.0,g,,5390,,5390,6890,5390,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Crema-Dove-Clinical-Tono-Uniforme-Mujer-58-g/00000007507943,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g
+Rebaja
+Agregar
+$5.390
+precio actual $5.390, Costaba $6.890
+$5.390/100gr
+$6.890
+Ahorra $1.500
+Dove
+Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0028,00400590049570,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Nivea Men Deep Black Wood Antitranspirante Hombre, 150 mL",NIVEA,150 mL,150.0,mL,,3590,,,,2393,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Nivea-Men-Deep-Black-Wood-Antitranspirante-Hombre-150-mL/00400590049570,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Nivea Men Deep Black Wood Antitranspirante Hombre, 150 mL
+2 x $5090
+Combinar
+Agregar
+$3.590
+precio actual $3.590
+$2.393/100ml
+NIVEA
+Desodorante Aerosol Nivea Men Deep Black Wood Antitranspirante Hombre, 150 mL
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0029,00779129305154,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona All Body Wild Rose Unisex, 150 mL",Rexona,150 mL,150.0,mL,,4990,,,,33267,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-All-Body-Wild-Rose-Unisex-150-mL/00779129305154,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Rexona All Body Wild Rose Unisex, 150 mL
+Agregar
+$4.990
+precio actual $4.990
+$33.267/LT
+Rexona
+Desodorante Aerosol Rexona All Body Wild Rose Unisex, 150 mL
+2
+5 de 5 estrellas. 2 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0030,00000007508164,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g",Dove,58 g,58.0,g,,4490,,4490,5990,7742,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Crema-Dove-Clinical-Tono-Uniforme-Mujer-58-g/00000007508164,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g
+Rebaja
+Agregar
+$4.490
+precio actual $4.490, Costaba $5.990
+$7.742/100gr
+$5.990
+Ahorra $1.500
+Dove
+Desodorante Crema Dove Clinical Tono Uniforme Mujer, 58 g
+6
+5 de 5 estrellas. 6 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0031,00779129302588,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Antitranspirante Axe Dark Temptation Hombre, 152 mL",Axe,152 mL,152.0,mL,,3490,,,,38778,KG,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Antitranspirante-Axe-Dark-Temptation-Hombre-152-mL/00779129302588,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Antitranspirante Axe Dark Temptation Hombre, 152 mL
+Agregar
+$3.490
+precio actual $3.490
+$38.778/KG
+Axe
+Desodorante Antitranspirante Axe Dark Temptation Hombre, 152 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0032,00779129304947,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona Men Fútbol Fanatics Hombre, 150 mL",Rexona,150 mL,150.0,mL,,3790,,,,4258,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Men-F-tbol-Fanatics-Hombre-150-mL/00779129304947,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Rexona Men Fútbol Fanatics Hombre, 150 mL
+2 x $6090
+Combinar
+Agregar
+$3.790
+precio actual $3.790
+$4.258/100gr
+Rexona
+Desodorante Aerosol Rexona Men Fútbol Fanatics Hombre, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0033,00779464017262,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll On Etiquet On Delicious Mujer, 60 g",Etiquet,60 g,60.0,g,,1990,,1990,2390,3316,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Etiquet-On-Delicious-Mujer-60-g/00779464017262,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll On Etiquet On Delicious Mujer, 60 g
+Rebaja
+Agregar
+$1.990
+precio actual $1.990, Costaba $2.390
+$3.316/100gr
+$2.390
+Ahorra $400
+Etiquet
+Desodorante Roll On Etiquet On Delicious Mujer, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0034,00400580825762,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Nivea Sensitive Protect Hombre, 50 g",NIVEA,50 g,50.0,g,,3000,,,,6000,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Nivea-Sensitive-Protect-Hombre-50-g/00400580825762,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll-On Nivea Sensitive Protect Hombre, 50 g
+Agregar
+$3.000
+precio actual $3.000
+$6.000/100ml
+NIVEA
+Desodorante Roll-On Nivea Sensitive Protect Hombre, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0035,00750103590759,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Speed Stick Hipoalergénico Efecto Seco Hombre, 50 g",Speed Stick,50 g,50.0,g,Barra,4490,,,,8980,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Speed-Stick-Hipoalerg-nico-Efecto-Seco-Hombre-50-g/00750103590759,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Speed Stick Hipoalergénico Efecto Seco Hombre, 50 g
+2 x $6090
+Combinar
+Agregar
+$4.490
+precio actual $4.490
+$8.980/100gr
+Speed Stick
+Desodorante Barra Speed Stick Hipoalergénico Efecto Seco Hombre, 50 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0036,00750954601554,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Gel Lady Speed Stick Fresh Mujer, 65 g",Lady Speed Stick,65 g,65.0,g,Gel,3000,,3000,5750,4615,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Gel-Lady-Speed-Stick-Fresh-Mujer-65-g/00750954601554,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Gel Lady Speed Stick Fresh Mujer, 65 g
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $5.750
+$4.615/100gr
+$5.750
+Ahorra $2.750
+Lady Speed Stick
+Desodorante Gel Lady Speed Stick Fresh Mujer, 65 g
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0037,00400590054255,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Nivea Black & White Gold Mujer, 50 mL",NIVEA,50 mL,50.0,mL,,3000,,,,6000,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Nivea-Black-White-Gold-Mujer-50-mL/00400590054255,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll-On Nivea Black & White Gold Mujer, 50 mL
+Agregar
+$3.000
+precio actual $3.000
+$6.000/100ml
+NIVEA
+Desodorante Roll-On Nivea Black & White Gold Mujer, 50 mL
+219
+5 de 5 estrellas. 219 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0038,00400600004382,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Nivea Clinical Dermo Control Hombre, 54 mL",NIVEA,54 mL,54.0,mL,Barra,6490,,,,12019,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Nivea-Clinical-Dermo-Control-Hombre-54-mL/00400600004382,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Nivea Clinical Dermo Control Hombre, 54 mL
+2 x $9490
+Agregar
+$6.490
+precio actual $6.490
+$12.019/100ml
+NIVEA
+Desodorante Barra Nivea Clinical Dermo Control Hombre, 54 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0039,00779129304950,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Rexona Men Hombre Hombre, 150 mL",Rexona,150 mL,150.0,mL,,3790,,,,4258,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Men-Hombre-Hombre-150-mL/00779129304950,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Rexona Men Hombre Hombre, 150 mL
+2 x $6090
+Combinar
+Agregar
+$3.790
+precio actual $3.790
+$4.258/100gr
+Rexona
+Desodorante Aerosol Rexona Men Hombre Hombre, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0040,00400580825766,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Nivea Pearl & Beauty Mujer, 50 g",NIVEA,50 g,50.0,g,,3000,,,,6000,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Nivea-Pearl-Beauty-Mujer-50-g/00400580825766,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll-On Nivea Pearl & Beauty Mujer, 50 g
+Agregar
+$3.000
+precio actual $3.000
+$6.000/100ml
+NIVEA
+Desodorante Roll-On Nivea Pearl & Beauty Mujer, 50 g
+340
+4 de 5 estrellas. 340 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0041,00400600008705,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Nivea Double Effect Mujer, 50 mL",NIVEA,50 mL,50.0,mL,Barra,4290,,,,7944,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Nivea-Double-Effect-Mujer-50-mL/00400600008705,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Nivea Double Effect Mujer, 50 mL
+Agregar
+$4.290
+precio actual $4.290
+$7.944/100gr
+NIVEA
+Desodorante Barra Nivea Double Effect Mujer, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0042,00400590073033,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Roll-On Nivea Black White Hombre, 50 mL",NIVEA,50 mL,50.0,mL,,3000,,,,6000,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Roll-On-Nivea-Black-White-Hombre-50-mL/00400590073033,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Roll-On Nivea Black White Hombre, 50 mL
+Agregar
+$3.000
+precio actual $3.000
+$6.000/100ml
+NIVEA
+Desodorante Roll-On Nivea Black White Hombre, 50 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0043,00750630624118,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Aerosol Dove Original Mujer, 150 mL",Dove,150 mL,150.0,mL,,4190,,,,4816,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Aerosol-Dove-Original-Mujer-150-mL/00750630624118,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Aerosol Dove Original Mujer, 150 mL
+Agregar
+$4.190
+precio actual $4.190
+$4.816/100gr
+Dove
+Desodorante Aerosol Dove Original Mujer, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,False,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,
+C007R16CE2-E0044,00750954606617,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Desodorantes,,grupo_no_subcategoria,"Desodorante Barra Lady Speed Stick Powder Clinical Mujer, 45 g",Lady Speed Stick,45 g,45.0,g,Barra,7290,,,,16200,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,declarado_por_usuario; UI_actual_muestra_envio_y_pickup; seleccion_modalidad_no_verificada,2026-10-29T01:44:05.173Z,https://www.lider.cl/ip/Desodorante-Barra-Lady-Speed-Stick-Powder-Clinical-Mujer-45-g/00750954606617,https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider,https://super.lider.cl/browse/higiene-y-cuidado-personal/desodorantes-y-cuidado-corporal/desodorantes/72387472_37200412_62400839,lecturas_tarjetas.json,18,"Desodorante Barra Lady Speed Stick Powder Clinical Mujer, 45 g
+2 x $9990
+Combinar
+$7.290
+precio actual $7.290
+$16.200/100gr
+Lady Speed Stick
+Desodorante Barra Lady Speed Stick Powder Clinical Mujer, 45 g
+8
+5 de 5 estrellas. 8 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_conservar_literal_sin_conversion; Costaba_no_es_normal_confirmado,True,007R16CE2,Desodorantes,Higiene y cuidado personal > Desodorantes,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_C007R16CE2; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,

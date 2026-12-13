@@ -1,0 +1,15 @@
+{
+  "fecha_local": "2026-10-28",
+  "estado": "control_humano_desodorantes_pagina2",
+  "codigos_observados_continuacion": 44,
+  "codigos_nuevos": 8,
+  "consolidado_anterior": 8728,
+  "consolidado_vigente": 8736,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint_url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/desodorantes/8527299_4754746?facet=retailer_type%3ALider&page=2&affinityOverride=default",
+  "tab_id": "2",
+  "contexto": "Peñalolén / despacho; referencia declarada",
+  "capturas_diarias_programadas": false
+}

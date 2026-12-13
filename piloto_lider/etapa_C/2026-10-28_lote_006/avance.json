@@ -1,0 +1,398 @@
+[
+  {
+    "indice": 0,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Alimento Seco",
+      "url": "https://super.lider.cl/browse/mascotas/perro/alimento-seco/07089592_29432822_59354834",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 2
+  },
+  {
+    "indice": 1,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Alimento Humedo",
+      "url": "https://super.lider.cl/browse/mascotas/perro/alimento-humedo/07089592_29432822_02175062",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 2
+  },
+  {
+    "indice": 2,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Snack y Premios",
+      "url": "https://super.lider.cl/browse/mascotas/perro/snack-y-premios/07089592_29432822_49543527",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 2
+  },
+  {
+    "indice": 3,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Perro",
+      "subcategoria": "Accesorios y Juguetes",
+      "url": "https://super.lider.cl/browse/mascotas/perro/accesorios-y-juguetes/07089592_29432822_42226397",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 3
+  },
+  {
+    "indice": 4,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Alimento Seco",
+      "url": "https://super.lider.cl/browse/mascotas/gato/alimento-seco/07089592_85723699_38537300",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 2
+  },
+  {
+    "indice": 5,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Alimento Humedo",
+      "url": "https://super.lider.cl/browse/mascotas/gato/alimento-humedo/07089592_85723699_39598429",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 6,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Snack y Premios",
+      "url": "https://super.lider.cl/browse/mascotas/gato/snack-y-premios/07089592_85723699_83034796",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 2
+  },
+  {
+    "indice": 7,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Gato",
+      "subcategoria": "Accesorios y Juguetes",
+      "url": "https://super.lider.cl/browse/mascotas/gato/accesorios-y-juguetes/07089592_85723699_56091010",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 8,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Otras Mascotas",
+      "subcategoria": "Alimento Conejo",
+      "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-conejo/07089592_42714284_49619948",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 9,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Otras Mascotas",
+      "subcategoria": "Alimento Pajaro",
+      "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-pajaro/07089592_42714284_59337773",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 10,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Otras Mascotas",
+      "subcategoria": "Alimento Roedor",
+      "url": "https://super.lider.cl/browse/mascotas/otras-mascotas/alimento-roedor/07089592_42714284_53427902",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 11,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Higiene y Bienestar",
+      "subcategoria": "Arena para Gato",
+      "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/arena-para-gato/07089592_02342029_67185424",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 12,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Higiene y Bienestar",
+      "subcategoria": "Bolsas y Accesorios Sanitarios",
+      "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/bolsas-y-accesorios-sanitarios/07089592_02342029_52790901",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 13,
+    "ruta": {
+      "categoria": "Mascotas",
+      "grupo": "Higiene y Bienestar",
+      "subcategoria": "Baño y Limpieza",
+      "url": "https://super.lider.cl/browse/mascotas/higiene-y-bienestar/bao-y-limpieza/07089592_02342029_81556437",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 14,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Cóctel",
+      "subcategoria": "Empanadas y Quiches",
+      "url": "https://super.lider.cl/browse/platos-preparados/coctel/empanadas-y-quiches/17061702_15270271_37018177",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 15,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Cóctel",
+      "subcategoria": "Pastas Untables y Hummus",
+      "url": "https://super.lider.cl/browse/platos-preparados/coctel/pastas-untables-y-hummus/17061702_15270271_36649414",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 16,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Cóctel",
+      "subcategoria": "Pizzas y Pizzetas",
+      "url": "https://super.lider.cl/browse/platos-preparados/coctel/pizzas-y-pizzetas/17061702_15270271_81171393",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 17,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Cóctel",
+      "subcategoria": "Otros",
+      "url": "https://super.lider.cl/browse/platos-preparados/coctel/otros/17061702_15270271_96121459",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 18,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Para Terminar en Casa",
+      "subcategoria": "Masas Refrigeradas",
+      "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/masas-refrigeradas/17061702_90708594_33079299",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 19,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Para Terminar en Casa",
+      "subcategoria": "Pastas Refrigeradas",
+      "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/pastas-refrigeradas/17061702_90708594_15351152",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 20,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Para Terminar en Casa",
+      "subcategoria": "Verduras Congeladas",
+      "url": "https://super.lider.cl/browse/platos-preparados/para-terminar-en-casa/verduras-congeladas/17061702_90708594_43886800",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 21,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Familiar",
+      "subcategoria": "Lasañas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/lasanas/17061702_45518396_56878097",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 22,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Familiar",
+      "subcategoria": "Pizzas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/pizzas/17061702_45518396_86067018",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 23,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Familiar",
+      "subcategoria": "Proteínas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/proteinas/17061702_45518396_80819681",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 24,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Familiar",
+      "subcategoria": "Quiches y Tortillas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-familiar/quiches-y-tortillas/17061702_45518396_74728975",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 25,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Individuales",
+      "subcategoria": "Empanadas y Sandwich",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/empanadas-y-sandwich/17061702_65983364_70470969",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 26,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Individuales",
+      "subcategoria": "Ensaladas y Sopas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/ensaladas-y-sopas/17061702_65983364_31794811",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 27,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Individuales",
+      "subcategoria": "Lasañas y Pastas",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/lasanas-y-pastas/17061702_65983364_46207535",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 28,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos Individuales",
+      "subcategoria": "Platos de Fondo",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos-individuales/platos-de-fondo/17061702_65983364_12084045",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 29,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Platos Listos",
+      "subcategoria": "Pollo Asado",
+      "url": "https://super.lider.cl/browse/platos-preparados/platos-listos/pollo-asado/17061702_32270282_10079678",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 30,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Postres",
+      "subcategoria": "Familiares",
+      "url": "https://super.lider.cl/browse/platos-preparados/postres/familiares/17061702_91800486_15690691",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 31,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Postres",
+      "subcategoria": "Individuales",
+      "url": "https://super.lider.cl/browse/platos-preparados/postres/individuales/17061702_91800486_50980443",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  },
+  {
+    "indice": 32,
+    "ruta": {
+      "categoria": "Platos Preparados",
+      "grupo": "Postres",
+      "subcategoria": "Ir a la Categoría",
+      "url": "https://super.lider.cl/content/platos-preparados/17061702",
+      "estado": "pendiente_otro_lote"
+    },
+    "estado": "leida",
+    "paginas": 1
+  }
+]

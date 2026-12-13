@@ -1,0 +1,17 @@
+{
+  "estado": "detenido_control_humano",
+  "categoria": "Lácteos, Fiambrería y Huevos",
+  "subcategoria": "Jamón de Pavo y Pollo",
+  "url": "https://super.lider.cl/browse/frescos-y-lacteos/fiambres-y-embutidos/jamon-de-pavo-y-pollo/45669105_22196003_63106879",
+  "lecturas_guardadas": 3,
+  "apariciones_guardadas": 68,
+  "codigos_fuente_parciales": 28,
+  "rutas_con_lectura": 1,
+  "rutas_lote_preparadas": 107,
+  "control": "Robot o humano; mantener presionado",
+  "programacion_diaria": false,
+  "consolidado_vigente": 2648,
+  "pendientes_previos": "sin modificar",
+  "comuna_referencia": "Peñalolén",
+  "modalidad_referencia": "despacho"
+}

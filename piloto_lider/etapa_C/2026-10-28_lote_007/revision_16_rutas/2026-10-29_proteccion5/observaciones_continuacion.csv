@@ -1,0 +1,954 @@
+﻿observacion_id,codigo_fuente,sku_publicado,gtin_confirmado,comercio,vendedor_filtro_publicado,fuente_vendedor,categoria_original,grupo_original,subcategoria_original,tipo_pertenencia,descripcion,marca,contenido_titulo_publicado,contenido_valor_titulo,unidad_medida_titulo,tipo_unidad_titulo,precio_actual_publicado_clp,precio_normal_publicado_clp,precio_promocional_publicado_clp,precio_anterior_publicado_clp,precio_por_unidad_publicado_clp,unidad_referencia_publicada,inicio_promocion,termino_promocion,tratamiento_iva,comuna_referencia,modalidad_referencia,contexto,timestamp_utc,url_producto,url_listado,url_ruta_antecedente,evidencia_archivo,evidencia_lectura_indice,evidencia_texto,estado_aceptacion,precio_indice,incidencias,codigo_presente_consolidado_anterior,lote,subcategoria_grupo_original,ruta_categoria_completa,vendedor,fuente_atributos,moneda,base_precio_publicado,disponibilidad,fuente_comuna,pertenencia_estado,patrocinado,criterio_vista,fechas_motivo,version_catalogo,numero_pertenencias,subcategoria,fecha_local_captura,alcance_lectura
+C007R16PF5-E0001,00065024007754,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema Facial Teatrical Piel Coreana, 400 g",Teatrical,400 g,400.0,g,,10990,,,,27475,LT,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Crema-Facial-Teatrical-Piel-Coreana-400-g/00065024007754,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Crema Facial Teatrical Piel Coreana, 400 g
+Agregar
+$10.990
+precio actual $10.990
+$27.475/LT
+Teatrical
+Crema Facial Teatrical Piel Coreana, 400 g
+3
+4 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0002,00770202615179,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nosotras Buenas Noches Suave, 14 Un",Nosotras,14 Un,14.0,Un,,2000,,,,143,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nosotras-Buenas-Noches-Suave-14-Un/00770202615179,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Nosotras Buenas Noches Suave, 14 Un
+Agregar
+$2.000
+precio actual $2.000
+$143/EA
+Nosotras
+Toallas Higiénicas Nosotras Buenas Noches Suave, 14 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0003,00780960403170,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nocturnas Largas Extra Protección, 20 Un",Kotex,20 Un,20.0,Un,,4390,,,,220,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturnas-Largas-Extra-Protecci-n-20-Un/00780960403170,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Higiénicas Nocturnas Largas Extra Protección, 20 Un
+Agregar
+$4.390
+precio actual $4.390
+$220/EA
+Kotex
+Toallas Higiénicas Nocturnas Largas Extra Protección, 20 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0004,00780490700409,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Face&Body Stick Petrizzio Fps50,Petrizzio,,,,,9990,,,,416250,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Face-Body-Stick-Petrizzio-Fps50/00780490700409,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Face&Body Stick Petrizzio Fps50
+Agregar
+$9.990
+precio actual $9.990
+$416.250/100ml
+Petrizzio
+Face&Body Stick Petrizzio Fps50
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0005,00780468412000,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Meness Concept Nocturnas Tela Suave Hipoalergénica Biodegradable, 10 Un",Meness Concept,10 Un,10.0,Un,,4690,,,,469,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Meness-Concept-Nocturnas-Tela-Suave-Hipoalerg-nica-Biodegradable-10-Un/00780468412000,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Higiénicas Meness Concept Nocturnas Tela Suave Hipoalergénica Biodegradable, 10 Un
+Agregar
+$4.690
+precio actual $4.690
+$469/EA
+Meness Concept
+Toallas Higiénicas Meness Concept Nocturnas Tela Suave Hipoalergénica Biodegradable, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0006,00770202744094,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Nosotras Diarios Largos - Control Humedad, 50 Un",Nosotras,50 Un,50.0,Un,,2990,,,,60,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Largos-Control-Humedad-50-Un/00770202744094,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protectores Femeninos Nosotras Diarios Largos - Control Humedad, 50 Un
+Agregar
+$2.990
+precio actual $2.990
+$60/EA
+Nosotras
+Protectores Femeninos Nosotras Diarios Largos - Control Humedad, 50 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0007,00744100810280,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Femeninas Comfort y Protección Ultradelgadas, 10 Un",Kotex,10 Un,10.0,Un,,1690,,,,169,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Femeninas-Comfort-y-Protecci-n-Ultradelgadas-10-Un/00744100810280,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Femeninas Comfort y Protección Ultradelgadas, 10 Un
+Agregar
+$1.690
+precio actual $1.690
+$169/EA
+Kotex
+Toallas Femeninas Comfort y Protección Ultradelgadas, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0008,00780494501341,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL",Simond’s,410 mL,410.0,mL,,2000,,2000,2390,488,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Acondicionador-Simond-s-Antioxidante-Keratina-Vitamina-E-410-mL/00780494501341,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL
+Rebaja
+Agregar
+$2.000
+precio actual $2.000, Costaba $2.390
+$488/100ml
+$2.390
+Ahorra $390
+Simond’s
+Acondicionador Simond?s Antioxidante Keratina Vitamina-E, 410 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0009,00770202614705,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Nosotras Diarios Cortos, 160 Un",Nosotras,160 Un,160.0,Un,,6190,,,,3869,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Cortos-160-Un/00770202614705,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protectores Femeninos Nosotras Diarios Cortos, 160 Un
+Agregar
+$6.190
+precio actual $6.190
+$3.869/100units
+Nosotras
+Protectores Femeninos Nosotras Diarios Cortos, 160 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0010,00770202747204,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Incontinencia Men Noche,TENA,,,,,6190,,,,619,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protector-Incontinencia-Men-Noche/00770202747204,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protector Incontinencia Men Noche
+Agregar
+$6.190
+precio actual $6.190
+$619/EA
+TENA
+Protector Incontinencia Men Noche
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0011,00007548613889,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector solar Hawaiian Tropic facial polvo translucido fps30,Hawaiian Tropic,,,,,14990,,,,14990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-facial-polvo-translucido-fps30/00007548613889,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar Hawaiian Tropic facial polvo translucido fps30
+Agregar
+$14.990
+precio actual $14.990
+$14.990/EA
+Hawaiian Tropic
+Protector solar Hawaiian Tropic facial polvo translucido fps30
+3
+5 de 5 estrellas. 3 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0012,00841113501134,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Leche protectora solar Ecran spf50 spray, 270 mL",Ecran,270 mL,270.0,mL,,17990,,,,66630,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Leche-protectora-solar-Ecran-spf50-spray-270-mL/00841113501134,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Leche protectora solar Ecran spf50 spray, 270 mL
+Agregar
+$17.990
+precio actual $17.990
+$66.630/100ml
+Ecran
+Leche protectora solar Ecran spf50 spray, 270 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0013,00780491845164,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Copa Menstrual Talla S, 1 Un",BENTLEY,1 Un,1.0,Un,,15490,,,,15490,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Copa-Menstrual-Talla-S-1-Un/00780491845164,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Copa Menstrual Talla S, 1 Un
+Agregar
+$15.490
+precio actual $15.490
+$15.490/un
+BENTLEY
+Copa Menstrual Talla S, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0014,00780650096108,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nocturna Powerflex, 16 Un",Ladysoft,16 Un,16.0,Un,,2990,,,,187,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturna-Powerflex-16-Un/00780650096108,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Higiénicas Nocturna Powerflex, 16 Un
+Agregar
+$2.990
+precio actual $2.990
+$187/EA
+Ladysoft
+Toallas Higiénicas Nocturna Powerflex, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0015,00750954669372,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Cepillo De Dientes Total Limpieza Espumosa Suave, 2 Un",Colgate,2 Un,2.0,Un,,6890,,,,3445,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Cepillo-De-Dientes-Total-Limpieza-Espumosa-Suave-2-Un/00750954669372,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Cepillo De Dientes Total Limpieza Espumosa Suave, 2 Un
+Agregar
+$6.890
+precio actual $6.890
+$3.445/EA
+Colgate
+Cepillo De Dientes Total Limpieza Espumosa Suave, 2 Un
+5
+5 de 5 estrellas. 5 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0016,00750101905534,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Incontinencia Sensitive,TENA,,,,,2390,,,,120,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protector-Incontinencia-Sensitive/00750101905534,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protector Incontinencia Sensitive
+Agregar
+$2.390
+precio actual $2.390
+$120/EA
+TENA
+Protector Incontinencia Sensitive
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0017,00780490799250,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Rayito De Sol ozono radiance fps50, 190 g",Rayito De Sol,190 g,190.0,g,,6390,,,,3363,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-Rayito-De-Sol-ozono-radiance-fps50-190-g/00780490799250,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar Rayito De Sol ozono radiance fps50, 190 g
+Agregar
+$6.390
+precio actual $6.390
+$3.363/100gr
+Rayito De Sol
+Protector solar Rayito De Sol ozono radiance fps50, 190 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0018,00750955293376,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Sérum Facial Garnier Facial Protector Solar Super Uv Anti Imperfecciones, 40 mL",Garnier,40 mL,40.0,mL,,11190,,,,27975,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/S-rum-Facial-Garnier-Facial-Protector-Solar-Super-Uv-Anti-Imperfecciones-40-mL/00750955293376,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Sérum Facial Garnier Facial Protector Solar Super Uv Anti Imperfecciones, 40 mL
+Agregar
+$11.190
+precio actual $11.190
+$27.975/100ml
+Garnier
+Sérum Facial Garnier Facial Protector Solar Super Uv Anti Imperfecciones, 40 mL
+15
+5 de 5 estrellas. 15 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0019,00789115008767,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Mascarilla para el Cabello Tresemmé de Tratamiento Hidratación Pro Activa, 300 g",TRESemmé,300 g,300.0,g,,2990,,2990,4190,997,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Mascarilla-para-el-Cabello-Tresemm-de-Tratamiento-Hidrataci-n-Pro-Activa-300-g/00789115008767,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Mascarilla para el Cabello Tresemmé de Tratamiento Hidratación Pro Activa, 300 g
+Rebaja
+Agregar
+$2.990
+precio actual $2.990, Costaba $4.190
+$997/100gr
+$4.190
+Ahorra $1.200
+TRESemmé
+Mascarilla para el Cabello Tresemmé de Tratamiento Hidratación Pro Activa, 300 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0020,00692873811252,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nocturnas con Alas Ultradelgadas, 16 Un",Equate,16 Un,16.0,Un,,1790,,,,112,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturnas-con-Alas-Ultradelgadas-16-Un/00692873811252,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Nocturnas con Alas Ultradelgadas, 16 Un
+Agregar
+$1.790
+precio actual $1.790
+$112/EA
+Equate
+Toallas Higiénicas Nocturnas con Alas Ultradelgadas, 16 Un
+1
+1 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0021,00750955299880,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Gel De Limpieza L'oreal Paris Revitalift Laser, 150 mL",L'oreal Paris,150 mL,150.0,mL,Gel,7490,,,,4993,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Gel-De-Limpieza-L-oreal-Paris-Revitalift-Laser-150-mL/00750955299880,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Gel De Limpieza L'oreal Paris Revitalift Laser, 150 mL
+Agregar
+$7.490
+precio actual $7.490
+$4.993/100ml
+L'oreal Paris
+Gel De Limpieza L'oreal Paris Revitalift Laser, 150 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0022,00007548608913,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Hawaiian Tropic ozono fps50, 240 mL",Hawaiian Tropic,240 mL,240.0,mL,,10990,,,,4579,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-ozono-fps50-240-mL/00007548608913,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar Hawaiian Tropic ozono fps50, 240 mL
+Agregar
+$10.990
+precio actual $10.990
+$4.579/100ml
+Hawaiian Tropic
+Protector solar Hawaiian Tropic ozono fps50, 240 mL
+6
+5 de 5 estrellas. 6 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0023,00007548609028,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Hawaiian Tropic island sport fps50, 240 mL",Hawaiian Tropic,240 mL,240.0,mL,,12990,,,,12990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-island-sport-fps50-240-mL/00007548609028,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protector solar Hawaiian Tropic island sport fps50, 240 mL
+Agregar
+$12.990
+precio actual $12.990
+$12.990/EA
+Hawaiian Tropic
+Protector solar Hawaiian Tropic island sport fps50, 240 mL
+14
+5 de 5 estrellas. 14 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0024,00770242518224,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Kotex Diarios Largos Puro Y Natural, 48 Un",Kotex,48 Un,48.0,Un,,3390,,,,71,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protectores-Femeninos-Kotex-Diarios-Largos-Puro-Y-Natural-48-Un/00770242518224,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protectores Femeninos Kotex Diarios Largos Puro Y Natural, 48 Un
+Agregar
+$3.390
+precio actual $3.390
+$71/EA
+Kotex
+Protectores Femeninos Kotex Diarios Largos Puro Y Natural, 48 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0025,00750105634299,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Shampoo Clear limpieza diaria 2 en, 400 mL",Clear,400 mL,400.0,mL,,4190,,,,1048,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Shampoo-Clear-limpieza-diaria-2-en-400-mL/00750105634299,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Shampoo Clear limpieza diaria 2 en, 400 mL
+Agregar
+$4.190
+precio actual $4.190
+$1.048/100ml
+Clear
+Shampoo Clear limpieza diaria 2 en, 400 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0026,00775918501054,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Maxi Pro Nocturna, 10 Un",Ladysoft,10 Un,10.0,Un,,2250,,,,225,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Maxi-Pro-Nocturna-10-Un/00775918501054,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Higiénicas Maxi Pro Nocturna, 10 Un
+Agregar
+$2.250
+precio actual $2.250
+$225/EA
+Ladysoft
+Toallas Higiénicas Maxi Pro Nocturna, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0027,00007548608863,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Hawaiian Tropic sheer touch fps50, 240 mL",Hawaiian Tropic,240 mL,240.0,mL,,10990,,,,4579,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-sheer-touch-fps50-240-mL/00007548608863,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protector solar Hawaiian Tropic sheer touch fps50, 240 mL
+Agregar
+$10.990
+precio actual $10.990
+$4.579/100ml
+Hawaiian Tropic
+Protector solar Hawaiian Tropic sheer touch fps50, 240 mL
+31
+5 de 5 estrellas. 31 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0028,00750143831174,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Gel para El Cabello Gamer Pote, 270 g",Moco de Gorila,270 g,270.0,g,Gel,6390,,,,2367,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Gel-para-El-Cabello-Gamer-Pote-270-g/00750143831174,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Gel para El Cabello Gamer Pote, 270 g
+Agregar
+$6.390
+precio actual $6.390
+$2.367/100gr
+Moco de Gorila
+Gel para El Cabello Gamer Pote, 270 g
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0029,00780468412002,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Meness Concept Diarios Ultra Fino Hipoalergénico Biodegradable, 20 Un",Meness Concept,20 Un,20.0,Un,,3690,,,,185,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protectores-Femeninos-Meness-Concept-Diarios-Ultra-Fino-Hipoalerg-nico-Biodegradable-20-Un/00780468412002,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protectores Femeninos Meness Concept Diarios Ultra Fino Hipoalergénico Biodegradable, 20 Un
+Agregar
+$3.690
+precio actual $3.690
+$185/EA
+Meness Concept
+Protectores Femeninos Meness Concept Diarios Ultra Fino Hipoalergénico Biodegradable, 20 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0030,00871520081720,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Espuma de afeitar Sensitive, 200 g",NIVEA MEN,200 g,200.0,g,,8990,,,,4495,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Espuma-de-afeitar-Sensitive-200-g/00871520081720,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Espuma de afeitar Sensitive, 200 g
+Agregar
+$8.990
+precio actual $8.990
+$4.495/100ml
+NIVEA MEN
+Espuma de afeitar Sensitive, 200 g
+86
+5 de 5 estrellas. 86 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0031,00770202618509,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Calzón Nocturno Buenas Noches Talla L-XL, 3 Un",Nosotras,3 Un,3.0,Un,,3890,,,,1297,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Calz-n-Nocturno-Buenas-Noches-Talla-L-XL-3-Un/00770202618509,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Calzón Nocturno Buenas Noches Talla L-XL, 3 Un
+Agregar
+$3.890
+precio actual $3.890
+$1.297/EA
+Nosotras
+Calzón Nocturno Buenas Noches Talla L-XL, 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0032,00770202618095,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas sin Alas Normal Tela Suave Algodón, 10 Un",Nosotras,10 Un,10.0,Un,,1090,,,,109,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-sin-Alas-Normal-Tela-Suave-Algod-n-10-Un/00770202618095,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas sin Alas Normal Tela Suave Algodón, 10 Un
+Agregar
+$1.090
+precio actual $1.090
+$109/EA
+Nosotras
+Toallas Higiénicas sin Alas Normal Tela Suave Algodón, 10 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0033,00779025009606,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Ladysoft Ultradelgadas, 8 Un",Ladysoft,8 Un,8.0,Un,,1990,,,,249,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Ladysoft-Ultradelgadas-8-Un/00779025009606,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Ladysoft Ultradelgadas, 8 Un
+Agregar
+$1.990
+precio actual $1.990
+$249/EA
+Ladysoft
+Toallas Higiénicas Ladysoft Ultradelgadas, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0034,00400600006979,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Crema De Manos De Miel,NIVEA,,,,,2290,,,,3053,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Crema-De-Manos-De-Miel/00400600006979,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Crema De Manos De Miel
+$2.290
+precio actual $2.290
+$3.053/100ml
+NIVEA
+Crema De Manos De Miel
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0035,00007548612135,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Solar Beauty Care Matte,Hawaiian Tropic,,,,,11990,,,,11990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protector-Solar-Beauty-Care-Matte/00007548612135,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protector Solar Beauty Care Matte
+$11.990
+precio actual $11.990
+$11.990/EA
+Hawaiian Tropic
+Protector Solar Beauty Care Matte
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0036,00770242581050,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toallas Higiénicas Puro y Natural Ultrafina,Kotex,,,,,1450,,,,145,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Puro-y-Natural-Ultrafina/00770242581050,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Higiénicas Puro y Natural Ultrafina
+$1.450
+precio actual $1.450
+$145/EA
+Kotex
+Toallas Higiénicas Puro y Natural Ultrafina
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0037,00780494506175,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Jabón Familand Maqui-Arándano, 500 mL",Familand,500 mL,500.0,mL,,2490,,,,498,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Jab-n-Familand-Maqui-Ar-ndano-500-mL/00780494506175,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Jabón Familand Maqui-Arándano, 500 mL
+$2.490
+precio actual $2.490
+$498/100ml
+Familand
+Jabón Familand Maqui-Arándano, 500 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0038,00780490700254,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector solar Rayito de Sol en barra glow radiance fps50,Rayito De Sol,,,,Barra,5990,,,,35235,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-Rayito-de-Sol-en-barra-glow-radiance-fps50/00780490700254,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar Rayito de Sol en barra glow radiance fps50
+$5.990
+precio actual $5.990
+$35.235/100gr
+Rayito De Sol
+Protector solar Rayito de Sol en barra glow radiance fps50
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0039,00779462601083,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Femeninas Kotex Extra Protección, 32 Un",Kotex,32 Un,32.0,Un,,3550,,,,111,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Toallas-Femeninas-Kotex-Extra-Protecci-n-32-Un/00779462601083,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Toallas Femeninas Kotex Extra Protección, 32 Un
+$3.550
+precio actual $3.550
+$111/EA
+Kotex
+Toallas Femeninas Kotex Extra Protección, 32 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0040,00780654001032,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protección Femenina Kit mi 1° Menstruación Nosotras, 35 Un",Nosotras,35 Un,35.0,Un,,4990,,,,143,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:24:46.013Z,https://www.lider.cl/ip/Protecci-n-Femenina-Kit-mi-1-Menstruaci-n-Nosotras-35-Un/00780654001032,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=5&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,0,"Protección Femenina Kit mi 1° Menstruación Nosotras, 35 Un
+$4.990
+precio actual $4.990
+$143/EA
+Nosotras
+Protección Femenina Kit mi 1° Menstruación Nosotras, 35 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0041,00780460354321,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toallas Higiénicas Día Normal Ultraseca 24 Un,Emulady,24 Un,24.0,Un,,2990,,,,12458,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-D-a-Normal-Ultraseca-24-Un/00780460354321,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Día Normal Ultraseca 24 Un
+Agregar
+$2.990
+precio actual $2.990
+$12.458/EA
+Emulady
+Toallas Higiénicas Día Normal Ultraseca 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0042,00770201887475,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 4 Un",Gillette,4 Un,4.0,Un,,7590,,,,1898,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/M-quina-de-Afeitar-Prestobarba3-con-3-Hojas-4-Un/00770201887475,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 4 Un
+Agregar
+$7.590
+precio actual $7.590
+$1.898/EA
+Gillette
+Máquina de Afeitar Prestobarba3 con 3 Hojas, 4 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0043,00692873811255,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Equate Diarios Ultradelgados, 100 Un",Equate,100 Un,100.0,Un,,2890,,,,2890,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protectores-Femeninos-Equate-Diarios-Ultradelgados-100-Un/00692873811255,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protectores Femeninos Equate Diarios Ultradelgados, 100 Un
+Agregar
+$2.890
+precio actual $2.890
+$2.890/100units
+Equate
+Protectores Femeninos Equate Diarios Ultradelgados, 100 Un
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0044,00780650096339,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector diario Multiadapt, 60 Un",Ladysoft,60 Un,60.0,Un,,2990,,,,50,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-diario-Multiadapt-60-Un/00780650096339,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector diario Multiadapt, 60 Un
+Agregar
+$2.990
+precio actual $2.990
+$50/100units
+Ladysoft
+Protector diario Multiadapt, 60 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0045,00750619517950,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Seca Ultrafina, 24 Un",Always,24 Un,24.0,Un,,4190,,,,349,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Seca-Ultrafina-24-Un/00750619517950,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Seca Ultrafina, 24 Un
+Agregar
+$4.190
+precio actual $4.190
+$349/EA
+Always
+Toallas Higiénicas Seca Ultrafina, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0046,00780494506265,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Shampoo Familand Bio Granada - Uva Sin Sal Botella, 750 mL",Familand,750 mL,750.0,mL,Botella,2290,,,,305,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Shampoo-Familand-Bio-Granada-Uva-Sin-Sal-Botella-750-mL/00780494506265,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Shampoo Familand Bio Granada - Uva Sin Sal Botella, 750 mL
+Agregar
+$2.290
+precio actual $2.290
+$305/100ml
+Familand
+Shampoo Familand Bio Granada - Uva Sin Sal Botella, 750 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0047,00750043525943,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Shampoo Pantene Molecular Bond Repair, 1 L",Pantene,1 L,1.0,L,,12990,,,,1299,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Shampoo-Pantene-Molecular-Bond-Repair-1-L/00750043525943,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Shampoo Pantene Molecular Bond Repair, 1 L
+Agregar
+$12.990
+precio actual $12.990
+$1.299/100ml
+Pantene
+Shampoo Pantene Molecular Bond Repair, 1 L
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0048,00007548609157,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Hawaiian Tropic spray argan oil fps15, 170 g",Hawaiian Tropic,170 g,170.0,g,,12990,,,,5672,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-spray-argan-oil-fps15-170-g/00007548609157,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar Hawaiian Tropic spray argan oil fps15, 170 g
+Agregar
+$12.990
+precio actual $12.990
+$5.672/100ml
+Hawaiian Tropic
+Protector solar Hawaiian Tropic spray argan oil fps15, 170 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0049,00759000203735,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nocturnas Ultrafina Flujo Abundante Con Alas, 16 Un",Always,16 Un,16.0,Un,,3890,,,,243,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturnas-Ultrafina-Flujo-Abundante-Con-Alas-16-Un/00759000203735,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Nocturnas Ultrafina Flujo Abundante Con Alas, 16 Un
+Agregar
+$3.890
+precio actual $3.890
+$243/EA
+Always
+Toallas Higiénicas Nocturnas Ultrafina Flujo Abundante Con Alas, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0050,00770202617695,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Nosotras Diarios Largos con Alas, 40 Un",Nosotras,40 Un,40.0,Un,,2590,,,,65,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Largos-con-Alas-40-Un/00770202617695,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protectores Femeninos Nosotras Diarios Largos con Alas, 40 Un
+Agregar
+$2.590
+precio actual $2.590
+$65/EA
+Nosotras
+Protectores Femeninos Nosotras Diarios Largos con Alas, 40 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0051,00780490798377,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar + after sun Rayito De Sol ozono + aloe vera, 310 g",Rayito De Sol,310 g,310.0,g,,5990,,,,2995,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-after-sun-Rayito-De-Sol-ozono-aloe-vera-310-g/00780490798377,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar + after sun Rayito De Sol ozono + aloe vera, 310 g
+Agregar
+$5.990
+precio actual $5.990
+$2.995/EA
+Rayito De Sol
+Protector solar + after sun Rayito De Sol ozono + aloe vera, 310 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0052,00750043526289,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Shampoo Pantene mascarilla reconstrucción molecular bond repair Pack, 600 mL",Pantene,600 mL,600.0,mL,Pack,7990,,,,3995,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Shampoo-Pantene-mascarilla-reconstrucci-n-molecular-bond-repair-Pack-600-mL/00750043526289,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Shampoo Pantene mascarilla reconstrucción molecular bond repair Pack, 600 mL
+Agregar
+$7.990
+precio actual $7.990
+$3.995/EA
+Pantene
+Shampoo Pantene mascarilla reconstrucción molecular bond repair Pack, 600 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0053,00780465720170,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar + aceite bronceador Hawaiian Tropic sheer touch fps50 + fps15, 480 mL",Hawaiian Tropic,480 mL,480.0,mL,,18990,,,,9495,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-solar-aceite-bronceador-Hawaiian-Tropic-sheer-touch-fps50-fps15-480-mL/00780465720170,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector solar + aceite bronceador Hawaiian Tropic sheer touch fps50 + fps15, 480 mL
+Agregar
+$18.990
+precio actual $18.990
+$9.495/100ml
+Hawaiian Tropic
+Protector solar + aceite bronceador Hawaiian Tropic sheer touch fps50 + fps15, 480 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0054,00750100746588,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas con Alas Manzanilla Bolsa, 1 Un",Naturella,1 Un,1.0,Un,,2190,,,,137,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-con-Alas-Manzanilla-Bolsa-1-Un/00750100746588,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas con Alas Manzanilla Bolsa, 1 Un
+Agregar
+$2.190
+precio actual $2.190
+$137/EA
+Naturella
+Toallas Higiénicas con Alas Manzanilla Bolsa, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0055,00770202615958,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas buenas noches ultra invisible sensitiv, 28 Un",Nosotras,28 Un,28.0,Un,,5690,,,,203,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-buenas-noches-ultra-invisible-sensitiv-28-Un/00770202615958,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas buenas noches ultra invisible sensitiv, 28 Un
+Agregar
+$5.690
+precio actual $5.690
+$203/EA
+Nosotras
+Toallas Higiénicas buenas noches ultra invisible sensitiv, 28 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0056,00780460354329,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protectores Femeninos Diarios Extra Largos 60 Un,Emulady,60 Un,60.0,Un,,2890,,,,4817,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protectores-Femeninos-Diarios-Extra-Largos-60-Un/00780460354329,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protectores Femeninos Diarios Extra Largos 60 Un
+Agregar
+$2.890
+precio actual $2.890
+$4.817/EA
+Emulady
+Protectores Femeninos Diarios Extra Largos 60 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0057,00780960401224,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toalla Higiénica Ultradiscreta Malla, 16 Un",Kotex,16 Un,16.0,Un,,3390,,,,212,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toalla-Higi-nica-Ultradiscreta-Malla-16-Un/00780960401224,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toalla Higiénica Ultradiscreta Malla, 16 Un
+Agregar
+$3.390
+precio actual $3.390
+$212/EA
+Kotex
+Toalla Higiénica Ultradiscreta Malla, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0058,00780460354327,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toallas Higiénicas Nocturna Suave Extra Protección 20 Un,Emulady,20 Un,20.0,Un,,3290,,,,165,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturna-Suave-Extra-Protecci-n-20-Un/00780460354327,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Nocturna Suave Extra Protección 20 Un
+Agregar
+$3.290
+precio actual $3.290
+$165/EA
+Emulady
+Toallas Higiénicas Nocturna Suave Extra Protección 20 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0059,00750954665339,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro Alivio Inmediato Original, 60 g",Colgate,60 g,60.0,g,,3590,,,,5983,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Crema-dental-con-fl-or-Pasta-Dental-Colgate-Sensitive-Pro-Alivio-Inmediato-Original-60-g/00750954665339,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Crema dental con flúor Pasta Dental Colgate Sensitive Pro Alivio Inmediato Original, 60 g
+Agregar
+$3.590
+precio actual $3.590
+$5.983/100gr
+Colgate
+Crema dental con flúor Pasta Dental Colgate Sensitive Pro Alivio Inmediato Original, 60 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0060,00780504000384,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Silicona Lavanda 480cc + Cera Aerosol 650cc + Shampoo 250ml,Team,250ml,250.0,ml,,10490,,,,10490,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Silicona-Lavanda-480cc-Cera-Aerosol-650cc-Shampoo-250ml/00780504000384,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Silicona Lavanda 480cc + Cera Aerosol 650cc + Shampoo 250ml
+$10.490
+precio actual $10.490
+$10.490/EA
+Team
+Silicona Lavanda 480cc + Cera Aerosol 650cc + Shampoo 250ml
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0061,00750043517131,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Ultrafina Flujo Moderado Suave, 24 Un",Always,24 Un,24.0,Un,,4490,,,,187,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Ultrafina-Flujo-Moderado-Suave-24-Un/00750043517131,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Toallas Higiénicas Ultrafina Flujo Moderado Suave, 24 Un
+$4.490
+precio actual $4.490
+$187/EA
+Always
+Toallas Higiénicas Ultrafina Flujo Moderado Suave, 24 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0062,00770203150254,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Diario con Perfume 40 Un,Carefree,40 Un,40.0,Un,,2490,,,,62,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-Diario-con-Perfume-40-Un/00770203150254,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector Diario con Perfume 40 Un
+$2.490
+precio actual $2.490
+$62/EA
+Carefree
+Protector Diario con Perfume 40 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0063,00780492554452,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Desodorante Barra Speed Stick Fresh Hombre, 1 Un",Speed Stick,1 Un,1.0,Un,Barra,8990,,,,3746,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Desodorante-Barra-Speed-Stick-Fresh-Hombre-1-Un/00780492554452,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Desodorante Barra Speed Stick Fresh Hombre, 1 Un
+$8.990
+precio actual $8.990
+$3.746/100gr
+Speed Stick
+Desodorante Barra Speed Stick Fresh Hombre, 1 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0064,00780490799254,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick, 14 g",Rayito De Sol,14 g,14.0,g,Barra,5990,,,,46077,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:25.377Z,https://www.lider.cl/ip/Protector-Solar-Rayito-De-Sol-En-Barra-Fps-50-Kids-Stick-14-g/00780490799254,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=6&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,1,"Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick, 14 g
+$5.990
+precio actual $5.990
+$46.077/100gr
+Rayito De Sol
+Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick, 14 g
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0065,00750043518828,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Always Diarios Largo, 50 Un",Always,50 Un,50.0,Un,,2990,,,,60,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protectores-Femeninos-Always-Diarios-Largo-50-Un/00750043518828,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protectores Femeninos Always Diarios Largo, 50 Un
+Agregar
+$2.990
+precio actual $2.990
+$60/EA
+Always
+Protectores Femeninos Always Diarios Largo, 50 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0066,00780490700130,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 750 mL",Pielarmina,750 mL,750.0,mL,,8990,,,,1199,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Crema-Pielarmina-Corporal-Piel-Sensible-Clinical-Advance-Urea-5-750-mL/00780490700130,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 750 mL
+Agregar
+$8.990
+precio actual $8.990
+$1.199/100ml
+Pielarmina
+Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 750 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0067,00770202615833,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protectores Femeninos Nosotras Diarios Cortos, 100 Un",Nosotras,100 Un,100.0,Un,,3090,,,,3090,100units,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protectores-Femeninos-Nosotras-Diarios-Cortos-100-Un/00770202615833,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protectores Femeninos Nosotras Diarios Cortos, 100 Un
+Agregar
+$3.090
+precio actual $3.090
+$3.090/100units
+Nosotras
+Protectores Femeninos Nosotras Diarios Cortos, 100 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0068,00789102411363,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Jabón Protex de Tocador Aloe, 90 g 3 Un",Protex,90 g,90.0,g,,1290,,,,478,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Jab-n-Protex-de-Tocador-Aloe-90-g-3-Un/00789102411363,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Jabón Protex de Tocador Aloe, 90 g 3 Un
+Agregar
+$1.290
+precio actual $1.290
+$478/100gr
+Protex
+Jabón Protex de Tocador Aloe, 90 g 3 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0069,00770202747044,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toalla Incontinencia Maxi,TENA,,,,,9990,,9990,12590,9990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toalla-Incontinencia-Maxi/00770202747044,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toalla Incontinencia Maxi
+Rebaja
+Agregar
+$9.990
+precio actual $9.990, Costaba $12.590
+$9.990/EA
+$12.590
+Ahorra $2.600
+TENA
+Toalla Incontinencia Maxi
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0070,00750043520484,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Largas Nocturna Ultrafina, 24 Un",Always,24 Un,24.0,Un,,4790,,,,200,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Largas-Nocturna-Ultrafina-24-Un/00750043520484,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Largas Nocturna Ultrafina, 24 Un
+Agregar
+$4.790
+precio actual $4.790
+$200/EA
+Always
+Toallas Higiénicas Largas Nocturna Ultrafina, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0071,00780490799251,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar Rayito De Sol ozono radiance fps30, 190 g",Rayito De Sol,190 g,190.0,g,,6390,,,,3363,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-solar-Rayito-De-Sol-ozono-radiance-fps30-190-g/00780490799251,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector solar Rayito De Sol ozono radiance fps30, 190 g
+Agregar
+$6.390
+precio actual $6.390
+$3.363/100gr
+Rayito De Sol
+Protector solar Rayito De Sol ozono radiance fps30, 190 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0072,00780490798376,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector solar + after sun Rayito De Sol zanahoria + aloe vera, 310 g",Rayito De Sol,310 g,310.0,g,,5990,,,,2995,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-solar-after-sun-Rayito-De-Sol-zanahoria-aloe-vera-310-g/00780490798376,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector solar + after sun Rayito De Sol zanahoria + aloe vera, 310 g
+Agregar
+$5.990
+precio actual $5.990
+$2.995/EA
+Rayito De Sol
+Protector solar + after sun Rayito De Sol zanahoria + aloe vera, 310 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0073,00780460354328,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector diario Extra Largo, 30 Un",Emulady,30 Un,30.0,Un,,1000,,,,33,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-diario-Extra-Largo-30-Un/00780460354328,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector diario Extra Largo, 30 Un
+Agregar
+$1.000
+precio actual $1.000
+$33/EA
+Emulady
+Protector diario Extra Largo, 30 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0074,00750043524933,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 650 mL",Head & Shoulders,650 mL,650.0,mL,,5390,,5390,6890,829,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Shampoo-Head-Shoulders-Anti-Resequedad-Nutrici-n-Diaria-Miel-Y-Aceites-Esenciales-650-mL/00750043524933,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 650 mL
+Rebaja
+Agregar
+$5.390
+precio actual $5.390, Costaba $6.890
+$829/100ml
+$6.890
+Ahorra $1.500
+Head & Shoulders
+Shampoo Head & Shoulders Anti-Resequedad Nutrición Diaria, Miel Y Aceites Esenciales, 650 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0075,00780960402697,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Tampones Super con Aplicador, 16 Un",Kotex,16 Un,16.0,Un,,5590,,,,349,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Tampones-Super-con-Aplicador-16-Un/00780960402697,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Tampones Super con Aplicador, 16 Un
+Agregar
+$5.590
+precio actual $5.590
+$349/EA
+Kotex
+Tampones Super con Aplicador, 16 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0076,00779129304959,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Desodorante Aerosol Rexona Men V8 Hombre, 250 mL",Rexona,250 mL,250.0,mL,,3000,,,,2027,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Desodorante-Aerosol-Rexona-Men-V8-Hombre-250-mL/00779129304959,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Desodorante Aerosol Rexona Men V8 Hombre, 250 mL
+Agregar
+$3.000
+precio actual $3.000
+$2.027/100gr
+Rexona
+Desodorante Aerosol Rexona Men V8 Hombre, 250 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0077,00750954667625,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema dental Pasta Dental Colgate Luminous Glow, 70 g",Colgate,70 g,70.0,g,,5190,,,,7414,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Crema-dental-Pasta-Dental-Colgate-Luminous-Glow-70-g/00750954667625,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Crema dental Pasta Dental Colgate Luminous Glow, 70 g
+Agregar
+$5.190
+precio actual $5.190
+$7.414/100gr
+Colgate
+Crema dental Pasta Dental Colgate Luminous Glow, 70 g
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0078,00780460354323,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toallas Higiénicas Nocturna Suave 20 Un,Emulady,20 Un,20.0,Un,,3090,,,,155,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturna-Suave-20-Un/00780460354323,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Nocturna Suave 20 Un
+Agregar
+$3.090
+precio actual $3.090
+$155/EA
+Emulady
+Toallas Higiénicas Nocturna Suave 20 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0079,00770202747023,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toalla Incontinencia Medium,TENA,,,,,8350,,8350,10690,278,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toalla-Incontinencia-Medium/00770202747023,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toalla Incontinencia Medium
+Rebaja
+Agregar
+$8.350
+precio actual $8.350, Costaba $10.690
+$278/EA
+$10.690
+Ahorra $2.340
+TENA
+Toalla Incontinencia Medium
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0080,00354962000600,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Jabón Le Petit Olivier liquido de Marsella Lavanda, 300 mL",Le Petit Olivier,300 mL,300.0,mL,,6990,,,,2330,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Jab-n-Le-Petit-Olivier-liquido-de-Marsella-Lavanda-300-mL/00354962000600,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Jabón Le Petit Olivier liquido de Marsella Lavanda, 300 mL
+Agregar
+$6.990
+precio actual $6.990
+$2.330/100ml
+Le Petit Olivier
+Jabón Le Petit Olivier liquido de Marsella Lavanda, 300 mL
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0081,00780650077105,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Sabanillas Gel súper absorbente,Cotidian,,,,Gel,5890,,5890,7590,736,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Sabanillas-Gel-s-per-absorbente/00780650077105,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Sabanillas Gel súper absorbente
+Rebaja
+Agregar
+$5.890
+precio actual $5.890, Costaba $7.590
+$736/EA
+$7.590
+Ahorra $1.700
+Cotidian
+Sabanillas Gel súper absorbente
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0082,00770202617883,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Sensiti-V Ultra Invisible, 24 Un",Nosotras,24 Un,24.0,Un,,3000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Sensiti-V-Ultra-Invisible-24-Un/00770202617883,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Sensiti-V Ultra Invisible, 24 Un
+Agregar
+$3.000
+precio actual $3.000
+$125/EA
+Nosotras
+Toallas Higiénicas Sensiti-V Ultra Invisible, 24 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0083,00007548608850,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector solar Hawaiian Tropic lip balm fps30,Hawaiian Tropic,,,,,3590,,,,3590,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-solar-Hawaiian-Tropic-lip-balm-fps30/00007548608850,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector solar Hawaiian Tropic lip balm fps30
+Agregar
+$3.590
+precio actual $3.590
+$3.590/EA
+Hawaiian Tropic
+Protector solar Hawaiian Tropic lip balm fps30
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0084,00780650096283,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector Diario Tela Suave, 30 Un",Ladysoft,30 Un,30.0,Un,,1750,,,,58,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-Diario-Tela-Suave-30-Un/00780650096283,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector Diario Tela Suave, 30 Un
+Agregar
+$1.750
+precio actual $1.750
+$58/EA
+Ladysoft
+Protector Diario Tela Suave, 30 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0085,00750633939471,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nocturnas Extra Largas Flujo Súper Abundante Con Alas, 8 Un",Naturella,8 Un,8.0,Un,,1650,,,,206,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nocturnas-Extra-Largas-Flujo-S-per-Abundante-Con-Alas-8-Un/00750633939471,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Nocturnas Extra Largas Flujo Súper Abundante Con Alas, 8 Un
+Agregar
+$1.650
+precio actual $1.650
+$206/EA
+Naturella
+Toallas Higiénicas Nocturnas Extra Largas Flujo Súper Abundante Con Alas, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0086,00770202617967,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Nosotras Ultra Invisible Sensiti-V, 8 Un",Nosotras,8 Un,8.0,Un,,1590,,,,199,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Nosotras-Ultra-Invisible-Sensiti-V-8-Un/00770202617967,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Nosotras Ultra Invisible Sensiti-V, 8 Un
+Agregar
+$1.590
+precio actual $1.590
+$199/EA
+Nosotras
+Toallas Higiénicas Nosotras Ultra Invisible Sensiti-V, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0087,00770201887472,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 2 Un",Gillette,2 Un,2.0,Un,,3000,,3000,4190,1500,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/M-quina-de-Afeitar-Prestobarba3-con-3-Hojas-2-Un/00770201887472,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 2 Un
+Rebaja
+Agregar
+$3.000
+precio actual $3.000, Costaba $4.190
+$1.500/EA
+$4.190
+Ahorra $1.190
+Gillette
+Máquina de Afeitar Prestobarba3 con 3 Hojas, 2 Un
+1
+5 de 5 estrellas. 1 reseñas
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0088,00007874208231,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Tampones Super Plus Con Aplicador, 36 Un",Equate,36 Un,36.0,Un,,6990,,,,194,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Tampones-Super-Plus-Con-Aplicador-36-Un/00007874208231,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Tampones Super Plus Con Aplicador, 36 Un
+Agregar
+$6.990
+precio actual $6.990
+$194/EA
+Equate
+Tampones Super Plus Con Aplicador, 36 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0089,00770202704201,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Toalla Maternidad,Nosotras,,,,,3590,,,,3590,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toalla-Maternidad/00770202704201,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toalla Maternidad
+Agregar
+$3.590
+precio actual $3.590
+$3.590/EA
+Nosotras
+Toalla Maternidad
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0090,00750633939084,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 8 Un",Gillette,8 Un,8.0,Un,,12590,,,,12590,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/M-quina-de-Afeitar-Prestobarba3-con-3-Hojas-8-Un/00750633939084,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Máquina de Afeitar Prestobarba3 con 3 Hojas, 8 Un
+Agregar
+$12.590
+precio actual $12.590
+$12.590/EA
+Gillette
+Máquina de Afeitar Prestobarba3 con 3 Hojas, 8 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0091,00750043500428,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Desodorante Spray Old Spice para hombre VIP Pack 2 Hombre, 1 Un",Old Spice,1 Un,1.0,Un,Pack,6190,,,,2063,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Desodorante-Spray-Old-Spice-para-hombre-VIP-Pack-2-Hombre-1-Un/00750043500428,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Desodorante Spray Old Spice para hombre VIP Pack 2 Hombre, 1 Un
+Agregar
+$6.190
+precio actual $6.190
+$2.063/100ml
+Old Spice
+Desodorante Spray Old Spice para hombre VIP Pack 2 Hombre, 1 Un
+Pickup sin costo hoy
+Envío, llega hoy",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agregar_visible,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0092,00770202615145,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Parches Térmicos Calma-V, 3 Un",Nosotras,3 Un,3.0,Un,,2790,,,,930,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Parches-T-rmicos-Calma-V-3-Un/00770202615145,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Parches Térmicos Calma-V, 3 Un
+$2.790
+precio actual $2.790
+$930/EA
+Nosotras
+Parches Térmicos Calma-V, 3 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0093,00750043511680,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Máquina de afeitar desechable prestobarba,Gillette,,,,,5390,,,,1797,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/M-quina-de-afeitar-desechable-prestobarba/00750043511680,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Máquina de afeitar desechable prestobarba
+$5.390
+precio actual $5.390
+$1.797/EA
+Gillette
+Máquina de afeitar desechable prestobarba
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0094,00007548612125,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Solar Beauty Care Antioxidante,Hawaiian Tropic,,,,,11990,,,,11990,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-Solar-Beauty-Care-Antioxidante/00007548612125,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector Solar Beauty Care Antioxidante
+$11.990
+precio actual $11.990
+$11.990/EA
+Hawaiian Tropic
+Protector Solar Beauty Care Antioxidante
+4
+4 de 5 estrellas. 4 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0095,00750954667229,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Pasta Dental Sensitive Pro-Alivio Inmediato Encías,Colgate,,,,,7190,,,,5136,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Pasta-Dental-Sensitive-Pro-Alivio-Inmediato-Enc-as/00750954667229,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Pasta Dental Sensitive Pro-Alivio Inmediato Encías
+$7.190
+precio actual $7.190
+$5.136/100gr
+Colgate
+Pasta Dental Sensitive Pro-Alivio Inmediato Encías
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0096,00780490700126,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 350 mL",Pielarmina,350 mL,350.0,mL,,5990,,,,1711,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Crema-Pielarmina-Corporal-Piel-Sensible-Clinical-Advance-Urea-5-350-mL/00780490700126,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 350 mL
+$5.990
+precio actual $5.990
+$1.711/100ml
+Pielarmina
+Crema Pielarmina Corporal Piel Sensible Clinical Advance Urea 5%, 350 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0097,00750043516769,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Toallas Higiénicas Seca Ultrafina Día con Alas, 8 Un",Always,8 Un,8.0,Un,,1000,,,,125,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Toallas-Higi-nicas-Seca-Ultrafina-D-a-con-Alas-8-Un/00750043516769,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Toallas Higiénicas Seca Ultrafina Día con Alas, 8 Un
+$1.000
+precio actual $1.000
+$125/EA
+Always
+Toallas Higiénicas Seca Ultrafina Día con Alas, 8 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0098,00104183843032,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Solar Hello Beauty Spf 50,Hello Beauty,,,,,4890,,,,98,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-Solar-Hello-Beauty-Spf-50/00104183843032,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector Solar Hello Beauty Spf 50
+$4.890
+precio actual $4.890
+$98/100ml
+Hello Beauty
+Protector Solar Hello Beauty Spf 50
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0099,00780490700128,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Crema Pielarmina Corporal Dibederm Clinical Advance Urea 15%, 750 mL",Pielarmina,750 mL,750.0,mL,,8990,,,,1199,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Crema-Pielarmina-Corporal-Dibederm-Clinical-Advance-Urea-15-750-mL/00780490700128,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Crema Pielarmina Corporal Dibederm Clinical Advance Urea 15%, 750 mL
+$8.990
+precio actual $8.990
+$1.199/100ml
+Pielarmina
+Crema Pielarmina Corporal Dibederm Clinical Advance Urea 15%, 750 mL
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0100,00770202618426,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Calzón Reutilizable Negro Talla M,Nosotras,,,,,16690,,,,16690,EA,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Calz-n-Reutilizable-Negro-Talla-M/00770202618426,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Calzón Reutilizable Negro Talla M
+$16.690
+precio actual $16.690
+$16.690/EA
+Nosotras
+Calzón Reutilizable Negro Talla M
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0101,00031074203771,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Protector Labial Sandia Spf20 Lip Ice,Mentholatum,,,,,,,,,,,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-Labial-Sandia-Spf20-Lip-Ice/00031074203771,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector Labial Sandia Spf20 Lip Ice
+Mentholatum
+Protector Labial Sandia Spf20 Lip Ice
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0102,00750043525896,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Acondicionador Pantene Molecular Bond Repair, 1 L",Pantene,1 L,1.0,L,,12990,,,,1299,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Acondicionador-Pantene-Molecular-Bond-Repair-1-L/00750043525896,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Acondicionador Pantene Molecular Bond Repair, 1 L
+$12.990
+precio actual $12.990
+$1.299/100ml
+Pantene
+Acondicionador Pantene Molecular Bond Repair, 1 L
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0103,00780490799252,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick Rosa, 14 g",Rayito De Sol,14 g,14.0,g,Barra,5990,,,,46077,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Protector-Solar-Rayito-De-Sol-En-Barra-Fps-50-Kids-Stick-Rosa-14-g/00780490799252,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick Rosa, 14 g
+$5.990
+precio actual $5.990
+$46.077/100gr
+Rayito De Sol
+Protector Solar Rayito De Sol En Barra Fps 50 Kids Stick Rosa, 14 g
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0104,00789102403892,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Jabón de Tocador Protex Avena, 85 g 3 Und",Protex,85 g,85.0,g,,2000,,,,2353,100gr,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:35.935Z,https://www.lider.cl/ip/Jab-n-de-Tocador-Protex-Avena-85-g-3-Und/00789102403892,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=7&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,2,"Jabón de Tocador Protex Avena, 85 g 3 Und
+$2.000
+precio actual $2.000
+$2.353/100gr
+Protex
+Jabón de Tocador Protex Avena, 85 g 3 Und
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0105,00780491845205,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Copa Menstrual Talla XS, 1 Un",BENTLEY,1 Un,1.0,Un,,15490,,,,15490,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:44.091Z,https://www.lider.cl/ip/Copa-Menstrual-Talla-XS-1-Un/00780491845205,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=8&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,3,"Copa Menstrual Talla XS, 1 Un
+$15.490
+precio actual $15.490
+$15.490/un
+BENTLEY
+Copa Menstrual Talla XS, 1 Un
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0106,00400580853856,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,"Jabón Íntimo Natural Botella, 250 mL",NIVEA,250 mL,250.0,mL,Botella,7590,,,,3036,100ml,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:44.091Z,https://www.lider.cl/ip/Jab-n-ntimo-Natural-Botella-250-mL/00400580853856,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=8&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,3,"Jabón Íntimo Natural Botella, 250 mL
+$7.590
+precio actual $7.590
+$3.036/100ml
+NIVEA
+Jabón Íntimo Natural Botella, 250 mL
+3
+5 de 5 estrellas. 3 reseñas
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,True,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad
+C007R16PF5-E0107,00780650096601,,,Lider,Lider,filtro_publicado_UI; no_ficha,Higiene y cuidado personal,Protección femenina,,grupo_no_subcategoria,Tampones Regular Flujo Moderado,Ladysoft,,,,,2690,,,,1,un,,,final_con_IVA_por_criterio_proyecto,Peñalolén,despacho,"Peñalolén/despacho declarado; UI muestra La Reina, discrepancia geográfica pendiente; modalidad no revalidada",2026-10-29T12:25:44.091Z,https://www.lider.cl/ip/Tampones-Regular-Flujo-Moderado/00780650096601,https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025?facet=retailer_type%3ALider&page=8&affinityOverride=default,https://super.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/72387472_69099803,lecturas_tarjetas.json,3,"Tampones Regular Flujo Moderado
+$2.690
+precio actual $2.690
+$1/un
+Ladysoft
+Tampones Regular Flujo Moderado
+Agotado",provisional_migracion; no_aceptado_IPW,,taxonomia_y_denominador_cambiados; no_cierre_automatico_ruta_antigua; PUM_literal_sin_conversion; Costaba_no_es_normal_confirmado; ubicacion_UI_La_Reina_distinta_referencia; homologacion_INE_pendiente,False,007R16PF5-20261029,Protección femenina,Higiene y cuidado personal > Protección femenina,Lider,texto_titulo_listado; no_especificaciones,CLP,presentacion_no_confirmada,agotado,declaracion_usuario; no_geolocalizacion_independiente,listado_organico_taxonomia_nueva,False,ultima_lectura_con_precio_hasta_20261029_PF5; no_minimo,no_publicadas_en_tarjeta_leida,www_lider_8527299,3,,2026-10-29,listado_publico_filtrado; sin_declarar_exhaustividad

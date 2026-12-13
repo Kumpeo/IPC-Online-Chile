@@ -1,0 +1,27 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_vitaminas_pagina1",
+  "codigos_nuevos": 64,
+  "observaciones_continuacion": 107,
+  "consolidado_anterior": 8986,
+  "consolidado_vigente": 9050,
+  "proteccion_femenina_acumulado": 263,
+  "proteccion_femenina_total_anunciado": 311,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "paginas_guardadas": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "contexto": "Peñalolén/despacho referencia; discrepancia UI La Reina conservada",
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T12:26:19.142Z",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/vitaminas-y-suplementos/8527299_87737502?facet=retailer_type%3ALider",
+    "estado": "control_humano_antes_de_lectura_vitaminas",
+    "tab_id": "2"
+  },
+  "capturas_diarias_programadas": false
+}

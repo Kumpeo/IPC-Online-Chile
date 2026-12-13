@@ -1,0 +1,63 @@
+[
+  {
+    "codigo_objetivo": "00040000672426",
+    "timestamp_utc": "2026-10-31T15:55:47.315Z",
+    "breadcrumb": [
+      {
+        "texto": "Rutina facial",
+        "url": "https://www.lider.cl/content/rutina-facial/52759372"
+      },
+      {
+        "texto": "Limpiadores faciales",
+        "url": "https://www.lider.cl/browse/rutina-facial/limpiadores-faciales/52759372_67066166"
+      },
+      {
+        "texto": "Toallitas desmaquillantes",
+        "url": "https://www.lider.cl/browse/rutina-facial/limpiadores-faciales/toallitas-desmaquillantes/52759372_67066166_6487063"
+      }
+    ],
+    "opciones": [
+      {
+        "id": "actual_color-rosado",
+        "seleccionado": "false",
+        "texto": "Rosado, $2.290, Agotado\n$2.290"
+      },
+      {
+        "id": "actual_color-verde",
+        "seleccionado": "true",
+        "texto": "Verde, $1.790\n$1.790\n$1.119/100units"
+      }
+    ],
+    "texto_publico": "Rutina facial/Limpiadores faciales/Toallitas desmaquillantes\nEquate\nPack Petalos\nEl precio actual es\n$1.790\n$1.119/100units\nAgregar al carro\n",
+    "titulo": "Pack Petalos",
+    "url": "https://www.lider.cl/ip/Pack-Petalos/00040000672426?_rdr=1"
+  },
+  {
+    "codigo_objetivo": "00750043514318",
+    "timestamp_utc": "2026-10-31T15:55:49.883Z",
+    "breadcrumb": [
+      {
+        "texto": "Desodorantes",
+        "url": "https://www.lider.cl/content/desodorantes/4754746"
+      },
+      {
+        "texto": "Mujer",
+        "url": "https://www.lider.cl/browse/desodorantes/mujer/4754746_2724622"
+      },
+      {
+        "texto": "Barra",
+        "url": "https://www.lider.cl/browse/desodorantes/mujer/barra/4754746_2724622_6009523"
+      }
+    ],
+    "opciones": [
+      {
+        "id": "size-tamañoúnicomulticolor",
+        "seleccionado": "true",
+        "texto": "Tamaño Único Multicolor, $3.790\nTamaño Único Multicolor\n$3.790\n$8.422/100gr"
+      }
+    ],
+    "texto_publico": "Desodorantes/Mujer/Barra\nSecret\nDesodorante Barra Antitranspirante Secret Powder Protect Cotton Mujer 45 g\nEl precio actual es\n$3.790\n$8.422/100gr\nAgregar al carro\nOpciones de otros vendedores (1)\nDesde $4.700\nComparar a los vendedores\n",
+    "titulo": "Desodorante Barra Antitranspirante Secret Powder Protect Cotton Mujer 45 g",
+    "url": "https://www.lider.cl/ip/Desodorante-Barra-Antitranspirante-Secret-Powder-Protect-Cotton-Mujer-45-g/00750043514318?_rdr=1"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "estado": "control_humano",
+  "ruta": "Cepillo Dental",
+  "pagina_pendiente": 3,
+  "url_objetivo": "https://www.lider.cl/browse/higiene-y-cuidado-personal/cuidado-bucal/8527299_65867441_1746899?facet=retailer_type%3ALider&page=3&affinityOverride=default",
+  "tab_id": "1",
+  "timestamp_utc": "2026-10-31T16:05:57.616Z",
+  "referencia_comuna": "Peñalolén",
+  "referencia_modalidad": "despacho",
+  "comuna_ui_al_retomar": "La Reina",
+  "consolidado_preservado": 9272,
+  "capturas_diarias": false
+}

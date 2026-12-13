@@ -1,0 +1,9 @@
+# Continuacion Proteccion femenina, 29-10-2026
+
+Guardadas paginas 5 a 8 con filtro Lider: 107 codigos distintos observados y 64 nuevos. Consolidado derivado 9050 desde 8986; historicos anteriores preservados. Cobertura acumulada Proteccion femenina 263/311: parcial y comparabilidad pendiente, incluso tras ultima pagina. No constituye inventario simultaneo ni aceptacion IPW. Algunas tarjetas publicadas en esta categoria corresponden a otros tipos de producto: se conserva clasificacion de origen sin homologarlas automaticamente a proteccion femenina INE.
+
+Vitaminas y Suplementos: filtro Lider seleccionado, control humano antes de la primera lectura; no se descargaron productos de esa ruta. Pestaña 2 queda para resolucion manual. Se conservaron las 16 rutas abiertas y 564 pendientes de cola. En Proteccion femenina pagina 5 fallo el selector del enlace por nombre; se comprobo visualmente ausencia de control y se continuo por URL del enlace publicado de pagina 6. No se altero la direccion ni se hicieron compras.
+
+Referencia Peñalolén/despacho declarada, UI sigue mostrando La Reina; discrepancia geografica y modalidad no verificada conservadas. Precios finales con IVA por criterio del proyecto; promociones independientemente de su origen, fechas nulas cuando no publicadas, PUM literal. Costaba se guarda como anterior, no normal confirmado. Ningun precio indice asignado. Codigo de URL no significa SKU/GTIN confirmado.
+
+4 lecturas en lecturas_tarjetas.json con tiempos UTC. Eventos CSV/JSON remiten a indice de evidencia. Verificacion de once huellas historicas, ids, filas CSV y cola previa correcta. Sin programacion de capturas diarias. Reanudar Vitaminas pagina 1 con Vendido por Lider, luego continuar rutas pendientes; reparacion de conteos y homologacion de taxonomia permanece abierta.

@@ -1,0 +1,14 @@
+{
+  "estado": "no_iniciado_por_fallo_navegador_integrado",
+  "fecha_local": "2026-10-27",
+  "comuna_referencia": "Peñalolén",
+  "modalidad_referencia": "despacho",
+  "contexto_fuente": "instruccion_usuario; no verificado en esta sesion",
+  "intentos_apertura": 2,
+  "error": "Timed out waiting for the Browser webview to attach for this browser-use page",
+  "nuevas_lecturas": 0,
+  "nuevos_productos": 0,
+  "programacion_diaria": false,
+  "rutas_preparadas": 107,
+  "cola_anterior_sha256": "76d8f8827a34d6c1af2730cb1412abb4fd33de48b7688ca6f71ddc3dd9072cf0"
+}

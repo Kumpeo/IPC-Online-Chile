@@ -1,0 +1,27 @@
+{
+  "fecha_local": "2026-10-29",
+  "estado": "control_humano_protectores_diarios_pagina2",
+  "codigos_nuevos": 4,
+  "observaciones_continuacion": 40,
+  "consolidado_anterior": 9246,
+  "consolidado_vigente": 9250,
+  "rutas_cerradas": 0,
+  "rutas_revision_abiertas": 16,
+  "cola_global": 564,
+  "checkpoint": {
+    "timestamp_utc": "2026-10-29T18:39:50.078Z",
+    "estado": "control_humano_protectores_diarios_pagina2",
+    "pagina": 2,
+    "ruta": "Protectores diarios",
+    "tab_id": "2",
+    "url": "https://www.lider.cl/browse/higiene-y-cuidado-personal/proteccion-femenina/8527299_19561025_2706136?facet=retailer_type%3ALider&page=2&affinityOverride=default"
+  },
+  "capturas_diarias_programadas": false,
+  "protectores_diarios": {
+    "observados": 40,
+    "anunciados": 165,
+    "paginas": [
+      1
+    ]
+  }
+}

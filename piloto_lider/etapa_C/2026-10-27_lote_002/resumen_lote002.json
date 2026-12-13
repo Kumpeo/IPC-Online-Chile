@@ -1,0 +1,43 @@
+{
+  "lecturas_lote002": 433,
+  "lecturas_en_cuarentena": 1,
+  "apariciones_lote002": 6958,
+  "codigos_unicos_lote002": 1110,
+  "codigos_nuevos_vs_lote001": 421,
+  "productos_unicos_consolidados": 1550,
+  "pertenencias_consolidadas": 1672,
+  "rutas_antes_parciales": 15,
+  "rutas_antes_parciales_igualadas": 13,
+  "despensa_incidencias_persistentes": [
+    {
+      "categoria": "Despensa",
+      "grupo": "Aceites y Aderezos",
+      "subcategoria": "Condimentos",
+      "url": "https://super.lider.cl/browse/despensa/aceites-y-aderezos/condimentos/46589040_87511978_89739338",
+      "total_anunciado_ultima_lectura": 169,
+      "codigos_acumulados": 168,
+      "codigos_con_precio": 168,
+      "codigos_lote001": 124,
+      "nuevos_codigos_en_ruta": 44,
+      "estado": "parcial_diferencia_persistente",
+      "lecturas_lote002": 85
+    },
+    {
+      "categoria": "Despensa",
+      "grupo": "Cocina Internacional",
+      "subcategoria": "Cocina India",
+      "url": "https://super.lider.cl/browse/despensa/cocina-internacional/cocina-india/46589040_15612080_16260289",
+      "total_anunciado_ultima_lectura": null,
+      "codigos_acumulados": 0,
+      "codigos_con_precio": 0,
+      "codigos_lote001": 0,
+      "nuevos_codigos_en_ruta": 0,
+      "estado": "sin_resultados_verificables",
+      "lecturas_lote002": 3
+    }
+  ],
+  "frutas_rutas": 28,
+  "frutas_igualadas": 24,
+  "frutas_unicos": 237,
+  "cola_pendiente": 792
+}
